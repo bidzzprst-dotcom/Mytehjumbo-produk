@@ -1,0 +1,1712 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Teh Jumbo Gemilang – Es Teh Jumbo Kekinian</title>
+<meta name="claude:search" content="Website UMKM es teh jumbo bernama Teh Jumbo Gemilang dengan beberapa halaman: beranda, menu, cara pesan, dan kontak. Pengunjung memilih minuman, memesan dari rumah, lalu memilih diambil di kedai atau diantar, dan mengirim pesanan lewat WhatsApp. Navigasi sidebar, keranjang melayang, warna cerah kekinian ala kedai bubble tea.">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;--bg:#fff7e0;--card:#fff;--ink:#2b1650;--mute:#6b5a8a;--pink:#ff4fa3;--yellow:#ffd23f;--mint:#3ddc97;--purple:#7b4dff;--sky:#4cc9f0;--bd:#2b1650;--sb:240px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c1236;--card:#2a1c4d;--ink:#fff4d6;--mute:#c9b8f0;--bd:#fff4d6}}
+:root[data-theme="dark"]{--bg:#1c1236;--card:#2a1c4d;--ink:#fff4d6;--mute:#c9b8f0;--bd:#fff4d6}
+html{height:100%}
+*{box-sizing:border-box}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font-family:"Fredoka",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.45;overflow-x:hidden}
+a{color:inherit}
+/* sidebar */
+#sb{position:fixed;left:0;top:0;bottom:0;width:var(--sb);background:var(--pink);color:#fff;border-right:4px solid var(--bd);padding:calc(22px + env(safe-area-inset-top,0px)) 16px calc(22px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:8px;z-index:30;transition:transform .25s}
+.logo{background:var(--yellow);color:#2b1650;border:3px solid #2b1650;border-radius:14px;padding:8px 12px;font-weight:700;text-align:center;box-shadow:4px 4px 0 #2b1650;transform:rotate(-3deg);margin:0 4px 18px}
+#sb nav a{display:block;text-decoration:none;font-weight:600;padding:10px 14px;border-radius:12px;border:3px solid transparent;margin-bottom:4px}
+#sb nav a.on{background:#fff;color:#2b1650;border-color:#2b1650;box-shadow:3px 3px 0 #2b1650}
+.sbf{margin-top:auto;font-size:.85rem;background:rgba(255,255,255,.2);border-radius:12px;padding:10px 12px}
+#burger{display:none}
+#scrim{display:none}
+main{margin-left:var(--sb);padding:28px 24px 120px;max-width:1040px}
+.page{display:none}.page.on{display:block}
+/* type */
+h1{font-size:clamp(2.2rem,7vw,3.8rem);line-height:1.02;margin:10px 0}
+h2{display:inline-block;font-size:1.6rem;margin:26px 0 8px;padding:2px 16px;border:3px solid var(--bd);border-radius:14px;box-shadow:4px 4px 0 var(--bd);transform:rotate(-1.5deg);color:#2b1650}
+.sub{color:var(--mute);margin:6px 0 14px}
+.btn,.add{border:3px solid var(--bd);font:inherit;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block;color:#2b1650}
+.btn{background:var(--yellow);border-radius:999px;padding:11px 26px;box-shadow:4px 4px 0 var(--bd)}
+.btn:active,.add:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--bd)}
+.add{background:var(--purple);color:#fff;border-radius:12px;padding:5px 12px;box-shadow:3px 3px 0 var(--bd)}
+/* hero */
+.hero{background:var(--pink);color:#fff;border:4px solid var(--bd);border-radius:28px;box-shadow:7px 7px 0 var(--bd);padding:34px 26px;position:relative;overflow:hidden}
+.hero h1{text-shadow:4px 4px 0 var(--purple)}
+.hero p{max-width:440px;font-size:1.05rem}
+.hero .em{position:absolute;right:18px;top:14px;font-size:5.5rem;animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-12px) rotate(8deg)}}
+@media (prefers-reduced-motion:reduce){.em{animation:none!important}}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:16px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card,.item{background:var(--card);border:3px solid var(--bd);border-radius:22px;padding:16px;box-shadow:5px 5px 0 var(--bd)}
+.item{display:flex;flex-direction:column;gap:4px}
+.cup{font-size:2.2rem;width:60px;height:60px;display:grid;place-items:center;border-radius:50%;border:3px solid var(--bd)}
+.tea .cup{background:var(--mint)}.fruit .cup{background:var(--sky)}.milk .cup{background:var(--pink)}
+.item h3,.card h3{margin:2px 0;font-size:1.1rem}
+.item small{color:var(--mute);flex:1}
+.row{display:flex;align-items:center;justify-content:space-between;margin-top:10px;gap:6px}
+.price{font-weight:700;background:var(--yellow);color:#2b1650;border:2px solid var(--bd);border-radius:10px;padding:1px 9px}
+.num{width:42px;height:42px;border-radius:50%;background:var(--purple);color:#fff;border:3px solid var(--bd);display:grid;place-items:center;font-weight:700;font-size:1.2rem;margin-bottom:6px}
+.pill{display:inline-block;background:var(--mint);color:#2b1650;border:2px solid var(--bd);border-radius:999px;padding:1px 12px;font-weight:700;font-size:.85rem}
+.note{margin-top:22px;background:var(--card);border:3px dashed var(--purple);border-radius:16px;padding:12px 16px;color:var(--mute);font-size:.88rem}
+details{background:var(--card);border:3px solid var(--bd);border-radius:14px;padding:10px 14px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer}
+/* floating */
+#fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;background:var(--yellow);color:#2b1650;border:3px solid var(--bd);border-radius:999px;padding:12px 20px;font:inherit;font-weight:700;box-shadow:4px 4px 0 var(--bd);cursor:pointer}
+#fab b{background:var(--pink);color:#fff;border-radius:999px;padding:0 8px;margin-left:6px}
+#panel{position:fixed;right:18px;bottom:calc(80px + env(safe-area-inset-bottom,0px));width:min(380px,calc(100vw - 36px));max-height:calc(100vh - 130px);overflow-y:auto;background:var(--card);border:3px solid var(--bd);border-radius:24px;box-shadow:7px 7px 0 var(--bd);padding:16px;z-index:41;display:none}
+#panel.open{display:block}
+#panel h3{margin:0 0 8px}
+#list{list-style:none;margin:0 0 10px;padding:0;font-size:.92rem}
+#list li{display:flex;justify-content:space-between;gap:8px;padding:3px 0}
+.x{background:var(--yellow);color:#2b1650;border:2px solid var(--bd);border-radius:8px;width:24px;height:24px;line-height:1;cursor:pointer;font-weight:700}
+.mode{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}
+.mode label{border:3px solid var(--bd);border-radius:12px;padding:8px;text-align:center;cursor:pointer;font-weight:600;font-size:.9rem}
+.mode input{display:none}
+.mode input:checked+span{background:var(--mint);color:#2b1650;display:block;margin:-8px;padding:8px;border-radius:9px}
+#panel input[type=text],#panel input[type=time]{width:100%;font:inherit;padding:8px 10px;border:3px solid var(--bd);border-radius:10px;margin-bottom:8px;background:var(--bg);color:var(--ink)}
+.tl{display:flex;justify-content:space-between;font-size:.92rem}
+.tl.big{font-weight:700;font-size:1.1rem;margin-top:4px}
+#wa{display:block;text-align:center;margin-top:10px;background:var(--mint);color:#2b1650;border:3px solid var(--bd);border-radius:14px;padding:10px;font-weight:700;text-decoration:none}
+#wa.off{opacity:.5;pointer-events:none}
+#burger{position:fixed;left:14px;top:calc(14px + env(safe-area-inset-top,0px));z-index:35;background:var(--pink);color:#fff;border:3px solid var(--bd);border-radius:14px;width:48px;height:48px;font-size:1.4rem;box-shadow:3px 3px 0 var(--bd);cursor:pointer}
+@media (max-width:820px){
+ #sb{transform:translateX(-105%)}
+ body.nav #sb{transform:none}
+ body.nav #scrim{display:block;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:29}
+ #burger{display:block}
+ main{margin-left:0;padding:78px 16px 120px}
+ .hero .em{font-size:3.5rem}
+}
+
+main p{margin:6px 0}
+.lead{font-size:1.05rem;color:var(--mute);max-width:720px}
+.card p,.card li{color:var(--mute);font-size:.95rem}
+.card ul{margin:6px 0;padding-left:20px}
+.ph{background:var(--yellow);color:#2b1650;border:2px dashed var(--bd);border-radius:8px;padding:0 8px;font-weight:600;font-size:.85rem}
+.quote{font-style:italic}
+footer.ft{margin-left:var(--sb);background:var(--card);border-top:4px solid var(--bd);padding:32px 24px 120px}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:26px;max-width:1040px}
+.ft h4{margin:0 0 8px;font-size:1.05rem}
+.ft a{display:block;text-decoration:none;color:var(--mute);padding:4px 0}
+.ft a:hover{color:var(--pink)}
+.ft .brand p{color:var(--mute);font-size:.92rem}
+.ft .cp{max-width:1040px;border-top:2px solid var(--bd);margin-top:26px;padding-top:14px;color:var(--mute);font-size:.85rem}
+#chat{position:fixed;right:18px;bottom:calc(78px + env(safe-area-inset-bottom,0px));z-index:40;display:flex;align-items:flex-end;gap:8px}
+#chat .msg{background:var(--card);border:3px solid var(--bd);border-radius:16px;padding:8px 12px;max-width:200px;font-size:.8rem;box-shadow:3px 3px 0 var(--bd);cursor:pointer}
+#chat .msg b{display:block;font-size:.85rem}
+#chat .ic{width:52px;height:52px;border-radius:50%;background:var(--mint);border:3px solid var(--bd);display:grid;place-items:center;font-size:1.5rem;text-decoration:none;box-shadow:3px 3px 0 var(--bd)}
+@media (max-width:820px){footer.ft{margin-left:0;padding:28px 16px 120px}}
+
+@media (prefers-reduced-motion:no-preference){
+.page.on{animation:pgin .45s ease both}
+@keyframes pgin{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.js .rv{opacity:0;transform:translateY(28px) scale(.96);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.9,.3,1.3)}
+.js .rv.in{opacity:1;transform:none}
+.item:hover .cup,.card:hover .num{animation:wig .6s ease}
+@keyframes wig{25%{transform:rotate(-14deg) scale(1.1)}75%{transform:rotate(14deg) scale(1.1)}}
+#fab{animation:pulse 2.2s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.07)}}
+#cnt.pop{animation:pop .4s}
+@keyframes pop{40%{transform:scale(1.8)}}
+.btn:hover{animation:wig .5s}
+.logo{animation:sway 4s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(3deg)}}
+.hero{background-size:200% 200%;background-image:linear-gradient(120deg,var(--pink),#ff8a5b,var(--pink));animation:grad 8s ease infinite}
+@keyframes grad{50%{background-position:100% 50%}}
+.bub{position:absolute;bottom:-40px;border-radius:50%;background:rgba(255,255,255,.35);animation:rise linear infinite;pointer-events:none}
+@keyframes rise{to{transform:translateY(-420px) translateX(20px);opacity:0}}
+.fl{position:absolute;font-size:2rem;animation:bob 3.5s ease-in-out infinite;pointer-events:none}
+.strip2 div{display:inline-block;animation:slide 20s linear infinite}
+}
+.strip2{margin:22px 0 0;background:var(--yellow);color:#2b1650;border:3px solid var(--bd);border-radius:14px;overflow:hidden;white-space:nowrap;font-weight:700;padding:8px 0}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+.item{position:relative}
+.hrt{position:absolute;right:12px;top:12px;background:var(--card);border:2px solid var(--bd);border-radius:50%;width:34px;height:34px;font-size:1rem;cursor:pointer;line-height:1}
+.hrt.on{background:var(--pink)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 4px}
+#sq{flex:1;min-width:180px;font:inherit;padding:9px 14px;border:3px solid var(--bd);border-radius:999px;background:var(--card);color:var(--ink)}
+.fchip,.chip,.qc{font:inherit;font-weight:600;border:3px solid var(--bd);border-radius:999px;padding:6px 14px;background:var(--card);color:var(--ink);cursor:pointer}
+.fchip.on,.chip.on,.qc.on{background:var(--mint);color:#2b1650;box-shadow:3px 3px 0 var(--bd)}
+#nores{display:none;text-align:center;padding:30px;color:var(--mute)}
+.mod{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;place-items:center;z-index:60;padding:16px}
+.mod.show{display:grid}
+.mbox{background:var(--card);border:3px solid var(--bd);border-radius:24px;box-shadow:7px 7px 0 var(--bd);padding:20px;max-width:380px;width:100%;position:relative;animation:pgin .3s ease both}
+.mbox h3{margin:0 0 2px;font-size:1.3rem}
+.mbox b{display:block;margin-top:10px}
+.chips{display:flex;gap:8px;margin:6px 0}
+.chips .chip{flex:1;padding:6px 4px}
+.mx{position:absolute;right:12px;top:12px;background:var(--yellow);color:#2b1650;border:2px solid var(--bd);border-radius:50%;width:32px;height:32px;cursor:pointer;font-weight:700}
+.qty{display:flex;align-items:center;justify-content:center;gap:18px;margin:14px 0}
+.qty button{width:40px;height:40px;border-radius:50%;border:3px solid var(--bd);background:var(--yellow);color:#2b1650;font-size:1.3rem;font-weight:700;cursor:pointer}
+.qty span{font-size:1.5rem;font-weight:700;min-width:28px;text-align:center}
+.mbox .btn{width:100%;text-align:center}
+#toast{position:fixed;left:50%;bottom:calc(90px + env(safe-area-inset-bottom,0px));transform:translate(-50%,30px);background:var(--ink);color:var(--bg);padding:10px 20px;border-radius:999px;font-weight:600;opacity:0;pointer-events:none;transition:.3s;z-index:70;white-space:nowrap}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.xp{background:var(--mint);color:#2b1650;border:2px solid var(--bd);border-radius:8px;width:24px;height:24px;line-height:1;cursor:pointer;font-weight:700}
+#eta{font-size:.85rem;color:var(--mute);margin:4px 0}
+.qrow{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 12px}
+#qres .card{display:flex;align-items:center;gap:14px;margin-top:10px}
+#qres .big{font-size:2.6rem}
+
+#lacak{position:fixed;left:calc(var(--sb) + 18px);bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;background:var(--card);color:var(--ink);border:3px solid var(--bd);border-radius:18px;padding:8px 14px;font:inherit;box-shadow:4px 4px 0 var(--bd);cursor:pointer;display:none;text-align:left;max-width:min(260px,52vw);align-items:center;gap:10px}
+#lacak.on{display:flex}#lacak .mi{font-size:1.9rem;line-height:1}#lacak b{display:block;font-size:.9rem}#lacak small{color:var(--mute);font-size:.78rem}#lacak .mp{display:block;height:6px;border:2px solid var(--bd);border-radius:9px;overflow:hidden;margin-top:4px;min-width:110px}#lacak .mp i{display:block;height:100%;background:var(--purple);transition:width .7s}#lacak.pl{animation:pop .5s}
+.ringw{position:relative;width:170px;height:170px;margin:6px auto}
+.ringw svg{width:100%;height:100%;transform:rotate(-90deg)}
+.rb{fill:none;stroke:var(--line,#ddd);stroke-width:10;opacity:.35}
+.rf{fill:none;stroke:var(--purple);stroke-width:10;stroke-linecap:round;stroke-dasharray:339.3;transition:stroke-dashoffset .9s ease,stroke .4s}
+.rf.ok{stroke:var(--mint)}.rf.bad{stroke:var(--accent,#e53935)}
+.rs{fill:none;stroke:var(--pink);stroke-width:4;stroke-dasharray:6 10;opacity:0}
+.cook .rs{opacity:1;transform-origin:60px 60px;animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.rc{position:absolute;inset:0;display:grid;place-items:center;font-size:3.4rem}
+.cook .rc{animation:bob 1.6s ease-in-out infinite}
+.stp{display:flex;justify-content:space-between;margin:10px 0;font-size:.72rem;text-align:center;color:var(--mute)}
+.stp div{flex:1}.stp i{display:block;width:16px;height:16px;border-radius:50%;border:3px solid var(--bd);margin:0 auto 3px;background:var(--card)}
+.stp .d i{background:var(--mint)}.stp .d{color:var(--ink);font-weight:600}
+#tt{text-align:center;margin:4px 0}#td{text-align:center;color:var(--mute);margin:2px 0 6px;font-size:.92rem}
+.ord{margin-bottom:12px}.ord .oh{display:flex;justify-content:space-between;gap:8px;font-weight:700}
+.ord .bs{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.ord .bs button{font:inherit;font-weight:600;border:3px solid var(--bd);border-radius:10px;padding:4px 10px;background:var(--yellow);color:#2b1650;cursor:pointer}
+.ord .bs button.go{background:var(--mint)}
+.stb{display:inline-block;border:2px solid var(--bd);border-radius:999px;padding:0 10px;font-size:.8rem;background:var(--yellow);color:#2b1650}
+@media (max-width:820px){#lacak{left:14px}}
+
+#ck{flex:1;min-width:160px;font:inherit;padding:9px 14px;border:3px solid var(--bd);border-radius:999px;background:var(--card);color:var(--ink);text-transform:uppercase}
+.pbar{height:12px;border:2px solid var(--bd);border-radius:99px;overflow:hidden;margin:8px 0}
+.pbar i{display:block;height:100%;width:0;background:var(--purple);transition:width .7s ease}
+.mc{margin-bottom:12px}
+
+.rc{display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:2.6rem;line-height:1;gap:2px}
+.rc b{font-size:.95rem;color:var(--ink)}
+.stp div{cursor:pointer}
+#pin{flex:1;min-width:160px;font:inherit;padding:9px 14px;border:3px solid var(--bd);border-radius:999px;background:var(--card);color:var(--ink)}
+.kopi .cup{background:#d7b48a}.segar .cup{background:#ffb74d}.hangat .cup{background:#ff8a65}
+.snack .cup{background:var(--yellow)}.paket .cup{background:var(--purple)}
+.tp{font:inherit;font-weight:600;border:3px solid var(--bd);border-radius:999px;padding:4px 10px;background:var(--card);color:var(--ink);cursor:pointer;margin:2px}.tp.on{background:var(--mint);color:#2b1650}
+.cupimg{width:100%;height:130px;object-fit:cover;border-radius:14px;border:3px solid var(--bd);margin-bottom:4px}
+
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;background:var(--card);border:3px solid var(--bd);border-radius:24px;box-shadow:5px 5px 0 var(--bd);padding:14px 8px}
+.sv{background:none;border:0;font:inherit;color:inherit;text-align:center;cursor:pointer;padding:4px 2px}
+.sv .ic{width:58px;height:58px;margin:0 auto 6px;border-radius:20px;border:3px solid var(--bd);display:grid;place-items:center;font-size:1.8rem;box-shadow:3px 3px 0 var(--bd);transition:transform .15s}
+.sv:hover .ic{transform:translateY(-4px) rotate(-5deg)}
+.sv:active .ic{transform:scale(.92)}
+.sv b{font-size:.8rem;display:block;line-height:1.15}
+.sv small{font-size:.68rem;color:var(--mute);display:block;line-height:1.15;margin-top:2px}
+.scene{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:16px}
+.scene .card{padding:10px 14px;text-align:center}
+.scene svg{width:100%;height:auto;max-height:190px}
+.scene p{margin:2px 0 0;font-weight:600;font-size:.9rem;color:var(--mute)}
+@media (max-width:560px){.scene{grid-template-columns:1fr}.svc{gap:4px}.sv .ic{width:50px;height:50px;font-size:1.5rem}}
+.road{stroke-dasharray:14 12}
+@media (prefers-reduced-motion:no-preference){
+.arm{transform-origin:120px 76px;animation:shk .45s ease-in-out infinite alternate}
+@keyframes shk{from{transform:rotate(-16deg)}to{transform:rotate(14deg)}}
+.steam{animation:stm 2.2s ease-out infinite}
+.steam:nth-of-type(2){animation-delay:.7s}.steam:nth-of-type(3){animation-delay:1.4s}
+@keyframes stm{from{opacity:.9;transform:translateY(0)}to{opacity:0;transform:translateY(-22px)}}
+.ride{animation:ride 7s linear infinite}
+@keyframes ride{from{transform:translateX(-130px)}to{transform:translateX(430px)}}
+.bob2{animation:bb .35s ease-in-out infinite alternate}
+@keyframes bb{to{transform:translateY(-2px)}}
+.wh{transform-box:fill-box;transform-origin:center;animation:spin .5s linear infinite}
+.road{animation:rd .7s linear infinite}
+@keyframes rd{to{stroke-dashoffset:-26}}
+.head{animation:hd 1.2s ease-in-out infinite alternate;transform-origin:102px 66px}
+@keyframes hd{to{transform:rotate(4deg)}}
+}
+.sv .ic{width:70px;height:70px;padding:3px;overflow:hidden}.sv .ic svg{width:100%;height:100%;display:block}
+@media (max-width:560px){.sv .ic{width:56px;height:56px}}
+.sv:hover .ic svg{animation:wig .6s ease}
+.stamps{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.stamps span{width:38px;height:38px;border-radius:50%;border:3px dashed var(--bd);display:grid;place-items:center;font-weight:700;color:transparent}.stamps span.f{background:var(--mint);border-style:solid;color:#2b1650}.bigp{font-size:3rem;font-weight:700;line-height:1}
+.gchip{font:inherit;font-weight:600;border:3px solid var(--bd);border-radius:999px;padding:6px 14px;background:var(--card);color:var(--ink);cursor:pointer}.gchip.on{background:var(--mint);color:#2b1650;box-shadow:3px 3px 0 var(--bd)}
+main{padding-top:74px}
+#burger{display:block;left:calc(var(--sb) + 14px);transition:left .25s}
+main,footer.ft{transition:margin-left .25s}
+@media (min-width:821px){body.sbc #sb{transform:translateX(-105%)}body.sbc main,body.sbc footer.ft{margin-left:0}body.sbc #burger{left:14px}body.sbc #lacak{left:18px}}
+@media (max-width:820px){#burger{left:14px}}
+#sb .logo,#sb .sbf{flex-shrink:0}
+#sb nav{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:2px 4px 8px 0;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.7) transparent;touch-action:pan-y}
+#sb nav::-webkit-scrollbar{width:6px}#sb nav::-webkit-scrollbar-thumb{background:rgba(255,255,255,.7);border-radius:9px}
+#sb nav{-webkit-mask-image:linear-gradient(#000 calc(100% - 22px),transparent);mask-image:linear-gradient(#000 calc(100% - 22px),transparent)}
+#sb{touch-action:pan-y}
+.cup{width:78px;height:78px;padding:3px;font-size:0}.cup svg{width:100%;height:100%;display:block}
+.makan .cup{background:#ffcc80}
+#qres .big{width:64px;height:64px;font-size:0}#qres .big svg{width:100%;height:100%}
+.hero .em{width:110px;height:110px;font-size:0}
+.sig .cup{background:linear-gradient(135deg,#ffd23f,#ff80ab)}
+.bo{font:inherit;font-weight:600;border:3px solid var(--bd);border-radius:999px;padding:5px 12px;background:var(--card);color:var(--ink);cursor:pointer;margin:3px 2px}.bo.on{background:var(--mint);color:#2b1650;box-shadow:3px 3px 0 var(--bd)}
+.rg{margin-bottom:10px}.rg b{display:block;margin-bottom:2px}
+.wb{background:linear-gradient(120deg,var(--purple),var(--pink));color:#fff;border:3px solid var(--bd);border-radius:24px;box-shadow:6px 6px 0 var(--bd);padding:24px;margin:16px 0}
+.wbt{font-size:clamp(1.4rem,4.5vw,2.1rem);font-weight:700;line-height:1.15;text-shadow:3px 3px 0 rgba(43,22,80,.5)}
+.wb p{max-width:640px;margin:10px auto 12px}
+.wb:not([style]) p{margin-left:0}
+.wbb{display:flex;flex-wrap:wrap;gap:8px}.wbb span{background:rgba(255,255,255,.22);border:2px solid #fff;border-radius:999px;padding:3px 12px;font-size:.85rem;font-weight:600}
+.cin{width:100%;font:inherit;padding:8px 12px;border:3px solid var(--bd);border-radius:12px;background:var(--bg);color:var(--ink);margin-top:4px}
+.tw{overflow-x:auto}.tw table{border-collapse:collapse;width:100%;min-width:620px;background:var(--card)}.tw th,.tw td{border:2px solid var(--bd);padding:8px 10px;text-align:left;font-size:.88rem;vertical-align:top}.tw th{background:var(--yellow);color:#2b1650}.tw td:first-child{font-weight:700}
+.stl{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
+.sty{font:inherit;text-align:left;background:var(--card);color:var(--ink);border:3px solid var(--bd);border-radius:16px;padding:10px 12px;cursor:pointer;box-shadow:3px 3px 0 var(--bd);transition:transform .12s}
+.sty:hover{transform:translateY(-2px)}.sty b{display:block}.sty small{display:block;color:var(--mute);font-size:.76rem;line-height:1.25;margin-top:2px}.sty i{font-style:normal;font-size:.7rem;font-weight:700;background:var(--yellow);color:#2b1650;border-radius:999px;padding:0 8px;margin-top:4px;display:inline-block}
+.sty.on{background:var(--mint);color:#2b1650}.sty.on small{color:#2b1650}.sty .no{float:right;opacity:.5;font-size:.75rem}
+.plns{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.pln{font:inherit;text-align:left;background:var(--card);color:var(--ink);border:3px solid var(--bd);border-radius:20px;padding:14px;cursor:pointer;box-shadow:4px 4px 0 var(--bd);transition:transform .12s}
+.pln:hover{transform:translateY(-3px)}.pln b{display:block;font-size:1.05rem}.pln .pr{font-size:1.6rem;font-weight:700;display:block;margin:4px 0}.pln small{display:block;color:var(--mute);font-size:.8rem}
+.pln.on{background:var(--mint);color:#2b1650}.pln.on small{color:#2b1650}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mc" viewBox="0 0 64 64">
+<path d="M18 22h28l-3.5 34h-21z" fill="#fff" stroke="#2b1650" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M20 33h24l-2 21H22z" fill="var(--tea,#c8791e)"/>
+<rect x="15" y="17" width="34" height="7" rx="3.5" fill="#ffd23f" stroke="#2b1650" stroke-width="2.5"/>
+<path d="M38 17l4-11" stroke="#e53935" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="27" cy="40" r="2" fill="#2b1650"/><circle cx="37" cy="40" r="2" fill="#2b1650"/>
+<path d="M28 46q4 4 8 0" stroke="#2b1650" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<circle cx="23.5" cy="44" r="2.2" fill="#ff8a80" opacity=".75"/><circle cx="40.5" cy="44" r="2.2" fill="#ff8a80" opacity=".75"/>
+</symbol></svg>
+<button id="burger" aria-label="Buka menu navigasi">☰</button>
+<div id="scrim"></div>
+<aside id="sb">
+  <div class="logo">🧋 Teh Jumbo<br>Gemilang</div>
+  <nav>
+    <a href="#beranda" data-p="beranda">🏠 Beranda</a>
+    <a href="#menu" data-p="menu">🥤 Menu &amp; Harga</a>
+    <a href="#racik" data-p="racik">🎨 Racik Es Teh</a>
+    <a href="#promo" data-p="promo">🎁 Promo &amp; Paket</a>
+    <a href="#dompet" data-p="dompet">💳 Dompet &amp; Poin</a>
+    <a href="#riwayat" data-p="riwayat">📜 Riwayat</a>
+    <a href="#galeri" data-p="galeri">🖼️ Galeri</a>
+    <a href="#blog" data-p="blog">📰 Blog &amp; Tips</a>
+    <a href="#ulasan" data-p="ulasan">⭐ Ulasan</a>
+    <a href="#pesan-website" data-p="pesan-website">🌐 Pesan Website</a>
+    <a href="#reseller-website" data-p="reseller-website">🤝 Reseller Website</a>
+    <a href="#pesanan" data-p="pesanan">📦 Pesanan Saya</a>
+    <a href="#cara-pesan" data-p="cara-pesan">📱 Cara Pesan</a>
+    <a href="#perizinan" data-p="perizinan">✅ Perizinan</a>
+    <a href="#tentang" data-p="tentang">🏪 Tentang Kami</a>
+    <a href="#faq" data-p="faq">❓ FAQ</a>
+    <a href="#kontak" data-p="kontak">📍 Kontak &amp; Lokasi</a>
+    <a href="#admin" data-p="admin">🔑 Masuk Penjual</a>
+  </nav>
+  <div class="sbf">Buka tiap hari<br><b>09.00–21.00</b></div>
+</aside>
+
+<main>
+<!-- BERANDA -->
+<div class="page" id="p-beranda">
+  <div class="hero">
+    <span class="em"><svg viewBox="0 0 64 64" width="100%" height="100%"><use href="#mc" width="64" height="64"/></svg></span>
+    <span class="pill">Cup jumbo 500 ml</span>
+    <h1>Seger<br>Banget!</h1>
+    <p>Es teh jumbo dengan rasa kekinian. Pesan dari rumah, lalu ambil di kedai atau tunggu diantar sampai depan pintu.</p>
+    <a class="btn" href="#menu">Lihat Menu 🥤</a>
+  </div>
+  <div class="card" style="margin:14px 0;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between"><div><b>Website ini adalah contoh produk kami.</b><br><span class="sub">Tampilan, menu, keranjang pesanan, pelacak status, dan poin yang kamu lihat di sini bisa dibuatkan untuk usahamu.</span></div><a class="btn" href="#pesan-website">Mau yang seperti ini?</a></div>
+  <h2>Layanan Kami</h2>
+  <div class="svc">
+    <button class="sv" data-a="antar"><span class="ic" style="background:#ff80ab"><svg viewBox="0 0 64 64"><circle cx="16" cy="49" r="7" fill="#fff" stroke="#2b1650" stroke-width="2.5"/><circle cx="50" cy="49" r="7" fill="#fff" stroke="#2b1650" stroke-width="2.5"/><path d="M16 49h14l6-12h8l6 12" stroke="#2b1650" stroke-width="3" fill="none" stroke-linejoin="round"/><path d="M24 45q3-8 14-8h6l3 8z" fill="#2e7d32" stroke="#2b1650" stroke-width="2.5"/><rect x="5" y="22" width="17" height="15" rx="2.5" fill="#e53935" stroke="#2b1650" stroke-width="2.5"/><text x="13.5" y="33" font-size="9" text-anchor="middle" fill="#fff" font-weight="700">TEH</text><circle cx="32" cy="19" r="5.5" fill="#f4c7a1" stroke="#2b1650" stroke-width="2"/><path d="M26.5 18a5.5 5.5 0 0 1 11 0z" fill="#2e7d32" stroke="#2b1650" stroke-width="2"/><rect x="27" y="25" width="10" height="13" rx="3" fill="#ffd23f" stroke="#2b1650" stroke-width="2"/><path d="M36 30l10 5" stroke="#2b1650" stroke-width="3" stroke-linecap="round"/><path d="M2 40h5M0 46h6" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg></span><b>Teh Antar</b><small>Sampai depan rumah</small></button>
+    <button class="sv" data-a="ambil"><span class="ic" style="background:#69f0ae"><svg viewBox="0 0 64 64"><use href="#mc" width="64" height="64" style="--tea:#c8791e"/><path d="M45 36q10-2 10-14" stroke="#2b1650" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="55" cy="20" r="3.8" fill="#fff" stroke="#2b1650" stroke-width="2.5"/></svg></span><b>Teh Ambil</b><small>Tanpa antre</small></button>
+    <button class="sv" data-a="paket"><span class="ic" style="background:#ffe082"><svg viewBox="0 0 64 64"><use href="#mc" width="64" height="64" style="--tea:#c8791e"/><circle cx="52" cy="14" r="9.5" fill="#ffd23f" stroke="#2b1650" stroke-width="2.5"/><text x="52" y="18.2" font-size="12" font-weight="700" text-anchor="middle" fill="#2b1650">%</text></svg></span><b>Teh Hemat</b><small>Paket murah</small></button>
+    <button class="sv" data-h="kerja-sama"><span class="ic" style="background:#81d4fa"><svg viewBox="0 0 64 64"><use href="#mc" width="64" height="64" style="--tea:#c8791e"/><path d="M22 19l10-17 10 17z" fill="#ff4fa3" stroke="#2b1650" stroke-width="2.5"/><circle cx="8" cy="20" r="2.5" fill="#e53935"/><circle cx="56" cy="30" r="2.5" fill="#ffd23f"/><circle cx="10" cy="40" r="2.5" fill="#2e7d32"/><path d="M52 12l4 4M54 18l-5 1" stroke="#7b4dff" stroke-width="2.5" stroke-linecap="round"/></svg></span><b>Teh Acara</b><small>Pesan banyak</small></button>
+    <button class="sv" data-h="kerja-sama"><span class="ic" style="background:#b39ddb"><svg viewBox="0 0 64 64"><rect x="8" y="10" width="30" height="46" rx="3" fill="#fff" stroke="#2b1650" stroke-width="2.5"/><rect x="14" y="17" width="7" height="7" fill="#4cc9f0"/><rect x="25" y="17" width="7" height="7" fill="#4cc9f0"/><rect x="14" y="29" width="7" height="7" fill="#4cc9f0"/><rect x="25" y="29" width="7" height="7" fill="#4cc9f0"/><rect x="18" y="43" width="10" height="13" fill="#7b4dff"/><use href="#mc" x="30" y="28" width="34" height="34" style="--tea:#c8791e"/></svg></span><b>Teh Kantor</b><small>Langganan rutin</small></button>
+    <button class="sv" data-h="promo"><span class="ic" style="background:#ffab91"><svg viewBox="0 0 64 64"><rect x="10" y="28" width="44" height="28" rx="4" fill="#e53935" stroke="#2b1650" stroke-width="2.5"/><rect x="8" y="20" width="48" height="12" rx="4" fill="#ff5252" stroke="#2b1650" stroke-width="2.5"/><rect x="28" y="20" width="8" height="36" fill="#ffd23f" stroke="#2b1650" stroke-width="2.5"/><path d="M32 20c-8-12-18-2-9 2zM32 20c8-12 18-2 9 2z" fill="#ffd23f" stroke="#2b1650" stroke-width="2.5"/></svg></span><b>Teh Promo</b><small>Diskon &amp; kartu</small></button>
+    <button class="sv" data-h="pesanan"><span class="ic" style="background:#a5d6a7"><svg viewBox="0 0 64 64"><path d="M32 6a14 14 0 0 1 14 14c0 10-14 26-14 26S18 30 18 20A14 14 0 0 1 32 6z" fill="#e53935" stroke="#2b1650" stroke-width="2.5"/><circle cx="32" cy="20" r="5.5" fill="#fff" stroke="#2b1650" stroke-width="2.5"/><path d="M6 58q26-16 52 0" stroke="#2b1650" stroke-width="3" fill="none" stroke-dasharray="5 5" stroke-linecap="round"/><circle cx="8" cy="57" r="3.5" fill="#7b4dff" stroke="#2b1650" stroke-width="2.5"/></svg></span><b>Teh Lacak</b><small>Pantau pesanan</small></button>
+    <button class="sv" data-a="fav"><span class="ic" style="background:#f8bbd0"><svg viewBox="0 0 64 64"><use href="#mc" width="64" height="64" style="--tea:#c8791e"/><path d="M52 36c-9-7-12-15-6-17 3-1 5 1 6 3 1-2 3-4 6-3 6 2 3 10-6 17z" fill="#e53935" stroke="#2b1650" stroke-width="2.5" stroke-linejoin="round"/></svg></span><b>Teh Favorit</b><small>Menu andalanmu</small></button>
+    <button class="sv" data-a="kopi"><span class="ic" style="background:#d7b48a"><svg viewBox="0 0 64 64"><use href="#mc" width="64" height="64" style="--tea:#5d4037"/><ellipse cx="52" cy="44" rx="5" ry="7.5" fill="#6d4c41" stroke="#2b1650" stroke-width="2.5" transform="rotate(25 52 44)"/><path d="M49 49q6-8 6-10" stroke="#d7b48a" stroke-width="1.8" fill="none"/><ellipse cx="11" cy="52" rx="4" ry="6" fill="#6d4c41" stroke="#2b1650" stroke-width="2.5" transform="rotate(-25 11 52)"/></svg></span><b>Teh Kopi</b><small>Kopi &amp; cokelat</small></button>
+    <button class="sv" data-a="segar"><span class="ic" style="background:#ffcc80"><svg viewBox="0 0 64 64"><use href="#mc" width="64" height="64" style="--tea:#ff9800"/><circle cx="52" cy="18" r="9.5" fill="#ffee58" stroke="#2b1650" stroke-width="2.5"/><path d="M52 9v18M43 18h18M46 12l12 12M58 12l-12 12" stroke="#fff" stroke-width="1.6"/></svg></span><b>Teh Segar</b><small>Tanpa teh</small></button>
+    <button class="sv" data-a="hangat"><span class="ic" style="background:#ffab91"><svg viewBox="0 0 64 64"><use href="#mc" width="64" height="64" style="--tea:#8d4b2a"/><path d="M52 46q-6-5 0-10t0-10" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round"/><path d="M58 50q-5-4 0-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg></span><b>Teh Hangat</b><small>Saat hujan</small></button>
+    <button class="sv" data-a="snack"><span class="ic" style="background:#fff59d"><svg viewBox="0 0 64 64"><rect x="20" y="10" width="6" height="26" rx="2" fill="#ffd23f" stroke="#2b1650" stroke-width="2.5"/><rect x="28" y="6" width="6" height="30" rx="2" fill="#ffca28" stroke="#2b1650" stroke-width="2.5"/><rect x="36" y="11" width="6" height="25" rx="2" fill="#ffd23f" stroke="#2b1650" stroke-width="2.5"/><path d="M16 30h32l-4 28H20z" fill="#e53935" stroke="#2b1650" stroke-width="2.5" stroke-linejoin="round"/><circle cx="32" cy="43" r="5" fill="#fff"/><path d="M29.5 43h5M32 40.5v5" stroke="#e53935" stroke-width="2"/></svg></span><b>Teh Camilan</b><small>Teman minum</small></button>
+    <button class="sv" data-a="makan"><span class="ic" style="background:#ffcc80" data-art="makan|Nasi Goreng Spesial"></span><b>Teh Makan</b><small>Makanan berat</small></button>
+    <button class="sv" data-a="q:putih"><span class="ic" style="background:#efebe9" data-art="kopi|Es Kopi Putih"></span><b>Kopi Putih</b><small>Teman begadang</small></button>
+    <button class="sv" data-a="milk"><span class="ic" style="background:#ce93d8" data-art="milk|Taro Milktea"></span><b>Teh Susu</b><small>Milktea creamy</small></button>
+    <button class="sv" data-h="dompet"><span class="ic" style="background:#fff59d" data-art="poin|"></span><b>Teh Poin</b><small>Dompet &amp; hadiah</small></button>
+    <button class="sv" data-h="racik"><span class="ic" style="background:#f48fb1" data-art="sig|Teh Telang Lemon"></span><b>Teh Racik</b><small>Buat sendiri</small></button>
+    <button class="sv" data-a="sig"><span class="ic" style="background:#ffe082" data-art="sig|Teh Gemilang Spesial"></span><b>Signature</b><small>Khas Gemilang</small></button>
+    <button class="sv" data-h="riwayat"><span class="ic" style="background:#b0bec5" data-art="poin|"></span><b>Riwayat</b><small>Catatan pesanan</small></button>
+    <button class="sv" data-h="tentang"><span class="ic" style="background:#c5e1a5" data-art="tea|Original Tea"></span><b>Tentang</b><small>Kenali kami</small></button>
+  </div>
+  <h2>Di Balik Layar</h2>
+  <div class="scene">
+    <div class="card"><svg viewBox="0 0 220 170" role="img" aria-label="Penjual sedang mengocok es teh">
+      <rect x="0" y="126" width="220" height="44" rx="6" fill="#8d6e63"/><rect x="0" y="122" width="220" height="8" fill="#6d4c41"/>
+      <rect x="82" y="68" width="40" height="58" rx="14" fill="#2e7d32"/><rect x="92" y="84" width="20" height="28" rx="6" fill="#fff" opacity=".85"/>
+      <path d="M84 78 q-16 14 -6 34" stroke="#f4c7a1" stroke-width="9" fill="none" stroke-linecap="round"/>
+      <g class="head"><circle cx="102" cy="48" r="17" fill="#f4c7a1"/><path d="M85 44 q17 -22 34 0 z" fill="#e53935"/><rect x="83" y="42" width="38" height="5" rx="2" fill="#c62828"/>
+      <circle cx="96" cy="51" r="2" fill="#2b1650"/><circle cx="108" cy="51" r="2" fill="#2b1650"/><path d="M96 58 q6 5 12 0" stroke="#2b1650" stroke-width="2" fill="none" stroke-linecap="round"/></g>
+      <g class="arm"><path d="M120 76 q22 -2 30 -22" stroke="#f4c7a1" stroke-width="9" fill="none" stroke-linecap="round"/>
+        <g transform="translate(142,22) rotate(12)"><rect width="22" height="34" rx="5" fill="#fff" stroke="#2b1650" stroke-width="2.5"/><rect y="12" width="22" height="22" rx="4" fill="#c8791e"/><rect x="-2" y="-4" width="26" height="7" rx="3" fill="#ffd23f" stroke="#2b1650" stroke-width="2"/></g></g>
+      <rect x="170" y="92" width="24" height="34" rx="4" fill="#fff" stroke="#2b1650" stroke-width="2.5"/><rect x="170" y="104" width="24" height="22" rx="3" fill="#e57373"/>
+      <circle class="steam" cx="182" cy="86" r="4" fill="#cfd8dc"/><circle class="steam" cx="188" cy="86" r="3" fill="#cfd8dc"/><circle class="steam" cx="176" cy="86" r="3" fill="#cfd8dc"/>
+      <rect x="20" y="94" width="24" height="32" rx="4" fill="#fff" stroke="#2b1650" stroke-width="2.5"/><rect x="20" y="106" width="24" height="20" rx="3" fill="#c8791e"/>
+    </svg><p>Teh diseduh dan dikocok segar</p></div>
+    <div class="card"><svg viewBox="0 0 400 100" role="img" aria-label="Kurir mengantar es teh dengan motor">
+      <line class="road" x1="0" y1="89" x2="400" y2="89" stroke="#2b1650" stroke-width="3"/>
+      <g class="ride"><g class="bob2">
+        <rect x="6" y="32" width="32" height="30" rx="4" fill="#e53935" stroke="#2b1650" stroke-width="2.5"/><text x="22" y="53" font-size="16" text-anchor="middle">🧋</text>
+        <path d="M30 66 h56 l10 -14 h12" stroke="#2b1650" stroke-width="3" fill="none"/>
+        <path d="M40 66 q4 -13 24 -13 h20 l4 13 z" fill="#ff4fa3" stroke="#2b1650" stroke-width="2.5"/>
+        <line x1="100" y1="52" x2="104" y2="38" stroke="#2b1650" stroke-width="3"/>
+        <rect x="52" y="30" width="18" height="26" rx="7" fill="#2e7d32"/>
+        <circle cx="62" cy="21" r="9" fill="#f4c7a1"/><path d="M52 20 a10 10 0 0 1 20 0 z" fill="#2e7d32" stroke="#2b1650" stroke-width="2"/>
+        <path d="M68 38 L100 40" stroke="#f4c7a1" stroke-width="6" stroke-linecap="round"/>
+        <path d="M60 54 l12 13" stroke="#2b1650" stroke-width="5" stroke-linecap="round"/>
+        <g class="wh"><circle cx="36" cy="77" r="11" fill="#fff" stroke="#2b1650" stroke-width="3"/><line x1="36" y1="68" x2="36" y2="86" stroke="#2b1650" stroke-width="2.5"/><line x1="27" y1="77" x2="45" y2="77" stroke="#2b1650" stroke-width="2.5"/></g>
+        <g class="wh"><circle cx="100" cy="77" r="11" fill="#fff" stroke="#2b1650" stroke-width="3"/><line x1="100" y1="68" x2="100" y2="86" stroke="#2b1650" stroke-width="2.5"/><line x1="91" y1="77" x2="109" y2="77" stroke="#2b1650" stroke-width="2.5"/></g>
+      </g></g>
+    </svg><p>Diantar langsung ke depan rumahmu</p></div>
+  </div>
+  <h2>Pesan Gampang</h2>
+  <div class="grid2">
+    <div class="card"><div class="num">1</div><h3>Pilih minuman</h3><p class="sub">Buka halaman Menu, tekan tombol Tambah.</p></div>
+    <div class="card"><div class="num">2</div><h3>Pilih ambil atau antar</h3><p class="sub">Dari keranjang melayang di kanan bawah.</p></div>
+    <div class="card"><div class="num">3</div><h3>Kirim lewat WhatsApp</h3><p class="sub">Pesananmu kami terima, minuman dibuat segar.</p></div>
+  </div>
+  <h2>Cari Rasa Kamu 🎯</h2>
+  <div class="card"><b>Lagi pengin yang gimana?</b>
+   <div class="qrow"><button class="qc" data-q="a" data-v="segar">🍃 Segar &amp; ringan</button><button class="qc" data-q="a" data-v="buah">🍑 Buah asam manis</button><button class="qc" data-q="a" data-v="creamy">🥛 Creamy susu</button><button class="qc" data-q="a" data-v="cokelat">🍫 Cokelat &amp; kopi</button></div>
+   <b>Budget per cup?</b>
+   <div class="qrow"><button class="qc" data-q="b" data-v="8000">Sampai Rp8.000</button><button class="qc" data-q="b" data-v="11000">Sampai Rp11.000</button><button class="qc" data-q="b" data-v="99999">Bebas</button></div>
+   <div id="qres"></div></div>
+  <h2>Favorit</h2>
+  <div class="grid" id="fav"></div>
+  <h2>Yang Bikin Kami Beda</h2>
+  <div class="card" style="margin-bottom:14px"><span class="pill">Seduhan hari ini</span><h3 id="batch">…</h3><p>Teh kami diseduh per batch kecil setiap 3 jam, bukan sekali untuk seharian. Cup kami diberi tulisan jam seduh supaya kamu tahu seberapa segar tehmu.</p></div>
+  <div class="grid2">
+    <div class="card"><h3>Racik Es Tehmu Sendiri</h3><p>Pilih jenis teh, rasa, pemanis, kepekatan, dan topping, lalu lihat gambar cup-mu berubah warna. <a href="#racik" style="color:var(--purple);font-weight:700">Coba racik</a>.</p></div>
+    <div class="card"><h3>Kepekatan Bisa Kamu Atur</h3><p>Tiga tingkat kepekatan teh: Ringan, Normal, atau Pekat. Satu cup, selera sendiri.</p></div>
+    <div class="card"><h3>Teh Telang yang Berubah Warna</h3><p>Teh bunga telang berwarna biru yang berubah ungu saat dicampur lemon. Seru dilihat dan enak diminum.</p></div>
+    <div class="card"><h3>Rempah Lokal Semarang</h3><p>Jahe, serai, kayu manis, dan cengkeh dari pasar sekitar kami, diracik jadi teh yang hangat di lidah.</p></div>
+    <div class="card"><h3>Teh Poci Gula Batu</h3><p>Gaya teh poci khas Jawa Tengah dengan gula batu, versi dingin dalam cup jumbo.</p></div>
+    <div class="card"><h3>Pelacak Pesanan Seperti Aplikasi</h3><p>Pantau pesananmu langkah demi langkah dengan lingkaran progres, dari dibuat sampai tiba.</p></div>
+  </div>
+  <h2>Kenapa Teh Jumbo Gemilang?</h2>
+  <p class="lead">Kami memulai usaha ini dari satu gerobak kecil dengan satu keyakinan: minuman segar tidak harus mahal. Setiap hari teh diseduh langsung di kedai, bukan dari bubuk instan, lalu disajikan dalam cup jumbo 500 ml dengan es yang melimpah.</p>
+  <div class="grid2">
+    <div class="card"><h3>🍃 Teh seduh asli</h3><p>Daun teh pilihan diseduh segar setiap pagi dan tidak disimpan lebih dari satu hari, jadi aroma dan rasanya tetap kuat.</p></div>
+    <div class="card"><h3>💸 Harga bersahabat</h3><p>Cocok untuk uang saku pelajar, mahasiswa, dan karyawan. Ada paket hemat untuk pesanan banyak.</p></div>
+    <div class="card"><h3>🛵 Pesan dari rumah</h3><p>Tidak perlu antre. Pesan lewat web, lalu ambil di kedai atau minta diantar sampai depan pintu.</p></div>
+    <div class="card"><h3>✅ Legal dan higienis</h3><p>Usaha kami terdaftar resmi dan produk kami mengikuti aturan halal serta higiene sanitasi. <a href="#perizinan" style="color:var(--purple);font-weight:700">Lihat perizinan</a>.</p></div>
+  </div>
+  <h2>Kata Pelanggan</h2>
+  <div class="grid2">
+    <div class="card"><p class="quote">Es tehnya pekat tapi nggak pahit, porsinya jumbo banget. Habis sekolah wajib mampir!</p><p><b>Rina, pelajar</b></p></div>
+    <div class="card"><p class="quote">Pesan dari kantor lewat web, jam istirahat tinggal ambil. Praktis dan nggak pakai ribet.</p><p><b>Dimas, karyawan</b></p></div>
+    <div class="card"><p class="quote">Pesan 20 cup buat acara arisan, semuanya datang dingin dan tepat waktu.</p><p><b>Bu Sari, ibu rumah tangga</b></p></div>
+  </div>
+  <div style="margin-top:20px"><a class="btn" href="#cara-pesan">Baca cara pesan lengkap</a> <a class="btn" href="#menu" style="background:var(--mint)">Lihat menu</a></div>
+</div>
+
+<!-- MENU -->
+<div class="page" id="p-menu">
+  <h1>Menu &amp; Harga</h1>
+  <p class="lead">Semua minuman dibuat saat dipesan dan disajikan dalam cup jumbo 500 ml. Pilih tingkat manis dan jumlah es lewat catatan pesanan di WhatsApp. Kalau kamu bingung memilih, mulai saja dari Original Tea atau Choco Milktea, dua menu yang paling sering dipesan.</p>
+  <div class="bar"><input id="sq" type="search" placeholder="🔍 Cari minuman, misalnya matcha"><button class="fchip on" data-c="all">Semua</button><button class="fchip" data-c="sig">Signature</button><button class="fchip" data-c="tea">Tea</button><button class="fchip" data-c="fruit">Fruit Tea</button><button class="fchip" data-c="milk">Milktea</button><button class="fchip" data-c="kopi">Kopi</button><button class="fchip" data-c="segar">Segar</button><button class="fchip" data-c="hangat">Hangat</button><button class="fchip" data-c="makan">Makanan</button><button class="fchip" data-c="snack">Camilan</button><button class="fchip" data-c="paket">Paket</button><button class="fchip" data-c="fav">❤️ Favoritku</button></div>
+  <div id="nores">Minuman tidak ditemukan. Coba kata kunci lain. 🥲</div>
+  <h2>Signature Gemilang</h2><p class="sub">Racikan khas kami yang tidak kamu temukan di kedai lain.</p><div class="grid sig" data-cat="sig"></div>
+  <h2>Tea Series</h2><p class="sub">Klasik yang nggak pernah salah.</p><div class="grid tea" data-cat="tea"></div>
+  <h2>Fruit Tea Series</h2><p class="sub">Teh plus buah, seger berlipat.</p><div class="grid fruit" data-cat="fruit"></div>
+  <h2>Milktea Series</h2><p class="sub">Creamy, manis, bikin nagih.</p><div class="grid milk" data-cat="milk"></div>
+  <h2>Kopi &amp; Cokelat</h2><p class="sub">Buat yang butuh tenaga ekstra.</p><div class="grid kopi" data-cat="kopi"></div>
+  <h2>Minuman Segar</h2><p class="sub">Tanpa teh, tetap menyegarkan.</p><div class="grid segar" data-cat="segar"></div>
+  <h2>Minuman Hangat</h2><p class="sub">Cocok saat hujan.</p><div class="grid hangat" data-cat="hangat"></div>
+  <h2>Makanan Berat</h2><p class="sub">Nasi, mie, dan lainnya, dimasak saat dipesan.</p><div class="grid makan" data-cat="makan"></div>
+  <h2>Camilan</h2><p class="sub">Teman minum es teh, digoreng saat dipesan.</p><div class="grid snack" data-cat="snack"></div>
+  <h2>Paket Hemat</h2><p class="sub">Lebih murah kalau beli bareng.</p><div class="grid paket" data-cat="paket"></div>
+  <h2>Topping</h2><p class="sub">Bisa ditambahkan ke minuman apa saja saat memilih pesanan.</p>
+  <div class="card"><ul><li>Boba — Rp3.000</li><li>Jelly — Rp3.000</li><li>Pudding — Rp4.000</li><li>Oreo — Rp4.000</li><li>Cheese Foam — Rp5.000</li></ul></div>
+  <div class="note">Harga adalah perkiraan mengikuti kisaran pasar es teh jumbo di Indonesia (sekitar Rp5.000–8.000 untuk teh original, lebih tinggi untuk varian rasa). Silakan sesuaikan.</div>
+</div>
+
+<!-- CARA PESAN -->
+<div class="page" id="p-cara-pesan">
+  <h1>Cara Pesan</h1>
+  <p class="sub">Tidak perlu antre. Pesan dari rumah, tinggal ambil atau tunggu diantar.</p>
+  <div class="grid2">
+    <div class="card"><span class="pill">Opsi 1</span><h3>🚶 Ambil di kedai</h3>
+      <p class="sub">Gratis biaya tambahan. Pilih jam ambil, minuman siap saat kamu tiba (sekitar 5–10 menit setelah pesanan dikonfirmasi).</p></div>
+    <div class="card"><span class="pill">Opsi 2</span><h3>🛵 Diantar ke rumah</h3>
+      <p class="sub">Ongkir Rp5.000 untuk jarak sampai 3 km dari kedai. Tulis alamat lengkap dan patokan rumahmu.</p></div>
+  </div>
+  <h2>Langkah-langkahnya</h2>
+  <div class="grid2">
+    <div class="card"><div class="num">1</div><h3>Pilih menu</h3><p class="sub">Di halaman Menu, tekan Tambah pada minuman favoritmu.</p></div>
+    <div class="card"><div class="num">2</div><h3>Buka keranjang</h3><p class="sub">Tekan tombol kuning di kanan bawah.</p></div>
+    <div class="card"><div class="num">3</div><h3>Pilih ambil atau antar</h3><p class="sub">Isi nama. Kalau diantar, isi alamat. Kalau ambil, isi jam.</p></div>
+    <div class="card"><div class="num">4</div><h3>Kirim ke WhatsApp</h3><p class="sub">Pesan otomatis terisi. Tunggu konfirmasi dari kami, lalu bayar tunai atau transfer.</p></div>
+  </div>
+  <h2>Pertanyaan Umum</h2>
+  <details><summary>Berapa lama pesanan jadi?</summary><p class="sub">Biasanya 5–10 menit, bisa lebih lama saat ramai.</p></details>
+  <details><summary>Bayarnya bagaimana?</summary><p class="sub">Ada dua cara yang tersedia sekarang: manual lewat WhatsApp (tunai atau transfer setelah pesanan dikonfirmasi) dan QRIS di kedai. Pembayaran otomatis lewat payment gateway disiapkan sebagai pengembangan lanjutan.</p></details>
+  <details><summary>Bisa pesan banyak untuk acara?</summary><p class="sub">Bisa. Chat WhatsApp kami minimal sehari sebelumnya.</p></details>
+  <div style="margin-top:18px"><a class="btn" href="#menu">Mulai pesan 🥤</a></div>
+</div>
+
+<!-- KONTAK -->
+<div class="page" id="p-kontak">
+  <h1>Kontak &amp; Lokasi</h1>
+  <p class="lead">Ada pertanyaan, saran, atau mau pesan dalam jumlah besar? Hubungi kami lewat WhatsApp atau datang langsung ke kedai. Kami membalas pesan setiap hari pada jam buka, biasanya dalam 10 menit.</p>
+  <div class="grid2">
+    <div class="card"><h3>📍 Alamat</h3><p class="sub">Jl. Pedurungan Raya No. 13, Semarang, Jawa Tengah</p></div>
+    <div class="card"><h3>🕘 Jam buka</h3><p class="sub">Setiap hari, 09.00–21.00</p></div>
+    <div class="card"><h3>💬 WhatsApp</h3><p class="sub">0896-6077-0777</p></div>
+    <div class="card"><h3>✉️ Email</h3><p class="sub"><a href="mailto:bidzzai@gmail.com" style="color:var(--purple);font-weight:700">bidzzai@gmail.com</a></p></div>
+  </div>
+</div>
+
+
+<!-- RESELLER WEBSITE -->
+<div class="page" id="p-reseller-website">
+  <h1>Reseller Website</h1>
+  <div class="wb">
+    <div class="wbt">Jualan Website Tanpa Ribet, Kami yang Dampingi</div>
+    <p>Kamu bisa menghasilkan dari membuatkan website untuk usaha-usaha di sekitarmu. Pilih sendiri caranya: cukup membawa order dan biar tim kami yang mengerjakan, atau pakai tools dari kami untuk membuat websitenya langsung. Dua-duanya didampingi tim teknis dan tim desain kami.</p>
+    <div class="wbb"><span>20 tools siap pakai</span><span>Dibimbing tim teknis</span><span>Dibimbing tim desain</span><span>Lisensi fleksibel</span></div>
+  </div>
+  <h2>Dua Cara Menjadi Reseller</h2>
+  <div class="grid2">
+    <div class="card"><span class="pill">Tanpa lisensi</span><h3>Jalur 1: Reseller Order</h3><p>Kamu fokus mencari pelanggan dan membawa orderannya kepada kami. Seluruh pengerjaan, mulai dari desain, pembuatan, sampai perbaikan, ditangani oleh tim kami. Cocok untukmu yang jago berkomunikasi dan menjual, tetapi belum ingin berurusan dengan sisi teknis.</p><ul><li>Kamu mencari dan mendampingi pelanggan.</li><li>Tim kami membuat dan merawat websitenya.</li><li>Skema pembagian keuntungan dibicarakan langsung dengan tim kami.</li></ul></div><div class="card"><span class="pill">Dengan lisensi</span><h3>Jalur 2: Reseller Tools</h3><p>Kamu membuat websitenya sendiri memakai tools dari kami. Kamu punya kendali lebih besar terhadap proses dan hasil, dengan tetap dibimbing tim teknis dan tim desain kapan pun kamu butuh. Jalur ini memerlukan lisensi penggunaan tools.</p><ul><li>Mendapatkan 20 tools untuk membuat website.</li><li>Dibimbing tim teknis dan tim desain.</li><li>Memerlukan lisensi penggunaan, pilih paket di bawah.</li></ul></div>
+  </div>
+  <h2>Pilihan Lisensi Tools</h2>
+  <p class="lead">Semua pilihan lisensi memberi akses ke 20 tools yang sama. Bedanya hanya lama pemakaian dan harganya. Ketuk salah satu untuk memilih.</p>
+  <div class="plns" id="rplans"></div>
+  <div class="card" style="margin-top:14px"><h3>Yang Kamu Dapatkan di Semua Lisensi</h3><ul><li>Akses ke 20 tools pembuat website.</li><li>Bimbingan dari tim teknis untuk kendala dan pemakaian tools.</li><li>Bimbingan dari tim desain untuk tampilan dan gaya website.</li><li>Panduan memulai agar kamu bisa langsung praktik.</li></ul>
+    <a class="btn" id="rpwa" target="_blank" rel="noopener" href="#">Daftar Lisensi Pilihanmu</a></div>
+  <h2>Hitung Peluangmu</h2>
+  <div class="card">
+    <p>Masukkan perkiraanmu sendiri. Ini hanya simulasi sederhana dari angka yang kamu isi, bukan janji penghasilan.</p>
+    <div class="grid2" style="margin:8px 0"><label>Harga jual satu website (Rp)<br><input id="rh" type="number" min="0" value="500000" class="cin"></label><label>Perkiraan website terjual per bulan<br><input id="rj" type="number" min="0" value="2" class="cin"></label></div>
+    <div class="bigp" id="rres" style="font-size:1.4rem"></div><p class="sub" id="rnote"></p>
+  </div>
+  <h2>Gambaran 20 Tools</h2>
+  <p class="lead">Tools membantumu menyusun website dengan lebih cepat dan rapi. Berikut gambaran jenis kebutuhan yang dicakup. Daftar lengkap dan cara pakainya kami berikan saat kamu bergabung.</p>
+  <div class="grid2">
+    <div class="card"><h3>Menyusun Halaman</h3><ul><li>Pembuat halaman beranda dan halaman isi.</li><li>Pembuat daftar menu atau katalog produk.</li><li>Pembuat halaman kontak dan lokasi.</li><li>Pembuat halaman perizinan dan kebijakan.</li><li>Pembuat blog dan galeri.</li></ul></div><div class="card"><h3>Fitur Pesanan</h3><ul><li>Keranjang pesanan ke WhatsApp.</li><li>Pilihan ambil atau antar.</li><li>Pelacak status pesanan.</li><li>Riwayat dan pesanan saya.</li><li>Poin dan promo.</li></ul></div><div class="card"><h3>Tampilan dan Desain</h3><ul><li>Pilihan gaya dan tema.</li><li>Pengatur warna dan huruf.</li><li>Pembuat ilustrasi dan maskot sederhana.</li><li>Animasi dan efek gerak.</li><li>Mode gelap dan tampilan HP.</li></ul></div><div class="card"><h3>Teknis dan Pendukung</h3><ul><li>Pengatur judul dan deskripsi agar mudah dicari.</li><li>Penghubung WhatsApp dan peta.</li><li>Pengecek tampilan di berbagai layar.</li><li>Panduan keamanan dasar.</li><li>Pengatur PIN panel penjual.</li></ul></div>
+  </div>
+  <h2>Bimbingan dari Tim Kami</h2>
+  <div class="grid2">
+    <div class="card"><h3>Tim Teknis</h3><p>Membantumu memahami cara kerja tools, menyelesaikan kendala, mengatur sambungan seperti WhatsApp dan domain, serta menjawab pertanyaan saat websitemu bermasalah.</p></div><div class="card"><h3>Tim Desain</h3><p>Membantumu memilih gaya, warna, dan tata letak yang sesuai karakter usaha pelangganmu, serta memberi masukan agar hasil akhirnya terlihat rapi dan menarik.</p></div>
+  </div>
+  <h2>Alur Bergabung</h2>
+  <div class="grid2">
+    <div class="card"><h3>1. Pilih jalur</h3><p>Tentukan mau menjadi Reseller Order atau Reseller Tools.</p></div><div class="card"><h3>2. Pilih lisensi</h3><p>Untuk jalur tools, pilih lisensi bulanan, 3 bulan, tahunan, atau selamanya.</p></div><div class="card"><h3>3. Daftar dan bayar</h3><p>Hubungi kami lewat WhatsApp, lalu lakukan pembayaran sesuai arahan admin.</p></div><div class="card"><h3>4. Aktivasi dan bimbingan</h3><p>Akses tools diaktifkan dan kamu mendapat bimbingan awal dari tim teknis dan tim desain.</p></div>
+  </div>
+  <h2>Ketentuan Lisensi</h2>
+  <div class="card"><ul><li>Lisensi diberikan untuk penggunaan tools, bukan untuk memiliki atau menerima source code tools.</li><li>Lisensi bersifat pribadi dan tidak boleh dipinjamkan, dibagikan, atau dijual ulang kepada orang lain.</li><li>Lisensi bulanan, 3 bulanan, dan tahunan berlaku sesuai masa yang dipilih, dan akses berakhir bila tidak diperpanjang.</li><li>Lisensi selamanya dibayar sekali tanpa perpanjangan, selama tools tersedia dan ketentuan dipatuhi.</li><li>Penggunaan tools untuk hal yang melanggar hukum atau merugikan pihak lain tidak diperbolehkan dan dapat membuat lisensi dicabut.</li><li>Rincian lengkap ketentuan disepakati bersama saat pendaftaran.</li></ul></div>
+  <h2>Pertanyaan Seputar Reseller</h2>
+  <details><summary>Apa bedanya Reseller Order dan Reseller Tools?</summary><p class="sub">Reseller Order membawa orderan dan pengerjaan ditangani tim kami. Reseller Tools membuat websitenya sendiri memakai tools kami dan perlu lisensi.</p></details>
+  <details><summary>Apakah saya perlu bisa membuat website?</summary><p class="sub">Tidak harus. Tim teknis dan tim desain kami membimbingmu dari awal.</p></details>
+  <details><summary>Kalau lisensi saya habis, bagaimana?</summary><p class="sub">Kamu bisa memperpanjang. Lisensi selamanya tidak perlu diperpanjang.</p></details>
+  <details><summary>Lisensi mana yang paling hemat?</summary><p class="sub">Per bulan, lisensi tahunan paling murah dibanding bulanan dan 3 bulanan. Lisensi selamanya cocok kalau kamu berencana memakainya dalam jangka panjang.</p></details>
+  <details><summary>Apakah saya mendapat source code tools?</summary><p class="sub">Tidak. Lisensi memberi hak memakai tools, bukan memiliki kodenya.</p></details>
+  <div class="wb" style="text-align:center">
+    <div class="wbt">Siap Jadi Reseller Website?</div>
+    <p>Hubungi kami, ceritakan latar belakangmu, dan kami bantu pilihkan jalur yang paling cocok.</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://wa.me/6289660770777?text=Halo%20Tim%20Solusi%20Digital%2C%20saya%20tertarik%20menjadi%20reseller%20website.%20Boleh%20minta%20penjelasan%3F">Chat Tim Solusi Digital</a>
+    <a class="btn" style="background:var(--mint)" target="_blank" rel="noopener" href="https://wa.me/6287848234650?text=Halo%20Admin%20Desain%2C%20saya%20tertarik%20menjadi%20reseller%20website%20dan%20ingin%20bertanya%20soal%20desain.">Chat Admin Desain</a>
+  </div>
+</div>
+
+<!-- PESAN WEBSITE -->
+<div class="page" id="p-pesan-website">
+  <h1>Mau Pesan Website Seperti Ini?</h1>
+  <p class="lead">Kalau kamu sedang melihat website kedai ini dan berpikir, "Saya juga mau punya yang seperti ini untuk usaha saya", kamu datang ke halaman yang tepat. Website yang sedang kamu buka ini adalah contoh nyata dari apa yang bisa kami buatkan untuk usahamu, lengkap dengan menu, keranjang pesanan, pelacak status, poin hadiah, dan banyak hal lain yang membuat pelanggan betah.</p>
+  <div style="display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 4px">
+    <a class="btn" target="_blank" rel="noopener" href="https://wa.me/6289660770777?text=Halo%20Tim%20Solusi%20Digital%2C%20saya%20tertarik%20memesan%20website%20seperti%20website%20Teh%20Jumbo%20Gemilang.%20Boleh%20konsultasi%3F">Chat Tim Solusi Digital</a>
+    <a class="btn" style="background:var(--mint)" target="_blank" rel="noopener" href="https://wa.me/6287848234650?text=Halo%20Admin%20Desain%2C%20saya%20ingin%20bertanya%20soal%20desain%20website%20untuk%20usaha%20saya.">Chat Admin Desain</a>
+    <a class="btn" style="background:var(--yellow)" target="_blank" rel="noopener" href="https://www-diginusa-supplier.lovable.app/">Lihat Karya Kami</a>
+  </div>
+  <div class="wb">
+    <div class="wbt">Usahamu Layak Tampil Keren di Layar Pelanggan</div>
+    <p>Bayangkan pelangganmu membuka ponsel, menemukan usahamu, melihat menu yang rapi, memilih sendiri, dan pesanannya langsung masuk ke WhatsAppmu. Kamu tidak perlu lagi menjawab "harganya berapa?" berulang-ulang. Itu bukan mimpi, itu yang kamu lihat di website ini.</p>
+    <div class="wbb"><span>Konsultasi tanpa kewajiban</span><span>Revisi sampai kamu cocok</span><span>Nyaman di HP dan laptop</span><span>Terhubung ke WhatsApp</span><span>Pendampingan setelah jadi</span></div>
+  </div>
+  <h2>Tanpa Website vs Dengan Website</h2>
+  <div class="grid2">
+    <div class="card"><span class="pill" style="background:#ff8a80">Tanpa website</span><ul><li>✗ Pelanggan baru sulit menemukan dan memastikan usahamu benar-benar ada.</li><li>✗ Kamu menjawab pertanyaan harga dan menu yang sama berkali-kali.</li><li>✗ Pesanan tercecer di banyak chat dan mudah terlewat.</li><li>✗ Usahamu tampak seperti usaha dadakan, bukan usaha yang matang.</li><li>✗ Promo dan informasi baru hanya sampai ke orang yang kebetulan melihat.</li></ul></div>
+    <div class="card"><span class="pill">Dengan website</span><ul><li>✓ Usahamu bisa ditemukan dan dipelajari kapan saja, bahkan saat kedai tutup.</li><li>✓ Menu, harga, jam buka, dan alamat sudah jelas tanpa perlu ditanya.</li><li>✓ Pesanan tersusun rapi dengan nama, pilihan, dan total yang sudah dihitung.</li><li>✓ Perizinan, kebijakan, dan garansi yang tertata membuat pelanggan percaya.</li><li>✓ Promo dan menu baru tinggal diperbarui di satu tempat.</li></ul></div>
+  </div>
+  <h2>Coba Hitung Sendiri</h2>
+  <div class="card">
+    <p>Masukkan perkiraanmu sendiri untuk melihat gambaran kasar. Ini sekadar simulasi dari angka yang kamu isi, bukan janji hasil.</p>
+    <div class="grid2" style="margin:8px 0">
+      <label>Perkiraan pengunjung website per bulan<br><input id="cv" type="number" min="0" value="300" class="cin"></label>
+      <label>Berapa persen yang memesan?<br><input id="cp" type="number" min="0" max="100" value="5" class="cin"></label>
+      <label>Rata-rata nilai satu pesanan (Rp)<br><input id="cn" type="number" min="0" value="25000" class="cin"></label>
+    </div>
+    <div class="bigp" id="cres" style="font-size:1.6rem"></div>
+    <p class="sub" id="cnote"></p>
+  </div>
+  <h2>Website yang Bekerja untuk Usahamu</h2>
+  <div class="card">
+    <p>Banyak pemilik usaha kecil merasa website itu mahal, rumit, dan hanya untuk perusahaan besar. Kenyataannya, hari ini pelanggan mencari tempat makan, minum, dan belanja lewat ponsel mereka lebih dulu sebelum datang. Kalau usahamu tidak muncul rapi di layar mereka, kamu kehilangan calon pembeli yang sebenarnya sudah ada di dekatmu.</p>
+    <p>Website yang baik bukan sekadar kumpulan gambar. Ia menjelaskan siapa kamu, apa yang kamu jual, berapa harganya, bagaimana cara memesannya, dan mengapa orang boleh percaya padamu. Itulah yang kami bangun: sebuah etalase digital yang buka 24 jam, tidak pernah lelah menjawab pertanyaan yang sama, dan membuat setiap pesanan masuk dengan rapi lewat WhatsApp yang sudah kamu pakai setiap hari.</p>
+  </div>
+  <h2>Yang Kamu Dapatkan</h2>
+  <div class="grid2">
+    <div class="card"><h3>Tampilan yang Menarik dan Berkarakter</h3><p>Warna, huruf, maskot, dan animasi disesuaikan dengan kepribadian usahamu, jadi tidak terlihat seperti cetakan template yang dipakai ribuan orang lain.</p></div><div class="card"><h3>Katalog Menu atau Produk</h3><p>Daftar produk lengkap dengan gambar, deskripsi, harga, kategori, pencarian, dan penyaringan, sehingga pelanggan cepat menemukan apa yang mereka mau.</p></div><div class="card"><h3>Keranjang dan Pesan ke WhatsApp</h3><p>Pelanggan memilih produk, mengatur pilihan seperti ukuran atau tingkat manis, lalu pesanan tersusun otomatis menjadi pesan WhatsApp yang rapi dan siap kamu proses.</p></div><div class="card"><h3>Pilihan Ambil atau Antar</h3><p>Pelanggan bisa memilih ambil di tempat atau minta diantar, lengkap dengan ongkos kirim dan perkiraan waktu yang jelas sebelum memesan.</p></div><div class="card"><h3>Pelacak Status Pesanan</h3><p>Tampilan lingkaran progres seperti aplikasi pesan antar membuat pelanggan tenang karena tahu pesanannya sedang dibuat, disiapkan, atau diantar.</p></div><div class="card"><h3>Poin dan Promo</h3><p>Dompet poin, kartu stempel, dan halaman promo mendorong pelanggan kembali lagi dan lagi tanpa kamu perlu mengeluarkan biaya iklan besar.</p></div><div class="card"><h3>Riwayat dan Pesanan Saya</h3><p>Pelanggan dapat melihat catatan pesanan, pembatalan, dan perubahan status dalam satu tempat yang mudah dibuka kapan saja.</p></div><div class="card"><h3>Halaman Perizinan dan Legal</h3><p>Tempat menaruh NIB, sertifikat halal, kebijakan privasi, syarat dan ketentuan, serta garansi, supaya usahamu tampak resmi dan layak dipercaya.</p></div><div class="card"><h3>Nyaman di HP dan Laptop</h3><p>Tampilan menyesuaikan layar apa pun, dengan sidebar yang bisa dibuka-tutup, digeser, dan di-scroll, serta mode gelap untuk kenyamanan mata.</p></div><div class="card"><h3>Panel Penjual dengan PIN</h3><p>Area khusus pemilik untuk memantau pesanan dan mengoreksi status, dilindungi PIN. Penggantian PIN dilakukan lewat permintaan ke tim kami.</p></div>
+  </div>
+  <h2>Keuntungan dan Risiko Punya Website</h2>
+  <div class="grid2">
+    <div class="card"><span class="pill">Keuntungan</span><ul><li>Usahamu bisa ditemukan dan dipelajari pelanggan kapan saja, bahkan saat kedai tutup.</li><li>Citra usaha terlihat lebih matang dan terpercaya karena informasinya lengkap dan tertata.</li><li>Kamu memegang kendali penuh atas tampilan, isi, dan aturan, tanpa bergantung pada kebijakan platform lain.</li><li>Pesanan masuk lebih rapi, sehingga mengurangi salah paham dan pekerjaan menjawab pertanyaan berulang.</li><li>Tanpa komisi platform pada penjualan yang kamu terima langsung.</li><li>Bisa dikembangkan bertahap, dari katalog sederhana sampai poin, pelacak pesanan, dan pembayaran online.</li></ul></div>
+    <div class="card"><span class="pill" style="background:#ff8a80">Risiko</span><ul><li>Ada biaya pembuatan serta biaya tahunan untuk domain dan hosting, yang harus dipertimbangkan sebelum mulai.</li><li>Website tidak otomatis ramai. Tanpa promosi, pengunjungnya bisa sedikit di awal.</li><li>Informasi yang tidak diperbarui, misalnya harga lama atau menu yang sudah habis, bisa membuat pelanggan kecewa.</li><li>Ada tanggung jawab menjaga data dan keamanan, termasuk dokumen pribadi untuk pendaftaran payment gateway.</li><li>Ketergantungan pada pihak ketiga seperti penyedia hosting dan domain. Kalau lalai memperpanjang, website bisa mati.</li><li>Pembayaran online butuh dokumen, verifikasi, dan biaya per transaksi dari penyedia.</li></ul></div>
+  </div>
+  <h2>Kelebihan dan Kekurangan Website</h2>
+  <div class="grid2">
+    <div class="card"><span class="pill">Kelebihan</span><ul><li>Etalase 24 jam yang tidak pernah lelah menjawab pertanyaan.</li><li>Tampilan dan fitur bisa disesuaikan dengan karakter usaha.</li><li>Menyimpan banyak informasi sekaligus: menu, harga, perizinan, garansi, kebijakan, dan cerita usaha.</li><li>Cocok menjadi pusat dari semua kanal lain, karena media sosial dan iklan bisa mengarah ke sini.</li><li>Mudah dibagikan lewat satu tautan.</li></ul></div>
+    <div class="card"><span class="pill" style="background:#ff8a80">Kekurangan</span><ul><li>Butuh waktu dan bahan awal seperti daftar menu, foto, dan teks.</li><li>Perlu promosi agar dikenal, karena tidak langsung ramai seperti marketplace.</li><li>Perlu perawatan rutin agar isinya selalu benar.</li><li>Fitur lanjutan seperti login, database, dan pembayaran otomatis membutuhkan pengembangan tambahan.</li><li>Hasilnya bergantung pada kualitas isi, bukan sekadar adanya website.</li></ul></div>
+  </div>
+  <h2>Website vs Media Sosial vs Marketplace</h2>
+  <p class="lead">Ketiganya bukan musuh. Masing-masing punya peran, dan yang terbaik sering kali memakai ketiganya sekaligus. Berikut perbandingan garis besarnya.</p>
+  <div class="tw"><table><tr><th></th><th>Website sendiri</th><th>Media sosial</th><th>Marketplace atau aplikasi pesan antar</th></tr><tr><td>Siapa yang mengendalikan?</td><td>Sepenuhnya kamu. Tampilan, isi, dan aturan ditentukan sendiri.</td><td>Dibatasi aturan dan tampilan platform. Akun bisa dibatasi atau berubah kebijakan.</td><td>Aturan, tampilan, dan urutan tampil ditentukan platform.</td></tr><tr><td>Biaya awal</td><td>Ada biaya pembuatan, domain, dan hosting (kecuali memakai layanan gratis).</td><td>Umumnya gratis untuk membuat akun.</td><td>Umumnya gratis mendaftar, tetapi ada syarat toko.</td></tr><tr><td>Biaya per transaksi</td><td>Tanpa komisi platform. Payment gateway, bila dipakai, punya biaya sendiri.</td><td>Biasanya tanpa komisi kalau transaksi di luar platform.</td><td>Biasanya ada komisi dan biaya layanan, besarnya ditentukan platform.</td></tr><tr><td>Kesan profesional dan citra usaha</td><td>Kuat. Menampilkan identitas, perizinan, dan kebijakan secara lengkap.</td><td>Cukup baik untuk kesan harian, tetapi informasi sering tercecer di unggahan.</td><td>Seragam. Toko sulit dibedakan dari pesaing di halaman yang sama.</td></tr><tr><td>Pengunjung bawaan</td><td>Awalnya sepi. Perlu dipromosikan agar dikenal.</td><td>Ada jangkauan dari pengikut dan algoritma, tetapi tidak pasti.</td><td>Sudah ramai pembeli yang memang berniat belanja.</td></tr><tr><td>Ditemukan lewat Google</td><td>Bisa, bila isinya rapi dan terus diperbarui.</td><td>Terbatas. Isinya sulit dicari kembali.</td><td>Ditemukan di dalam platform, tidak selalu di Google.</td></tr><tr><td>Data dan hubungan pelanggan</td><td>Pesanan masuk langsung ke WhatsAppmu, kamu pegang kontaknya.</td><td>Kamu punya interaksi, tetapi data tetap di platform.</td><td>Data pelanggan umumnya dibatasi platform.</td></tr><tr><td>Kemudahan memulai</td><td>Perlu persiapan konten dan proses pembuatan.</td><td>Paling cepat. Bisa mulai hari ini.</td><td>Cukup cepat, tetapi ada proses verifikasi toko.</td></tr><tr><td>Perawatan</td><td>Perlu memperbarui menu, harga, dan menjaga domain serta hosting.</td><td>Perlu rajin mengunggah agar tetap terlihat.</td><td>Perlu mengelola stok, ulasan, dan promosi platform.</td></tr></table></div>
+  <div class="card" style="margin-top:14px"><h3>Kesimpulannya</h3><p>Media sosial bagus untuk dikenal dan menjaga kedekatan, marketplace bagus untuk menjangkau pembeli yang sudah ingin belanja, dan website bagus sebagai rumah resmi usahamu tempat semuanya bermuara. Banyak usaha memulai dari media sosial, lalu membangun website agar tampil lebih profesional, lebih mandiri, dan tidak sepenuhnya bergantung pada satu platform.</p></div>
+  <h2>Cocok untuk Usaha Apa Saja</h2>
+  <div class="card"><p>Contoh yang kamu lihat di sini adalah kedai es teh, tetapi kerangkanya fleksibel. Kami bisa menyesuaikannya untuk berbagai jenis usaha berikut ini.</p><ul><li>Kedai minuman, kafe, warung kopi, dan toko roti.</li><li>Warung makan, katering, dan usaha makanan rumahan.</li><li>Toko kelontong, toko pakaian, dan toko oleh-oleh.</li><li>Jasa seperti laundry, bengkel, salon, dan les privat.</li><li>Komunitas, event, dan usaha baru yang ingin tampil profesional sejak hari pertama.</li></ul></div>
+  <h2>Estimasi Biaya</h2>
+  <p class="lead">Berikut kisaran biaya pembuatan website beserta manfaat yang kamu terima. Semua paket <b>sudah termasuk revisi</b>, dan harganya <b>bisa dinegosiasikan</b> sesuai kebutuhan dan anggaranmu.</p>
+  <div class="grid2">
+    <div class="card"><span class="pill">Paket Kedai</span><div class="bigp" style="font-size:1.8rem;margin:6px 0">Rp350.000 – Rp500.000</div>
+      <p>Untuk kedai dan usaha kecil seperti contoh yang sedang kamu lihat.</p>
+      <b>Yang kamu dapatkan</b><ul><li>Beranda, daftar menu atau produk beserta harga.</li><li>Keranjang pesanan yang terkirim rapi ke WhatsApp.</li><li>Pilihan ambil atau antar dan perkiraan ongkos.</li><li>Halaman kontak, lokasi, dan jam buka.</li><li>Halaman perizinan dan kebijakan dasar.</li><li>Tampilan nyaman di HP dan laptop.</li><li><b>Sudah termasuk revisi.</b></li></ul>
+      <b>Manfaatnya untuk usahamu</b><ul><li>Pelanggan melihat menu dan harga sendiri, jadi kamu tidak perlu menjawab pertanyaan yang sama berulang-ulang.</li><li>Pesanan masuk lengkap dan rapi, sehingga salah paham berkurang.</li><li>Usahamu tampak lebih resmi dan lebih dipercaya calon pelanggan.</li><li>Hemat waktu karena informasi cukup dibagikan lewat satu tautan.</li><li>Bisa ditemukan dan dipelajari kapan saja, bahkan saat kedai tutup.</li></ul><b>Dukungan teknis</b><ul><li>Bantuan memperbaiki kendala dasar setelah website jalan.</li><li>Pembaruan menu, harga, dan jam buka dikerjakan tim kami lewat permintaanmu.</li><li>Bantuan memasang dan menghubungkan domain bila dipakai.</li></ul></div>
+    <div class="card"><span class="pill" style="background:var(--pink);color:#fff">Paket Lengkap</span><div class="bigp" style="font-size:1.8rem;margin:6px 0">Rp500.000 – Rp1.000.000</div>
+      <p>Untuk usaha yang lebih besar atau butuh fitur lebih banyak.</p>
+      <b>Yang kamu dapatkan</b><ul><li>Semua yang ada di Paket Kedai.</li><li>Lebih banyak halaman seperti blog, galeri, dan ulasan.</li><li>Pelacak status pesanan dan riwayat.</li><li>Dompet poin, promo, dan fitur racik atau kustom produk.</li><li>Panel penjual dengan PIN.</li><li>Animasi, maskot, dan ilustrasi yang disesuaikan.</li><li>Pendampingan pengajuan payment gateway.</li><li><b>Sudah termasuk revisi.</b></li></ul>
+      <b>Manfaatnya untuk usahamu</b><ul><li>Pelanggan betah karena website terasa interaktif seperti aplikasi.</li><li>Pelacak status mengurangi chat “pesanan saya sudah sampai mana?”.</li><li>Poin dan promo mendorong pelanggan kembali membeli.</li><li>Panel penjual memudahkan memantau pesanan.</li><li>Citra usaha lebih kuat dan lebih berbeda dari pesaing.</li><li>Siap berkembang ke pembayaran otomatis kapan pun kamu butuh.</li></ul><b>Dukungan teknis</b><ul><li>Semua dukungan di Paket Kedai.</li><li>Pengecekan keamanan dan kecepatan sebelum website dirilis.</li><li>Bantuan domain, hosting, dan salinan cadangan.</li><li>Pendampingan teknis saat menghubungkan pembayaran otomatis.</li></ul></div>
+  </div>
+  <h2>Benefit Teknis dan Dukungan</h2>
+  <p class="lead">Website yang bagus bukan hanya soal tampilan. Yang membuatmu tenang adalah ada orang yang mengurus sisi teknisnya, terutama ketika ada kendala. Inilah yang kamu terima di balik layar.</p>
+  <div class="grid2">
+    <div class="card"><h3>Penanganan Kendala</h3><p>Website tidak bisa dibuka, tombol tidak berfungsi, atau tampilan berantakan di HP tertentu? Laporkan lewat WhatsApp, kami cari penyebabnya dan memperbaikinya, tanpa kamu perlu memahami istilah teknis.</p></div><div class="card"><h3>Panduan dan Layanan Pembaruan</h3><p>Kami menjelaskan cara memakai semua fitur websitemu, dan cara mengajukan perubahan menu, harga, jam buka, atau promo. Semua pembaruan dikerjakan tim kami, jadi kamu cukup mengirim permintaan lewat WhatsApp.</p></div><div class="card"><h3>Domain dan Hosting Terurus</h3><p>Kami membantu memilih, memasang, dan mengingatkan masa perpanjangan agar website tidak mati mendadak karena lupa memperpanjang.</p></div><div class="card"><h3>Ringan dan Cepat Dibuka</h3><p>Halaman disusun supaya tetap lancar di jaringan seluler biasa, karena banyak pelanggan membuka website dari ponsel dengan sinyal yang tidak selalu kuat.</p></div><div class="card"><h3>Cocok di Berbagai Perangkat</h3><p>Tampilan diuji pada beberapa ukuran layar dan browser populer, sehingga pelanggan dengan HP berbeda tetap melihat website yang rapi.</p></div><div class="card"><h3>Keamanan Dasar</h3><p>Kami membantu mengaktifkan sambungan aman (HTTPS) bila hosting mendukung, melindungi panel penjual dengan PIN, dan tidak menyimpan data sensitif pelanggan di website bila memang tidak perlu.</p></div><div class="card"><h3>Salinan Cadangan</h3><p>File website disimpan sebagai cadangan supaya bisa dikembalikan jika terjadi salah ubah atau gangguan.</p></div><div class="card"><h3>Integrasi yang Dibutuhkan</h3><p>Penghubung ke WhatsApp, tautan peta, dan, bila kamu butuh, pembayaran otomatis lewat payment gateway, dipasang dan diuji sebelum dipakai pelanggan.</p></div><div class="card"><h3>Dasar-Dasar Agar Mudah Dicari</h3><p>Judul, deskripsi, dan susunan halaman kami rapikan agar mudah dipahami mesin pencari. Ini membantu usahamu dikenali, tetapi kami tidak menjanjikan peringkat tertentu.</p></div><div class="card"><h3>Pemantauan Awal</h3><p>Setelah website mulai dipakai, kami memantau beberapa hari pertama untuk memastikan tidak ada kendala yang terlewat dari pengujian.</p></div>
+  </div>
+  <h2>Kendala yang Biasa Dialami dan Cara Kami Membantu</h2>
+  <p class="lead">Setiap website pasti pernah mengalami kendala. Yang penting adalah kamu tahu penyebabnya dan ada yang siap membantu. Berikut yang paling sering terjadi.</p>
+  <div class="tw"><table><tr><th>Kendala yang biasa terjadi</th><th>Penyebab umum</th><th>Bantuan dari kami</th></tr><tr><td>Website tidak bisa dibuka</td><td>Domain atau hosting kedaluwarsa, atau ada gangguan di penyedia.</td><td>Kami cek penyebabnya, membantu perpanjangan, atau menghubungi penyedia.</td></tr><tr><td>Tampilan berantakan di HP tertentu</td><td>Ukuran layar atau browser yang berbeda-beda.</td><td>Kami uji di beberapa ukuran layar lalu menyesuaikan tampilannya.</td></tr><tr><td>Pesanan tidak masuk ke WhatsApp</td><td>Nomor tujuan salah atau aplikasi WhatsApp belum terpasang di perangkat pelanggan.</td><td>Kami periksa nomor dan format tautan, lalu memperbaikinya.</td></tr><tr><td>Harga atau menu masih yang lama</td><td>Belum sempat diperbarui.</td><td>Kirim permintaan ke tim kami, lalu kami perbarui.</td></tr><tr><td>Website terasa lambat</td><td>Gambar terlalu besar atau jaringan pelanggan sedang lemah.</td><td>Kami kecilkan ukuran gambar dan meringkas halaman yang berat.</td></tr><tr><td>Gambar tidak muncul</td><td>Ukuran file terlalu besar atau formatnya tidak didukung.</td><td>Kami ubah formatnya dan memasangnya ulang.</td></tr><tr><td>Lupa PIN panel penjual</td><td>PIN terlupakan atau sudah ingin diganti.</td><td>Kami bantu mengatur ulang PIN dengan aman.</td></tr><tr><td>Pengajuan payment gateway ditolak</td><td>Dokumen kurang jelas atau data tidak cocok dengan rekening.</td><td>Kami periksa dokumen bersamamu, memperbaiki kekurangannya, lalu mengajukan ulang.</td></tr><tr><td>Fitur tidak tersimpan setelah ganti perangkat</td><td>Sebagian data hanya tersimpan di perangkat pengguna.</td><td>Kami jelaskan batasannya dan, bila perlu, menyarankan pengembangan lanjutan.</td></tr></table></div>
+  <div class="card" style="margin-top:14px"><span class="pill">Sudah termasuk</span><h3>Soal Revisi</h3>
+    <p>Kamu tidak perlu khawatir kalau hasilnya belum pas di percobaan pertama, karena revisi sudah masuk dalam harga di semua paket. Setelah kami menunjukkan hasil awal, kamu mencoba websitenya, menuliskan semua catatanmu, lalu kami memperbaikinya sampai kamu merasa cocok.</p><ul><li>Yang bisa direvisi: teks, nama dan harga menu, warna, urutan halaman, ukuran huruf, dan penyesuaian tata letak.</li><li>Jumlah dan batas revisi yang wajar kita sepakati bersama di awal supaya prosesnya jelas bagi kedua pihak.</li><li>Perubahan besar seperti mengganti konsep atau gaya total dari nol, atau menambah fitur baru yang tidak ada di kesepakatan awal, dihitung terpisah.</li></ul></div>
+  <h2>Source Code, Pembaruan, dan Tanggung Jawab</h2>
+  <p class="lead">Bagian ini menjelaskan dengan terbuka bagaimana kami memperlakukan kode di balik websitemu, siapa yang bertanggung jawab atas pembaruan, dan di mana batas tanggung jawab kami. Kami menuliskannya selengkap mungkin supaya tidak ada salah paham di kemudian hari.</p>
+  <div class="grid2">
+    <div class="card"><span class="pill">Penting dipahami</span><h3>Kebijakan Umum</h3><p>Website yang kamu pesan dibuat, dirawat, dan dikembangkan oleh tim kami. Pada paket standar, source code (berkas kode di balik website) tidak ikut diserahkan dan tidak kami perjualbelikan secara bebas. Yang kamu terima adalah website jadi yang siap dipakai beserta layanan pendampingan di sekelilingnya.</p></div><div class="card"><h3>Mengapa Begitu?</h3><p>Kami sangat melindungi pelanggan kami. Kode yang berpindah tangan tanpa kendali bisa berakhir di tangan yang tidak bertanggung jawab, diubah sembarangan, atau dipasang tanpa pengamanan, dan yang paling dirugikan adalah pemilik usaha serta pelanggannya sendiri.</p><p>Dengan mengelolanya sendiri, kami bisa menjaga mutu, mencatat setiap perubahan, dan mengamankan website dengan benar.</p></div>
+  </div>
+  <h2>Kapan Source Code Bisa Diberikan?</h2>
+  <p class="lead">Source code bukan tidak mungkin diberikan, tetapi hanya dalam kondisi tertentu dan dengan syarat yang jelas.</p>
+  <div class="tw"><table><tr><th>Siapa</th><th>Status</th><th>Penjelasan</th></tr><tr><td>Pelanggan baru dengan perjanjian di awal</td><td><b>Bisa</b></td><td>Source code disepakati secara tertulis sebelum pengerjaan dimulai, disertai DP awal. Biayanya terpisah dari harga paket.</td></tr><tr><td>Pelanggan lama yang sudah lama bekerja sama</td><td><b>Bisa mengajukan</b></td><td>Diajukan lewat permintaan, ditinjau berdasarkan lamanya kerja sama dan riwayat yang baik, lalu dituangkan dalam perjanjian.</td></tr><tr><td>Pelanggan baru tanpa perjanjian di awal</td><td><b>Belum bisa</b></td><td>Pada tahap awal kerja sama, source code belum dapat diberikan. Kami perlu mengenal dan membangun kepercayaan lebih dulu.</td></tr></table></div>
+  <div class="grid2" style="margin-top:14px">
+    <div class="card"><h3>Jalur 1: Perjanjian di Awal</h3><p>Kalau sejak awal kamu sudah tahu ingin memegang source code, sampaikan sebelum pengerjaan dimulai. Kita tuangkan dalam perjanjian tertulis, dan kamu membayar DP awal sebagai tanda keseriusan. Besaran DP dan harga akhirnya dibicarakan bersama karena berbeda dari harga paket biasa.</p></div><div class="card"><h3>Jalur 2: Pelanggan Lama</h3><p>Pelanggan yang sudah lama bekerja sama dan punya riwayat yang baik boleh mengajukan permintaan source code. Kami menilai lamanya kerja sama dan kelancaran selama ini, lalu menyiapkan perjanjian penyerahan secara tertulis.</p></div>
+  </div>
+  <div class="card" style="margin-top:14px"><h3>Ketentuan Penyerahan Source Code</h3><ul><li>Penyerahan hanya dilakukan setelah ada perjanjian tertulis yang disetujui kedua pihak.</li><li>DP awal dibayarkan di muka untuk perjanjian di awal, dan pelunasan diselesaikan sebelum serah terima.</li><li>Biaya source code dihitung terpisah dan tidak termasuk dalam kisaran harga paket di halaman ini.</li><li>Perjanjian menjelaskan apa saja yang diserahkan, cara penyerahannya, dan batas penggunaannya.</li><li>Setelah diserahkan, kode tidak boleh dipakai untuk mengaku sebagai buatan pihak lain atau diperjualbelikan ulang tanpa izin tertulis.</li><li>Detail lengkap selalu dibahas bersama dan ditulis dalam perjanjian, bukan hanya lewat obrolan.</li></ul></div>
+  <h2>Soal Pembaruan dan Keamanan Siber</h2>
+  <div class="grid2">
+    <div class="card"><h3>Selama Masih Kami Kelola</h3><p>Semua pembaruan, mulai dari mengganti menu, harga, teks, gambar, sampai menambah fitur, dilakukan oleh tim kami. Kirim permintaanmu lewat WhatsApp, kami kerjakan, lalu kami kabari begitu selesai. Cakupan perubahan kecil dalam masa pendampingan kita sepakati di awal, sedangkan perubahan di luar itu mengikuti kesepakatan biaya.</p></div><div class="card"><h3>Tetap Dijaga Walau Tidak Ada Pembaruan</h3><p>Meski kamu belum meminta pembaruan apa pun, kami tetap menjaga keamanan siber (cyber) websitemu selama masih dalam pengelolaan kami. Itu mencakup memantau kendala, menutup celah yang kami ketahui, dan menjaga agar sambungan serta pengaturan dasarnya tetap aman.</p></div>
+  </div>
+  <div class="card" style="margin-top:14px"><span class="pill" style="background:#ff8a80">Batas tanggung jawab</span><h3>Setelah Source Code Diserahkan</h3>
+    <p>Begitu source code berpindah ke tanganmu, website itu sudah bukan lagi dalam pengelolaan kami. Sejak saat itu, tanggung jawab teknis dan keamanan sibernya ikut berpindah kepada pemegang kode. Artinya kami melepaskan tanggung jawab atas hal-hal berikut:</p><ul><li>Kendala teknis, error, atau kerusakan yang muncul sesudah serah terima.</li><li>Peretasan, kebocoran data, atau celah keamanan yang terjadi sesudah serah terima.</li><li>Perubahan, penambahan, atau penghapusan kode yang dilakukan kamu sendiri atau pihak lain.</li><li>Pembaruan dan pemeliharaan, kecuali ada perjanjian dukungan terpisah yang disepakati secara tertulis.</li></ul><p>Karena itu, sebelum meminta source code, pastikan kamu atau tim yang kamu percaya sanggup merawat dan mengamankannya.</p></div>
+  <h2>Jasa Perbaikan Setelah Source Code Berpindah Tangan</h2>
+  <p class="lead">Kami melepaskan tanggung jawab teknis begitu kode diserahkan, tetapi bukan berarti kamu ditinggal sendirian. Kalau suatu saat kodenya bermasalah, entah karena salah ubah, dibobol pihak lain, atau error yang tidak kamu pahami, kamu tetap bisa meminta bantuan kami sebagai jasa tersendiri.</p>
+  <div class="grid2">
+    <div class="card"><h3>Mengembalikan ke Kondisi Awal</h3><p>Kode terlanjur diubah-ubah sampai tampilan atau fitur rusak? Kami bantu memulihkannya ke kondisi awal seperti saat pertama diserahkan, sehingga kamu bisa memulai lagi dari titik yang aman.</p></div><div class="card"><h3>Fix the Bug</h3><p>Ada tombol yang tidak berfungsi, halaman yang error, atau fitur yang tidak berjalan sebagaimana mestinya? Kami cari sumber masalahnya, memperbaikinya, lalu mengujinya sampai berjalan normal.</p></div><div class="card"><h3>Perbaikan Setelah Kebobolan</h3><p>Kalau websitemu diretas atau dicurigai bocor, kami bantu memeriksa celahnya, membersihkan yang perlu dibersihkan, dan memperkuat pengamanannya supaya kejadian yang sama sulit terulang.</p></div><div class="card"><h3>Menambah atau Mengubah Fitur</h3><p>Butuh fitur baru atau perubahan pada fitur yang sudah ada setelah kode ada di tanganmu? Kami kerjakan sesuai kebutuhan, dan harganya dihitung per fitur.</p></div>
+  </div>
+  <div class="card" style="margin-top:14px"><span class="pill" style="background:var(--pink);color:#fff">Biaya jasa</span><div class="bigp" style="font-size:1.8rem;margin:6px 0">Mulai dari Rp150.000</div>
+    <p>Angka ini berlaku per fitur atau per kendala yang diperbaiki. Besaran akhirnya kami tentukan setelah memeriksa tingkat kerumitannya, misalnya seberapa parah kerusakannya, seberapa banyak bagian yang terdampak, dan apakah ada cadangan yang bisa dipakai.</p>
+    <b>Alurnya</b><ul><li>Kamu menceritakan masalahnya lewat WhatsApp dan mengirim kode atau akses yang diperlukan.</li><li>Kami memeriksa dan menjelaskan penyebabnya dengan bahasa yang mudah dipahami.</li><li>Kami menyampaikan estimasi biaya sebelum mengerjakan, dan baru bekerja setelah kamu setuju.</li><li>Kami memperbaiki, menguji, lalu menyerahkan hasilnya kepadamu.</li></ul><b>Perlu diketahui</b><ul><li>Layanan ini berlaku untuk website yang dibuat oleh tim kami.</li><li>Jasa ini berdiri sendiri dan tidak mengembalikan masa pendampingan lama, serta tidak otomatis berarti kami kembali bertanggung jawab atas website itu seterusnya.</li><li>Pemulihan data yang hilang hanya mungkin bila ada cadangan atau jejak yang bisa dipakai.</li><li>Lamanya pengerjaan bergantung pada kerumitan masalah.</li></ul>
+    <a class="btn" target="_blank" rel="noopener" href="https://wa.me/6289660770777?text=Halo%20Tim%20Solusi%20Digital%2C%20website%20saya%20bermasalah%20(error%2Fdiubah%2Fkebobolan).%20Saya%20ingin%20menggunakan%20jasa%20perbaikan%20atau%20mengembalikan%20ke%20kondisi%20awal.">Minta Bantuan Perbaikan</a>
+  </div>
+  <div class="card" style="margin-top:14px"><h3>Komitmen Kami Melindungi Pelanggan</h3><ul><li>Kami tidak membagikan kode, data, atau dokumen pelanggan kepada pihak lain tanpa izin.</li><li>Kami menjaga kerahasiaan informasi usaha dan dokumen yang kamu percayakan.</li><li>Kami menjelaskan batasan dan risiko dengan jujur sejak awal, bukan setelah ada masalah.</li></ul><b>Yang tetap menjadi milikmu</b><ul><li>Nama, logo, dan identitas usahamu.</li><li>Teks, foto, dan data usaha yang kamu berikan kepada kami.</li><li>Data pesanan dan kontak pelangganmu.</li></ul></div>
+  <div class="card" style="margin-top:14px"><h3>Hal yang memengaruhi harga</h3><ul><li>Jumlah halaman dan jumlah produk atau menu.</li><li>Fitur yang kamu pilih, misalnya pelacak pesanan, poin, atau panel penjual.</li><li>Banyaknya ilustrasi, maskot, dan animasi yang dibuat khusus.</li><li>Seberapa cepat website perlu selesai.</li><li>Revisi tambahan di luar batas yang disepakati, atau perubahan konsep besar.</li></ul><h3 style="margin-top:12px">Belum termasuk</h3><ul><li>Biaya domain dan hosting bila dipakai, yang dibayar ke penyedianya.</li><li>Biaya per transaksi dan biaya lain dari penyedia payment gateway.</li><li>Foto produk profesional dan konten dalam jumlah sangat besar.</li></ul>
+    <a class="btn" target="_blank" rel="noopener" href="https://wa.me/6289660770777?text=Halo%20Tim%20Solusi%20Digital%2C%20saya%20ingin%20menanyakan%20harga%20pembuatan%20website%20dan%20bernegosiasi%20sesuai%20kebutuhan%20usaha%20saya.">Tanya Harga dan Nego</a>
+  </div>
+  <h2>Lihat Hasil Website yang Sudah Kami Buat</h2>
+  <div class="card">
+    <p>Lebih mudah percaya kalau sudah melihat sendiri, bukan? Selain website kedai yang sedang kamu buka ini, kamu bisa mengunjungi website lain yang sudah kami kerjakan dan mencobanya langsung dari ponselmu atau laptop.</p>
+    <p>Klik tombol di bawah, jelajahi halamannya, dan perhatikan hal-hal yang kamu suka, misalnya susunan menu, warna, atau cara pengunjung diarahkan untuk menghubungi. Setelah itu ceritakan kepada kami mana yang ingin kamu tiru atau kamu ubah.</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://www-diginusa-supplier.lovable.app/">Kunjungi Website Contoh</a>
+    <p class="sub" style="margin-top:8px">Tautan: www-diginusa-supplier.lovable.app. Halaman ini akan terbuka di tab baru.</p>
+  </div>
+  <h2>Request Gaya dan Tampilan</h2>
+  <p class="lead">Gaya website sepenuhnya boleh kamu request. Mau seceria website kedai ini, sebersih dan seminimalis mungkin, atau sepremium dan seelegan hotel, semuanya bisa kita bicarakan.</p>
+  <div class="grid2">
+    <div class="card"><span class="pill">Lebih hemat</span><h3>Gaya dari Kami</h3>
+      <p>Kamu memilih gaya yang sudah kami siapkan, lalu kami menyesuaikan warna, tulisan, menu, dan isinya dengan usahamu. Pengerjaannya lebih cepat karena kerangkanya sudah matang, jadi biayanya juga lebih ringan.</p></div>
+    <div class="card"><span class="pill" style="background:var(--pink);color:#fff">Lebih eksklusif</span><h3>Custom UI</h3>
+      <p>Tampilan dirancang khusus dari nol sesuai keinginanmu: tata letak, warna, ilustrasi, animasi, sampai alur pengguna. Hasilnya benar-benar berbeda dari yang lain, tetapi karena butuh waktu desain dan pengerjaan lebih panjang, biayanya tentu lebih tinggi daripada gaya dari kami.</p></div>
+  </div>
+  <div class="card" style="margin-top:14px"><h3>Contoh gaya yang bisa kamu minta</h3>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 10px"><span class="pill">Ceria dan kekinian</span><span class="pill">Minimalis dan bersih</span><span class="pill">Elegan dan premium</span><span class="pill">Mode gelap</span><span class="pill">Hangat dan tradisional</span><span class="pill">Retro</span><span class="pill">Korporat</span><span class="pill">Bergaya maskot dan ilustrasi</span></div>
+    <p>Punya referensi dari website lain, warna merek, atau logo? Kirimkan saja. Semakin jelas gambaranmu, semakin tepat hasilnya.</p>
+    <a class="btn" style="background:var(--mint)" target="_blank" rel="noopener" href="https://wa.me/6287848234650?text=Halo%20Admin%20Desain%2C%20saya%20ingin%20request%20gaya%20atau%20custom%20UI%20untuk%20website%20usaha%20saya.">Request Gaya atau Custom UI</a>
+  </div>
+  <h2>50 Pilihan Gaya UI</h2>
+  <p class="lead">Bingung memilih? Ketuk sampai tiga gaya yang paling kamu suka, lalu kirim pilihanmu kepada kami. Kita bisa mengikuti satu gaya, atau memadukan beberapa sekaligus. Gaya bertanda "cenderung custom" biasanya butuh desain khusus.</p>
+  <div id="stwrap"><div class="card" id="stsum">
+    <b id="stt">Belum ada gaya yang dipilih (maksimal 3).</b>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px"><a class="btn" id="stwa" target="_blank" rel="noopener" href="#" style="opacity:.5;pointer-events:none">Kirim Pilihan via WhatsApp</a><button class="btn" id="strnd" style="background:var(--yellow)">Pilihkan Acak</button><button class="btn" id="strst" style="background:var(--card)">Reset</button></div>
+  </div>
+  <div class="stl" id="stg" style="margin-top:14px"></div></div>
+  <div class="note">Keterangan "cenderung custom" hanyalah perkiraan. Kepastian apakah sebuah gaya masuk harga gaya dari kami atau Custom UI kami sampaikan setelah konsultasi.</div>
+  <div class="note">Kisaran harga di atas berlaku untuk gaya dari kami. Untuk Custom UI, harga lebih tinggi dan dihitung sesuai tingkat kerumitan desain yang kamu minta. Detailnya kita bicarakan setelah kamu menceritakan kebutuhanmu.</div>
+  <h2>Alur Pemesanan Website</h2>
+  <div class="grid2">
+    <div class="card"><h3>1. Konsultasi</h3><p>Kamu bercerita tentang usahamu, produkmu, pelangganmu, dan hal apa yang ingin dicapai. Pada tahap ini kamu boleh bertanya sebanyak apa pun.</p></div><div class="card"><h3>2. Penentuan Kebutuhan</h3><p>Kami menyusun daftar halaman dan fitur yang benar-benar kamu perlukan, tanpa memaksakan fitur yang tidak berguna untuk usahamu.</p></div><div class="card"><h3>3. Desain dan Pembuatan</h3><p>Kami membuat tampilan dan isi website, lalu menunjukkan hasil awalnya kepadamu supaya kamu bisa memberi masukan sejak dini.</p></div><div class="card"><h3>4. Revisi</h3><p>Kamu mencoba websitenya, memberi catatan, dan kami memperbaikinya sampai kamu merasa pas dengan hasilnya.</p></div><div class="card"><h3>5. Peluncuran dan Pendampingan</h3><p>Website siap dipakai pelangganmu. Kami membantu menjelaskan cara mengelolanya dan siap menjawab pertanyaan setelah website berjalan.</p></div>
+  </div>
+  <h2>Yang Perlu Kamu Siapkan</h2>
+  <div class="card"><ul><li>Nama usaha dan, kalau ada, logo atau warna kesukaanmu.</li><li>Daftar produk atau menu beserta harga dan penjelasan singkatnya.</li><li>Foto produk yang jelas, atau kami bantu membuat ilustrasi.</li><li>Alamat, jam buka, dan nomor WhatsApp yang aktif.</li><li>Data perizinan usaha kalau sudah ada, seperti NIB atau sertifikat halal.</li><li>Cerita singkat tentang usahamu dan apa yang membuatnya berbeda.</li></ul></div>
+  <h2>Pembayaran Online Otomatis (Payment Gateway)</h2>
+  <div class="card">
+    <p>Pada website contoh ini, pelanggan membayar secara manual: lewat WhatsApp atau QRIS di kedai. Cara itu sederhana dan cocok untuk memulai. Tetapi ketika pesananmu makin banyak, kamu pasti ingin pembayaran yang berjalan sendiri, tanpa harus mengecek mutasi rekening dan membalas bukti transfer satu per satu.</p>
+    <p>Di situlah payment gateway berperan. Ia adalah perantara pembayaran resmi yang menerima uang dari pelanggan lewat QRIS, virtual account bank, dompet digital, atau kartu, lalu meneruskannya ke rekening usahamu. Begitu pembayaran masuk, website menerima kabar otomatis dan status pesanan langsung berubah menjadi lunas. Pelanggan puas karena prosesnya cepat, dan kamu terbantu karena pencatatannya rapi.</p>
+    <p>Kami dapat membantu menyiapkannya untukmu. Pendaftaran tetap dilakukan ke penyedia payment gateway resmi atas nama usaha atau pemilikmu, dan kami membantu mengurus berkasnya serta memasangkannya ke website agar kamu tidak perlu pusing dengan urusan teknis.</p>
+  </div>
+  <h2>Dokumen yang Kami Butuhkan dari Kamu</h2>
+  <p class="lead">Penyedia payment gateway wajib memastikan siapa pemilik usaha yang akan menerima uang. Karena itu mereka meminta sejumlah dokumen. Daftar berikut adalah yang paling umum diminta.</p>
+  <div class="grid2">
+    <div class="card"><h3>Identitas pemilik</h3><ul><li>Foto KTP asli yang jelas, tidak buram dan tidak terpotong.</li><li>Foto selfie sambil memegang KTP, bila penyedia memintanya.</li><li>Nomor HP dan alamat email aktif milik pemilik.</li></ul></div><div class="card"><h3>Pajak</h3><ul><li>NPWP pribadi pemilik, atau NPWP usaha bila ada.</li><li>Untuk usaha berbadan hukum, NPWP badan usaha.</li></ul></div><div class="card"><h3>Legalitas usaha</h3><ul><li>NIB, atau surat keterangan usaha dari kelurahan atau desa.</li><li>Akta pendirian dan SK pengesahan untuk CV atau PT.</li><li>Izin lain sesuai jenis usaha, misalnya sertifikat halal untuk makanan dan minuman.</li></ul></div><div class="card"><h3>Rekening pencairan</h3><ul><li>Buku tabungan atau tangkapan layar rekening yang menampilkan nama dan nomor rekening.</li><li>Nama rekening sebaiknya sama dengan nama pemilik atau nama usaha.</li></ul></div><div class="card"><h3>Data dan bukti usaha</h3><ul><li>Nama usaha, jenis usaha, dan alamat lengkap.</li><li>Foto tempat usaha dan foto produk.</li><li>Tautan website, serta daftar produk dengan harganya.</li></ul></div>
+  </div>
+  <div class="note">Persyaratan sebenarnya bisa berbeda untuk tiap penyedia dan tiap jenis usaha. Setelah konsultasi, kami akan menyampaikan daftar pasti yang diminta penyedia yang kita pilih, supaya kamu tidak mengirim dokumen yang tidak perlu.</div>
+  <h2>Cara Kami Menjaga Dokumenmu</h2>
+  <div class="card"><ul><li>Dokumen hanya kamu kirim lewat WhatsApp atau email ke nomor dan alamat resmi yang tertera di halaman ini.</li><li>Dokumen dipakai semata-mata untuk proses pendaftaran payment gateway milikmu, bukan untuk keperluan lain.</li><li>Dokumen tidak pernah ditampilkan di website maupun dibagikan kepada pihak yang tidak terkait pendaftaran.</li><li>Setelah pendaftaran selesai dan dinyatakan aktif, salinan dokumen di perangkat kami dihapus atau disimpan sesuai kesepakatan tertulis denganmu.</li><li>Kamu boleh menambahkan tulisan semacam “khusus pendaftaran payment gateway” beserta tanggal pada foto KTP agar tidak bisa disalahgunakan.</li></ul></div>
+  <h2>Biaya dan Waktu</h2>
+  <div class="card">
+    <p>Penyedia payment gateway biasanya mengambil biaya per transaksi dan, pada beberapa penyedia, biaya penarikan dana. Besarnya ditentukan penyedia dan berbeda-beda untuk setiap metode pembayaran, sehingga kami akan menjelaskan angkanya secara terbuka sebelum kamu memutuskan.</p>
+    <p>Proses verifikasi dokumen dilakukan oleh penyedia dan lamanya bisa bervariasi. Semakin lengkap dan jelas dokumen yang kamu kirim, semakin lancar prosesnya.</p>
+    <p><b>Waspada penipuan:</b> kirim dokumen pribadimu hanya ke kontak resmi di halaman ini, dan jangan pernah membagikan kode OTP, PIN, atau kata sandi mobile banking kepada siapa pun, termasuk kepada kami.</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://wa.me/6289660770777?text=Halo%20Tim%20Solusi%20Digital%2C%20saya%20ingin%20mengajukan%20pembayaran%20otomatis%20(payment%20gateway)%20untuk%20website%20usaha%20saya.%20Dokumen%20apa%20saja%20yang%20perlu%20saya%20siapkan%3F">Ajukan Payment Gateway</a>
+  </div>
+  <h2>Pertanyaan Seputar Pemesanan Website</h2>
+  <details><summary>Berapa biayanya?</summary><p class="sub">Sebagai gambaran, Paket Kedai berkisar Rp350.000 sampai Rp500.000, sedangkan Paket Lengkap berkisar Rp500.000 sampai Rp1.000.000. Harga bisa dinegosiasikan sesuai kebutuhan, jadi hubungi kami untuk konsultasi tanpa kewajiban memesan.</p></details>
+  <details><summary>Berapa lama pengerjaannya?</summary><p class="sub">Tergantung kompleksitas dan kesiapan bahan darimu. Semakin lengkap bahan yang kamu kirim, semakin cepat prosesnya.</p></details>
+  <details><summary>Apakah saya mendapat source code website?</summary><p class="sub">Pada paket standar, tidak. Source code bisa diberikan lewat perjanjian tertulis di awal dengan DP awal, atau diajukan oleh pelanggan lama yang sudah lama bekerja sama. Pelanggan baru tanpa perjanjian di awal belum bisa mendapatkannya. Setelah kode diserahkan, tanggung jawab teknis dan keamanan siber berpindah kepada pemegang kode. Penjelasan lengkap ada di bagian Source Code, Pembaruan, dan Tanggung Jawab.</p></details>
+  <details><summary>Kalau sudah memegang source code lalu rusak atau kena retas, bagaimana?</summary><p class="sub">Tanggung jawab teknisnya sudah berpindah kepada pemegang kode, tetapi kamu bisa memakai jasa perbaikan kami: mengembalikan ke kondisi awal, memperbaiki bug, memperkuat keamanan setelah kebobolan, atau menambah fitur. Biayanya mulai dari Rp150.000 per fitur atau per kendala, dan angka akhirnya dihitung setelah pemeriksaan.</p></details>
+  <details><summary>Apakah saya perlu paham teknologi?</summary><p class="sub">Tidak. Kamu cukup bercerita dan memberi masukan, urusan teknis kami bantu tangani.</p></details>
+  <details><summary>Bisa ditambah fitur nanti?</summary><p class="sub">Bisa. Website dapat dikembangkan bertahap, misalnya menambah menu, promo, atau sistem yang lebih lengkap seiring usahamu tumbuh.</p></details>
+  <details><summary>Apakah pesanan pelanggan tersimpan di sistem?</summary><p class="sub">Pada contoh ini, pesanan terkirim lewat WhatsApp. Kalau kamu butuh sistem akun, database, dan login penjual terpisah, hal itu bisa dibicarakan sebagai pengembangan lanjutan.</p></details>
+  <h2>Janji Kami kepadamu</h2>
+  <div class="grid2">
+    <div class="card"><h3>Ramah dan Mudah Dipahami</h3><p>Kamu tidak perlu paham istilah teknis. Kami menjelaskan semuanya dengan bahasa sehari-hari dan sabar menjawab pertanyaan.</p></div><div class="card"><h3>Jujur Sejak Awal</h3><p>Kami menyampaikan apa yang bisa dan tidak bisa dilakukan website, tanpa menjanjikan pembeli instan atau peringkat tertentu di mesin pencari.</p></div><div class="card"><h3>Dikerjakan Sesuai Ceritamu</h3><p>Tampilan, kata-kata, dan fitur disusun dari kisah usahamu sendiri, supaya pelanggan merasakan karakter yang membedakanmu dari yang lain.</p></div><div class="card"><h3>Tidak Ditinggal Setelah Jadi</h3><p>Setelah website berjalan, kami tetap membantu menjelaskan cara mengelolanya dan menjawab kendala yang muncul.</p></div>
+  </div>
+  <div class="wb" style="text-align:center">
+    <div class="wbt">Siap Punya Website Sendiri?</div>
+    <p>Ceritakan usahamu hari ini. Konsultasi pertama tidak mengikat, jadi tidak ada ruginya bertanya.</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://wa.me/6289660770777?text=Halo%20Tim%20Solusi%20Digital%2C%20saya%20ingin%20konsultasi%20membuat%20website%20untuk%20usaha%20saya.">Mulai Konsultasi Sekarang</a>
+  </div>
+  <h2>Hubungi Kami</h2>
+  <div class="grid2">
+    <div class="card"><h3>WA Tim Solusi Digital</h3><p>0896-6077-0777</p><p>Untuk konsultasi teknis, kebutuhan fitur, dan pemesanan website.</p><a class="btn" target="_blank" rel="noopener" href="https://wa.me/6289660770777">Pesan Sekarang</a></div><div class="card"><h3>WA Admin Desain</h3><p>0878-4823-4650</p><p>Untuk diskusi tampilan, warna, logo, dan desain website usahamu.</p><a class="btn" style="background:var(--mint)" target="_blank" rel="noopener" href="https://wa.me/6287848234650">Chat Desain</a></div>
+  </div>
+</div>
+
+<!-- GALERI -->
+<div class="page" id="p-galeri">
+  <h1>Galeri</h1>
+  <p class="lead">Kumpulan ilustrasi minuman dan makanan di kedai kami. Foto asli produk akan ditambahkan secara bertahap, sementara itu inilah gambaran rasa yang bisa kamu pesan.</p>
+  <div class="grid">
+    <div class="card" style="text-align:center"><div class="cup" style="margin:0 auto 6px;width:96px;height:96px" data-art="sig|Teh Gemilang Spesial"></div><b>Teh Gemilang Spesial</b></div>
+    <div class="card" style="text-align:center"><div class="cup" style="margin:0 auto 6px;width:96px;height:96px" data-art="sig|Teh Telang Lemon"></div><b>Teh Telang Lemon</b></div>
+    <div class="card" style="text-align:center"><div class="cup" style="margin:0 auto 6px;width:96px;height:96px" data-art="milk|Taro Milktea"></div><b>Taro Milktea</b></div>
+    <div class="card" style="text-align:center"><div class="cup" style="margin:0 auto 6px;width:96px;height:96px" data-art="milk|Matcha Milktea"></div><b>Matcha Milktea</b></div>
+    <div class="card" style="text-align:center"><div class="cup" style="margin:0 auto 6px;width:96px;height:96px" data-art="fruit|Peach Tea"></div><b>Peach Tea</b></div>
+    <div class="card" style="text-align:center"><div class="cup" style="margin:0 auto 6px;width:96px;height:96px" data-art="tea|Original Tea"></div><b>Original Tea</b></div>
+    <div class="card" style="text-align:center"><div class="cup" style="margin:0 auto 6px;width:96px;height:96px" data-art="kopi|Es Kopi Putih"></div><b>Es Kopi Putih</b></div>
+    <div class="card" style="text-align:center"><div class="cup" style="margin:0 auto 6px;width:96px;height:96px" data-art="kopi|Es Kopi Gula Aren"></div><b>Es Kopi Gula Aren</b></div>
+    <div class="card" style="text-align:center"><div class="cup" style="margin:0 auto 6px;width:96px;height:96px" data-art="hangat|Wedang Jahe"></div><b>Wedang Jahe</b></div>
+    <div class="card" style="text-align:center"><div class="cup" style="margin:0 auto 6px;width:96px;height:96px" data-art="makan|Nasi Goreng Spesial"></div><b>Nasi Goreng Spesial</b></div>
+    <div class="card" style="text-align:center"><div class="cup" style="margin:0 auto 6px;width:96px;height:96px" data-art="makan|Mie Ayam"></div><b>Mie Ayam</b></div>
+    <div class="card" style="text-align:center"><div class="cup" style="margin:0 auto 6px;width:96px;height:96px" data-art="snack|Kentang Goreng"></div><b>Kentang Goreng</b></div>
+    <div class="card" style="text-align:center"><div class="cup" style="margin:0 auto 6px;width:96px;height:96px" data-art="makan|Burger Ayam"></div><b>Burger Ayam</b></div>
+    <div class="card" style="text-align:center"><div class="cup" style="margin:0 auto 6px;width:96px;height:96px" data-art="snack|Donat Mini"></div><b>Donat Mini</b></div>
+    <div class="card" style="text-align:center"><div class="cup" style="margin:0 auto 6px;width:96px;height:96px" data-art="paket|Paket Berdua"></div><b>Paket Berdua</b></div>
+    <div class="card" style="text-align:center"><div class="cup" style="margin:0 auto 6px;width:96px;height:96px" data-art="segar|Es Jeruk Peras"></div><b>Es Jeruk Peras</b></div>
+  </div>
+</div>
+
+<!-- BLOG -->
+<div class="page" id="p-blog">
+  <h1>Blog &amp; Tips</h1>
+  <p class="lead">Catatan ringan dari dapur kami tentang teh, kopi, dan cara menikmati minuman dengan lebih nikmat.</p>
+  <div class="card"><h3>Tips Menyeduh Es Teh yang Tidak Pahit</h3><p>Rasa pahit pada teh biasanya datang dari air yang terlalu panas atau seduhan yang terlalu lama. Gunakan air yang baru mendidih lalu diamkan sebentar, seduh sekitar tiga sampai lima menit, kemudian angkat daun teh dari air agar rasanya tidak terus menguat.</p><p>Untuk es teh, seduhlah sedikit lebih pekat dari biasanya karena es akan mencairkan rasa. Tambahkan gula selagi teh masih hangat supaya larut sempurna, lalu dinginkan sebelum dituang ke gelas penuh es.</p></div><div class="card"><h3>Mengenal Jenis Teh: Melati, Hitam, Hijau, dan Telang</h3><p>Teh melati dikenal dengan aroma bunganya yang lembut, cocok diminum dingin tanpa tambahan banyak. Teh hitam punya rasa paling tegas dan nyaman dipadukan dengan susu atau lemon. Teh hijau lebih ringan dan segar, sedangkan teh telang terbuat dari bunga yang menghasilkan warna biru alami.</p><p>Teh telang punya trik menarik: warna birunya bisa berubah menjadi ungu ketika diberi sedikit asam seperti perasan lemon. Cobalah sendiri lewat menu Teh Telang Lemon atau di halaman Racik Es Tehmu.</p></div><div class="card"><h3>Cara Memilih Tingkat Manis dan Jumlah Es yang Pas</h3><p>Kalau kamu baru mencoba menu baru, mulailah dari tingkat manis normal lalu sesuaikan di pesanan berikutnya. Menu dengan susu atau sirup biasanya sudah terasa manis, sehingga pilihan kurang manis sering terasa lebih seimbang.</p><p>Jumlah es memengaruhi rasa. Es yang banyak membuat minuman lebih dingin dan cepat encer, sedangkan es sedikit membuat rasa lebih pekat dan porsi minuman lebih banyak. Kamu bebas menyesuaikannya di setiap pesanan.</p></div><div class="card"><h3>Kopi Putih: Apa Bedanya?</h3><p>Kopi putih biasanya disangrai dengan suhu lebih rendah dan tanpa tambahan mentega seperti pada banyak kopi hitam, sehingga rasanya lebih lembut dan tidak terlalu pahit. Banyak orang menyukainya karena aromanya yang ringan dan cocok dinikmati kapan saja, termasuk saat malam.</p></div>
+</div>
+
+<!-- ULASAN -->
+<div class="page" id="p-ulasan">
+  <h1>Ulasan</h1>
+  <p class="lead">Ceritakan pengalamanmu di Teh Jumbo Gemilang. Masukanmu membantu kami memperbaiki rasa dan pelayanan, dan membantu pelanggan lain memilih menu.</p>
+  <div class="card"><h3>Tulis ulasanmu</h3>
+    <div class="rg"><b>Berapa bintang?</b><div id="rstars"><button class="bo on" data-r="5">★★★★★</button><button class="bo" data-r="4">★★★★</button><button class="bo" data-r="3">★★★</button><button class="bo" data-r="2">★★</button><button class="bo" data-r="1">★</button></div></div>
+    <input id="vnm" type="text" placeholder="Namamu" style="width:100%;font:inherit;padding:9px 12px;border:3px solid var(--bd);border-radius:12px;background:var(--bg);color:var(--ink);margin-bottom:8px">
+    <textarea id="vtx" rows="4" placeholder="Menu apa yang kamu coba dan bagaimana rasanya?" style="width:100%;font:inherit;padding:9px 12px;border:3px solid var(--bd);border-radius:12px;background:var(--bg);color:var(--ink);margin-bottom:8px"></textarea>
+    <button class="btn" id="vsend">Kirim lewat WhatsApp</button>
+  </div>
+  <h2>Ulasan dari Perangkat Ini</h2>
+  <div id="vlist"></div>
+</div>
+
+<!-- RACIK -->
+<div class="page" id="p-racik">
+  <h1>Racik Es Tehmu</h1>
+  <p class="lead">Jadilah peracik teh sendiri. Pilih bahan favoritmu, lihat gambar cup berubah warna, lalu pesan racikanmu persis seperti yang kamu mau.</p>
+  <div class="grid2">
+    <div class="card" style="text-align:center"><div id="rprev" style="width:150px;height:150px;margin:0 auto"></div><h3 id="rname"></h3><p class="sub" id="rnote"></p><div class="bigp" id="rprice"></div>
+      <div class="qty"><button id="rqm" aria-label="Kurang">−</button><span id="rqn">1</span><button id="rqp" aria-label="Tambah">+</button></div>
+      <button class="btn" id="radd">Masukkan keranjang</button></div>
+    <div class="card" id="rctl"></div>
+  </div>
+</div>
+
+<!-- RIWAYAT -->
+<div class="page" id="p-riwayat">
+  <h1>📜 Riwayat</h1>
+  <p class="lead">Semua catatan aktivitasmu di perangkat ini: pesanan dikirim, perubahan status, pembatalan, kegagalan, dan poin.</p>
+  <div class="bar"><button class="gchip on" data-g="all">Semua</button><button class="gchip" data-g="ord">Pesanan</button><button class="gchip" data-g="bad">Dibatalkan &amp; Gagal</button><button class="gchip" data-g="poin">Poin</button></div>
+  <div id="rlist"></div>
+  <button class="add" id="rclr" style="margin-top:14px">Hapus semua riwayat</button>
+</div>
+
+<!-- DOMPET -->
+<div class="page" id="p-dompet">
+  <h1>Dompet &amp; Poin</h1>
+  <p class="lead">Kumpulkan poin dari setiap pesananmu dan tukar dengan minuman gratis. Poin ini hadiah dari kedai, bukan uang, jadi tidak ada saldo yang perlu diisi.</p>
+  <div class="grid2">
+    <div class="card"><span class="pill">Poin Gemilang</span><div class="bigp" id="wpt">0</div>
+      <p>Total item pesananmu yang sudah selesai di perangkat ini.</p>
+      <div class="stamps" id="wst"></div>
+      <p id="wnx"></p></div>
+    <div class="card"><span class="pill">Hadiah</span><div class="bigp" id="wav">0</div>
+      <p>Minuman gratis yang bisa ditukar. Setiap 10 poin dapat 1 minuman gratis (maksimal harga Rp10.000).</p>
+      <button class="btn" id="wred">Tukar lewat WhatsApp</button></div>
+  </div>
+  <h2>Cara Bayar</h2>
+  <p class="lead">Kami menyediakan tiga jalur pembayaran, dari yang paling sederhana sampai yang berjalan otomatis. Pilih yang paling nyaman buatmu.</p>
+  <div class="grid2">
+    <div class="card"><h3>1. Manual lewat WhatsApp</h3><p>Setelah pesananmu terkirim, admin membalas dengan total yang harus dibayar. Kamu bisa membayar tunai kepada kurir atau di kedai, atau transfer ke rekening kedai lalu mengirim bukti transfer di chat yang sama. Begitu pembayaran kami terima, pesananmu langsung diproses.</p><p>Bank <span class="ph">isi nama bank</span> a.n. <span class="ph">isi nama pemilik</span>, rekening <span class="ph">isi nomor rekening</span>.</p></div><div class="card"><h3>2. QRIS di kedai</h3><p>Datang ke kedai, ambil pesananmu, lalu pindai kode QRIS yang tersedia di meja kasir. QRIS bisa dibayar lewat aplikasi mobile banking maupun dompet digital apa pun yang mendukungnya, dan nominalnya tinggal disesuaikan dengan total pesananmu. Tunjukkan layar bukti berhasil kepada kasir sebelum membawa pulang minumanmu.</p></div><div class="card"><h3>3. Otomatis lewat payment gateway</h3><p>Pada pembayaran jenis ini, kamu membayar langsung di website memakai QRIS, virtual account bank, atau dompet digital. Setelah pembayaran berhasil, status pesananmu otomatis berubah menjadi lunas tanpa menunggu konfirmasi manual dari admin.</p><p><b>Catatan:</b> fitur ini belum aktif pada versi website saat ini dan disiapkan sebagai pengembangan lanjutan, sehingga untuk sementara gunakan dua cara di atas.</p><a href="#pesan-website" style="color:var(--purple);font-weight:700">Pelajari pembayaran otomatis</a></div><div class="card"><h3>Biar tetap aman</h3><p>Bayarlah hanya ke rekening atau QRIS atas nama kedai yang dikirim admin kami lewat WhatsApp. Kami tidak pernah meminta kamu mengisi saldo, menitipkan uang di website ini, atau mengirimkan kode OTP dan PIN.</p></div>
+  </div>
+  <div class="note">Catatan: poin dihitung dari pesanan di perangkat ini yang statusnya sudah selesai, dan penukaran dikonfirmasi admin lewat WhatsApp. Kalau kamu ganti perangkat, poin mulai dari awal kecuali admin mencatat pesananmu.</div>
+</div>
+
+<!-- PROMO -->
+<div class="page" id="p-promo">
+  <h1>Promo &amp; Paket</h1>
+  <p class="lead">Minum lebih sering, bayar lebih hemat. Promo di bawah adalah contoh, silakan sesuaikan dengan kebijakan kedaimu.</p>
+  <div class="grid2">
+    <div class="card"><span class="pill">Hemat</span><h3>🥤 Paket Hemat</h3><p>Paket 3 Tea, Paket Berdua, dan Paket Rame-Rame lebih murah dibanding beli satuan. <a href="#menu" style="color:var(--purple);font-weight:700">Lihat paket</a>.</p></div>
+    <div class="card"><span class="pill">Ramah bumi</span><h3>♻️ Bawa Gelas Sendiri</h3><p>Diskon Rp1.000 setiap kali kamu membawa tumbler atau gelas sendiri ke kedai.</p></div>
+    <div class="card"><span class="pill">Langganan</span><h3>🎟️ Kartu Langganan</h3><p>Beli 9 cup, cup ke-10 gratis. Minta kartu stempel ke kasir saat memesan.</p></div>
+    <div class="card"><span class="pill">Acara</span><h3>🎉 Pesanan Acara</h3><p>Pesan 20 cup atau lebih minimal sehari sebelumnya untuk harga khusus. Hubungi WA Admin.</p></div>
+  </div>
+</div>
+
+<!-- PESANAN SAYA -->
+<div class="page" id="p-pesanan">
+  <h1>📦 Pesanan Saya</h1>
+  <p class="lead">Pantau pesananmu seperti di aplikasi pesan antar. Lihat riwayat pesanan di perangkat ini, atau cek pesanan lain dengan kode.</p>
+  <div class="card"><h3>🔎 Cek dengan kode pesanan</h3>
+    <div class="bar"><input id="ck" type="text" placeholder="Contoh: TJ-4821" maxlength="7"><button class="btn" id="ckb">Cek</button></div>
+    <p class="sub" id="ckm">Kode ada di pesan WhatsApp yang kamu kirim.</p></div>
+  <h2>Riwayat</h2>
+  <div id="mine"></div>
+</div>
+
+<!-- ADMIN -->
+<div class="page" id="p-admin">
+  <h1>🔑 Masuk Penjual</h1>
+  <p class="lead" id="adn">Area khusus penjual. Pesanan selalu masuk lewat WhatsApp; panel ini hanya tambahan untuk memantau dan mengoreksi status.</p>
+  <div id="pinbox" class="card"><h3>Masukkan PIN penjual</h3>
+    <div class="bar"><input id="pin" type="password" inputmode="numeric" placeholder="PIN" autocomplete="off"><button class="btn" id="pinb">Masuk</button></div>
+    <p class="sub" id="pinm"></p></div>
+  <div id="adm" style="display:none">
+    <button class="add" id="pout">Keluar</button>
+    <label class="card" style="display:block">Estimasi dasar pembuatan (menit): <input id="base" type="number" min="1" max="30" value="4" style="width:70px;font:inherit;padding:4px 8px;border:3px solid var(--bd);border-radius:10px"><br><small style="color:var(--mute)">Status pesanan berjalan otomatis mengikuti waktu dan jumlah cup. Kamu bisa mengoreksi tiap pesanan dengan tombol di bawah, dan menekan “Otomatis” untuk mengembalikannya.</small></label>
+    <h2>Pesanan Masuk</h2><div id="olist"></div>
+  </div>
+</div>
+
+<!-- PERIZINAN -->
+<div class="page" id="p-perizinan">
+  <h1>Perizinan &amp; Legalitas</h1>
+  <p class="lead">Kami ingin kamu tenang saat minum. Karena itu usaha dan produk kami diurus secara resmi, dan semua nomor izin boleh kamu cek langsung di lembaga yang menerbitkannya.</p>
+  <div class="grid2">
+    <div class="card"><span class="pill">Legalitas usaha</span><h3>NIB (Nomor Induk Berusaha)</h3>
+      <p>Identitas resmi usaha kami yang terdaftar melalui sistem OSS (oss.go.id).</p>
+      <p>Nomor NIB: <span class="ph">isi nomor NIB</span></p></div>
+    <div class="card"><span class="pill">Halal</span><h3>Sertifikat Halal</h3>
+      <p>Produk makanan dan minuman usaha mikro dan kecil wajib bersertifikat halal. Pengajuan dilakukan lewat SIHALAL (ptsp.halal.go.id) milik BPJPH.</p>
+      <p>Nomor sertifikat: <span class="ph">isi nomor halal</span></p></div>
+    <div class="card"><span class="pill">Kebersihan</span><h3>Higiene Sanitasi</h3>
+      <p>Kedai kami mengikuti standar kebersihan makanan dan minuman dari dinas kesehatan setempat, berupa Label HSP untuk skala mikro atau SLHS untuk skala kecil ke atas.</p>
+      <p>Nomor: <span class="ph">isi nomor HSP/SLHS</span></p></div>
+    <div class="card"><span class="pill">Lokasi</span><h3>Keterangan Usaha</h3>
+      <p>Surat keterangan usaha dari kelurahan atau desa tempat kedai kami berdiri.</p>
+      <p>Nomor surat: <span class="ph">isi nomor surat</span></p></div>
+  </div>
+  <h2>Bagaimana kami menjaga mutu?</h2>
+  <div class="card"><ul>
+    <li>Bahan baku dibeli dari pemasok yang jelas dan disimpan tertutup.</li>
+    <li>Peralatan dicuci setiap selesai dipakai dan cup hanya dipakai satu kali.</li>
+    <li>Petugas mencuci tangan sebelum meracik dan memakai penutup rambut.</li>
+    <li>Es batu dibuat dari air minum matang atau air isi ulang yang layak.</li>
+    <li>Kami tidak memakai pemanis atau pewarna yang dilarang.</li>
+  </ul></div>
+  <p class="sub">Kamu menemukan hal yang kurang sesuai? Tulis ke WhatsApp admin kami, kami tanggapi hari itu juga.</p>
+</div>
+
+<!-- TENTANG -->
+<div class="page" id="p-tentang">
+  <h1>Tentang Kami</h1>
+  <p class="lead">Teh Jumbo Gemilang adalah usaha mikro keluarga dari Semarang, Jawa Tengah. Kami mulai dari satu gerobak kecil di pinggir jalan, dan kini melayani pesanan harian lewat kedai dan pesan antar.</p>
+  <div class="card"><h3>Cerita kami</h3><p>Di cuaca Jawa Tengah yang sering panas, segelas es teh adalah teman paling setia. Kami melihat banyak es teh dijual dengan rasa seadanya, jadi kami memutuskan membuat es teh jumbo yang tetap murah tapi rasanya serius. Resep teh pekat kami dicoba berulang kali bersama keluarga dan tetangga sebelum dijual.</p><p>Awalnya kami hanya menjual dua rasa: teh original dan teh jeruk kampul. Seiring waktu pelanggan meminta rasa baru, lalu lahirlah seri Fruit Tea dan Milktea. Sekarang ada 15 menu, dan kami mencoba satu rasa baru setiap bulan bersama pelanggan setia.</p><p>Usaha ini dijalankan oleh pemilik bersama beberapa warga sekitar. Setiap cup yang terjual ikut menghidupi keluarga mereka, dan itu yang membuat kami semangat menjaga mutu.</p></div>
+  <h2>Visi dan Misi</h2>
+  <div class="grid2">
+    <div class="card"><h3>Visi</h3><p>Menjadi kedai es teh jumbo pilihan masyarakat Semarang dan sekitarnya yang jujur, bersih, dan terjangkau, serta tumbuh bersama warga sekitar.</p></div><div class="card"><h3>Misi</h3><ul><li>Menyajikan teh seduh asli dengan rasa yang konsisten.</li><li>Menjaga kebersihan dan kehalalan setiap produk.</li><li>Membuka lapangan kerja bagi warga sekitar.</li><li>Melayani dengan ramah, cepat, dan jujur.</li><li>Terus berinovasi rasa tanpa menaikkan harga sembarangan.</li></ul></div>
+  </div>
+  <h2>Perjalanan Kami</h2>
+  <div class="grid2">
+    <div class="card"><h3>Tahap awal</h3><p>Berjualan dengan gerobak kecil, dua varian rasa, dan pelanggan pertama dari tetangga serta teman sekolah anak-anak kami.</p></div><div class="card"><h3>Tahap tumbuh</h3><p>Menambah menu buah dan susu, memakai cup jumbo 500 ml, dan membuka sistem pesan lewat WhatsApp supaya pelanggan tidak antre.</p></div><div class="card"><h3>Hari ini</h3><p>Melayani ambil di kedai, pesan antar, dan pesanan acara, dengan usaha yang sudah terdaftar resmi dan produk yang mengikuti aturan halal.</p></div>
+  </div>
+  <h2>Tim di Balik Gelas</h2>
+  <p class="lead">Ada penyeduh teh yang datang paling pagi untuk menyiapkan teh hari itu, peracik minuman yang menakar setiap rasa dengan takaran sama, serta kurir lokal yang hafal gang-gang di Semarang. Kami bekerja seperti keluarga, jadi kalau ada yang kurang sreg, kamu bisa langsung bilang ke kami.</p>
+</div>
+
+<!-- KOMITMEN -->
+<div class="page" id="p-komitmen">
+  <h1>Komitmen Kami</h1>
+  <p class="lead">Kepercayaan pelanggan adalah modal terbesar usaha kecil. Berikut janji yang kami pegang setiap hari, dan kamu boleh menagihnya kapan saja.</p>
+  <div class="grid2">
+    <div class="card"><h3>🤝 Jujur</h3><p>Harga di web sama dengan harga di kedai. Tidak ada biaya tersembunyi, dan ongkir selalu ditulis sebelum kamu mengirim pesanan. Kalau harga bahan baku naik, kami umumkan lebih dulu lewat web dan email.</p></div><div class="card"><h3>🧼 Bersih</h3><p>Kami menjaga kebersihan alat, bahan, dan tangan petugas sesuai standar higiene sanitasi. Meja, dispenser, dan wadah teh dibersihkan setiap hari sebelum dan sesudah jam buka.</p></div><div class="card"><h3>⏱️ Tepat waktu</h3><p>Pesanan ambil siap sesuai jam yang kamu pilih. Pesanan antar kami usahakan sampai maksimal 30 menit setelah dikonfirmasi, kecuali hujan deras atau jalan macet, dan kami akan mengabari kamu.</p></div><div class="card"><h3>💬 Mau mendengar</h3><p>Kritik dan saran kami baca semua. Banyak menu kami lahir dari usulan pelanggan, seperti Delfi Milktea dan Taro Milktea.</p></div><div class="card"><h3>🌱 Peduli lingkungan</h3><p>Kami mengurangi sedotan berlebih, menawarkan diskon kecil kalau kamu membawa gelas sendiri, dan memilah sampah plastik di kedai.</p></div><div class="card"><h3>👨‍👩‍👧 Peduli sekitar</h3><p>Kami mengutamakan bahan dari pemasok lokal dan merekrut warga sekitar, supaya perputaran uang tetap di lingkungan kita.</p></div>
+  </div>
+  <h2>Standar Pelayanan</h2>
+  <div class="card"><h3>Yang bisa kamu harapkan</h3><ul><li>Pesan WhatsApp dibalas pada jam buka, biasanya dalam 10 menit.</li><li>Petugas menyapa dengan ramah dan mengulang pesananmu untuk memastikan tidak salah.</li><li>Minuman disajikan dingin, dengan cup tertutup rapat agar aman dibawa.</li><li>Keluhan ditangani hari itu juga, tanpa berbelit.</li><li>Informasi bahan tersedia kalau kamu punya alergi, tinggal tanyakan ke admin.</li></ul></div>
+</div>
+
+<!-- FAQ -->
+<div class="page" id="p-faq">
+  <h1>Pertanyaan yang Sering Ditanyakan</h1>
+  <p class="lead">Belum menemukan jawabanmu? Tanyakan langsung lewat WhatsApp dan kami jawab pada jam buka.</p>
+  <details><summary>Apa bedanya Original Tea dan Original Milktea?</summary><p class="sub">Original Tea adalah teh seduh dengan gula dan es. Original Milktea ditambah susu dan krimer sehingga rasanya lebih creamy.</p></details><details><summary>Bisa atur tingkat manis dan jumlah es?</summary><p class="sub">Bisa. Tulis di catatan pesanan WhatsApp, misalnya kurang manis atau es sedikit.</p></details><details><summary>Berapa ukuran cup jumbo kalian?</summary><p class="sub">Sekitar 500 ml, hampir dua kali ukuran cup sedang yang biasa dijual.</p></details><details><summary>Jarak antar sampai mana?</summary><p class="sub">Ongkir Rp5.000 berlaku sampai 3 km dari kedai. Lebih jauh dari itu, silakan tanyakan ke admin.</p></details><details><summary>Apakah produk kalian halal?</summary><p class="sub">Ya. Silakan lihat halaman Perizinan untuk nomor sertifikat kami.</p></details><details><summary>Bagaimana kalau pesanan salah atau tumpah?</summary><p class="sub">Kirim foto ke admin dalam 1 jam, kami ganti atau kembalikan dananya. Lihat halaman Pengembalian Dana.</p></details><details><summary>Apakah ada minimal pembelian?</summary><p class="sub">Tidak ada minimal untuk ambil di kedai. Untuk pesan antar, kami sarankan minimal 2 cup agar ongkir lebih hemat.</p></details><details><summary>Apakah ada yang cocok untuk penderita alergi atau diabetes?</summary><p class="sub">Beberapa menu mengandung susu, kacang, atau pemanis. Tanyakan komposisi ke admin dan kami bantu pilihkan, termasuk opsi kurang manis.</p></details><details><summary>Bayarnya bagaimana?</summary><p class="sub">Tunai saat ambil atau saat kurir tiba, atau transfer setelah pesanan dikonfirmasi.</p></details><details><summary>Apakah minumannya tahan lama?</summary><p class="sub">Sebaiknya diminum dalam 4 jam supaya rasa dan es tetap pas. Simpan dalam tas dingin kalau perlu dibawa jauh.</p></details><details><summary>Bisa pesan banyak untuk acara?</summary><p class="sub">Bisa. Chat WhatsApp kami minimal sehari sebelumnya.</p></details><details><summary>Bisa jadi reseller atau mitra?</summary><p class="sub">Bisa. Lihat halaman Kerja Sama dan Reseller.</p></details><details><summary>Apakah kedai buka saat hari libur?</summary><p class="sub">Kami buka setiap hari pukul 09.00 sampai 21.00. Jika ada jadwal libur khusus, kami umumkan lewat web dan WhatsApp.</p></details>
+</div>
+
+<!-- KERJA SAMA -->
+<div class="page" id="p-kerja-sama">
+  <h1>Kerja Sama &amp; Reseller</h1>
+  <p class="lead">Punya warung, kantin sekolah, toko, atau kantor dan ingin menjual atau menyediakan es teh kami? Atau butuh minuman untuk acara? Kami terbuka untuk bekerja sama dengan siapa pun yang punya niat baik dan mau menjaga mutu.</p>
+  <div class="grid2">
+    <div class="card"><h3>🏪 Reseller titip jual</h3><p>Kami menyiapkan minuman dan kamu menjualnya di tempatmu dengan margin yang adil. Cocok untuk kantin, toko kecil, dan warung makan. Kamu tidak perlu membeli alat, cukup menyediakan tempat dan etalase.</p></div><div class="card"><h3>🎉 Pesanan acara</h3><p>Arisan, rapat, ulang tahun, hajatan, atau acara sekolah. Pesan minimal 1 hari sebelumnya untuk harga khusus dan jadwal antar yang pasti.</p></div><div class="card"><h3>🏢 Langganan kantor</h3><p>Paket mingguan untuk kantor dengan jadwal antar tetap setiap hari kerja, bisa dipilih rasa yang berbeda tiap hari.</p></div><div class="card"><h3>🤲 Kemitraan pemasok</h3><p>Kamu petani teh, penjual buah, atau pembuat cup dan kemasan? Kami senang membeli dari pemasok lokal yang kualitasnya terjaga.</p></div>
+  </div>
+  <h2>Syarat Reseller</h2>
+  <div class="card"><h3>Yang kami minta</h3><ul><li>Memiliki tempat berjualan yang bersih dan teduh.</li><li>Menyimpan minuman sesuai petunjuk dan menjual maksimal dalam 1 hari.</li><li>Tidak mengubah resep atau mengaku sebagai cabang resmi tanpa izin.</li><li>Bersedia dikunjungi tim kami untuk pengecekan mutu.</li></ul></div>
+  <h2>Langkah Bergabung</h2>
+  <div class="grid2"><div class="card"><h3>1. Hubungi admin</h3><p>Kirim pesan ke WA Admin dengan nama, lokasi usaha, dan perkiraan jumlah pesanan.</p></div><div class="card"><h3>2. Survei dan uji coba</h3><p>Kami mengecek lokasi, lalu memberi paket uji coba beberapa hari.</p></div><div class="card"><h3>3. Mulai berjualan</h3><p>Jika cocok, kita sepakati harga dan jadwal kirim rutin.</p></div></div>
+</div>
+
+<!-- PRIVASI -->
+<div class="page" id="p-privasi">
+  <h1>Kebijakan Privasi</h1>
+  <p class="lead">Kami menghargai data pribadimu dan hanya memakainya untuk melayani pesanan. Berikut penjelasan lengkapnya.</p>
+  <div class="card"><h3>1. Data yang kami terima</h3><p>Saat memesan, kamu mengisi nama, alamat (untuk pesan antar), dan jam ambil. Data ini dikirim ke WhatsApp admin kami melalui pesan yang kamu kirim sendiri.</p></div><div class="card"><h3>2. Cara kami memakai data</h3><p>Data dipakai untuk menyiapkan pesanan, menghubungimu bila ada perubahan, dan mengantar pesanan ke alamatmu. Kami tidak memakainya untuk hal lain tanpa izinmu.</p></div><div class="card"><h3>3. Berbagi data</h3><p>Kami tidak menjual atau membagikan datamu ke pihak lain, kecuali kurir yang mengantar pesananmu, itu pun hanya nama dan alamat yang diperlukan.</p></div><div class="card"><h3>4. Penyimpanan</h3><p>Riwayat chat pesanan tersimpan di ponsel admin dan kami hapus secara berkala. Website ini sendiri tidak menyimpan data pribadimu di server.</p></div><div class="card"><h3>5. Hakmu</h3><p>Kamu boleh meminta kami menghapus riwayat chat pesananmu, memperbaiki data yang salah, atau menanyakan data apa saja yang kami simpan, lewat WA Admin.</p></div><div class="card"><h3>6. Anak-anak</h3><p>Pelanggan di bawah umur sebaiknya memesan dengan sepengetahuan orang tua, terutama untuk pesan antar yang memerlukan alamat rumah.</p></div><div class="card"><h3>7. Perubahan kebijakan</h3><p>Kebijakan ini dapat diperbarui. Perubahan penting kami umumkan di web dan lewat email.</p></div>
+</div>
+
+<!-- SYARAT -->
+<div class="page" id="p-syarat">
+  <h1>Syarat &amp; Ketentuan</h1>
+  <p class="lead">Dengan memesan dari website ini, kamu setuju dengan ketentuan berikut. Kami menuliskannya sesederhana mungkin.</p>
+  <div class="card"><h3>Pemesanan</h3><ul><li>Pesanan dianggap sah setelah dikonfirmasi admin lewat WhatsApp.</li><li>Pelanggan wajib mengisi nama, alamat, dan jam ambil dengan benar.</li><li>Admin berhak menolak pesanan jika stok bahan habis atau lokasi di luar jangkauan antar.</li></ul></div><div class="card"><h3>Harga dan pembayaran</h3><ul><li>Harga dapat berubah sewaktu-waktu mengikuti harga bahan baku, dan harga yang berlaku adalah yang kami konfirmasi.</li><li>Ongkir Rp5.000 berlaku sampai 3 km dari kedai.</li><li>Pembayaran dilakukan manual lewat WhatsApp (tunai atau transfer setelah pesanan dikonfirmasi) atau lewat QRIS di kedai.</li></ul></div><div class="card"><h3>Pembatalan dan perubahan</h3><ul><li>Pesanan yang sudah dibuat tidak dapat dibatalkan, kecuali ada kesalahan dari pihak kami.</li><li>Perubahan pesanan hanya dapat dilakukan sebelum minuman mulai dibuat.</li><li>Pesanan ambil yang tidak diambil lebih dari 1 jam dari jam yang dipilih dapat dianggap batal.</li></ul></div><div class="card"><h3>Pengantaran</h3><ul><li>Waktu antar adalah perkiraan dan bisa berubah karena cuaca atau lalu lintas.</li><li>Kami tidak bertanggung jawab atas keterlambatan akibat alamat yang tidak jelas.</li><li>Pelanggan wajib memeriksa pesanan saat diterima.</li></ul></div><div class="card"><h3>Tanggung jawab</h3><ul><li>Kami menjaga mutu sesuai standar, tetapi pelanggan perlu memeriksa komposisi jika memiliki alergi.</li><li>Minuman sebaiknya dikonsumsi dalam 4 jam setelah dibuat.</li></ul></div>
+</div>
+
+<!-- DATA -->
+<div class="page" id="p-data">
+  <h1>Pengumpulan Data</h1>
+  <p class="lead">Penjelasan singkat tentang data apa yang dikumpulkan website ini, dan apa yang tidak.</p>
+  <div class="card"><h3>Yang tidak kami lakukan</h3><ul><li>Tidak memasang pelacak iklan.</li><li>Tidak membuat akun atau meminta kata sandi.</li><li>Tidak menyimpan data kartu atau rekening di website ini.</li><li>Tidak membagikan data ke pengiklan.</li></ul></div><div class="card"><h3>Yang terjadi di perangkatmu</h3><p>Keranjang belanja hanya ada di perangkatmu selama halaman terbuka. Kalau halaman ditutup, isinya hilang dan kamu bisa memilih ulang.</p></div><div class="card"><h3>Yang kami terima</h3><p>Hanya isi pesan WhatsApp yang kamu kirim sendiri: daftar minuman, nama, alamat atau jam ambil, dan total harga. Pesan itu kami pakai untuk memproses pesananmu.</p></div><div class="card"><h3>Layanan pihak ketiga</h3><p>Website ini memuat font dari Google Fonts, dan tombol pesan membuka aplikasi WhatsApp yang memiliki kebijakan privasinya sendiri.</p></div><div class="card"><h3>Dokumen pendaftaran pembayaran online</h3><p>Khusus pemilik usaha yang mengajukan payment gateway lewat halaman Pesan Website, kami menerima dokumen seperti KTP, NPWP, dan rekening. Dokumen itu hanya dipakai untuk pendaftaran ke penyedia pembayaran, tidak ditampilkan di website, dan dihapus atau disimpan sesuai kesepakatan setelah proses selesai.</p></div>
+</div>
+
+<!-- KOMPLAIN -->
+<div class="page" id="p-komplain">
+  <h1>Pengembalian Dana &amp; Komplain</h1>
+  <p class="lead">Kami ingin kamu puas. Kalau ada masalah, begini cara kami menyelesaikannya.</p>
+  <div class="card"><h3>Kapan kamu bisa komplain?</h3><ul><li>Minuman tumpah atau cup bocor saat diterima.</li><li>Salah rasa atau salah jumlah.</li><li>Minuman terasa basi, tawar, atau tidak dingin.</li><li>Ada benda asing di dalam minuman.</li></ul></div><div class="card"><h3>Cara mengajukan</h3><ul><li>Kirim foto minuman dan struk atau bukti pesanan ke WA Admin dalam 1 jam setelah diterima.</li><li>Tulis singkat masalahnya.</li><li>Admin membalas dan menawarkan solusi hari itu juga.</li></ul></div><div class="card"><h3>Solusi dari kami</h3><ul><li>Mengganti dengan minuman baru tanpa biaya, atau</li><li>Mengembalikan dana sesuai harga minuman yang bermasalah, lewat tunai atau transfer.</li><li>Untuk pesan antar, ongkir ikut dikembalikan jika kesalahan ada di pihak kami.</li></ul></div><div class="card"><h3>Yang tidak dapat diganti</h3><ul><li>Alamat yang salah diisi pelanggan.</li><li>Pesanan ambil yang tidak diambil.</li><li>Minuman yang sudah lebih dari 4 jam disimpan atau diminum sebagian tanpa laporan.</li></ul></div>
+</div>
+
+<!-- GARANSI -->
+<div class="page" id="p-garansi">
+  <h1>Garansi Kualitas</h1>
+  <p class="lead">Kami berani menjamin mutu minuman kami, karena kami minum juga setiap hari.</p>
+  <div class="card"><h3>Isi garansi</h3><p>Kami menjamin minuman dibuat dari bahan segar dan disajikan dingin. Kalau rasa tidak sesuai standar kami, misalnya tawar, basi, atau tidak dingin, kami buatkan ulang tanpa biaya.</p></div><div class="card"><h3>Cakupan</h3><ul><li>Rasa dan kesegaran minuman.</li><li>Kebersihan cup dan penutup.</li><li>Kesesuaian pesanan dengan yang kamu pilih.</li></ul></div><div class="card"><h3>Ketentuan</h3><ul><li>Garansi berlaku untuk keluhan yang disampaikan di hari pembelian yang sama.</li><li>Sertakan foto atau keterangan singkat ke WA Admin.</li><li>Garansi tidak berlaku untuk perbedaan selera, misalnya merasa terlalu manis padahal sudah sesuai pesanan.</li></ul></div><div class="card"><h3>Komitmen mutu</h3><p>Setiap pagi tim kami mencicipi seduhan teh pertama sebelum dijual. Kalau rasanya belum pas, seduhan itu diganti.</p></div>
+</div>
+</main>
+
+
+<footer class="ft">
+ <div class="fg">
+  <div class="brand"><h4>🧋 Teh Jumbo Gemilang</h4><p>Kedai es teh jumbo UMKM yang jujur, bersih, dan ramah bagi pelanggan di Semarang dan sekitarnya.</p></div>
+  <div><h4>Menu</h4><a href="#menu">Tea Series</a><a href="#menu">Fruit Tea Series</a><a href="#menu">Milktea Series</a><a href="#menu">Camilan &amp; Paket Hemat</a><a href="#promo">Promo</a><a href="#dompet">Dompet &amp; Poin</a><a href="#riwayat">Riwayat</a><a href="#cara-pesan">Cara Pesan</a><a href="#racik">Racik Es Teh</a><a href="#pesanan">Cek Pesanan</a></div>
+  <div><h4>Usaha</h4><a href="#tentang">Tentang Kami</a><a href="#komitmen">Komitmen Kami</a><a href="#perizinan">Perizinan &amp; Legalitas</a><a href="#faq">FAQ</a><a href="#kerja-sama">Kerja Sama &amp; Reseller</a><a href="#galeri">Galeri</a><a href="#blog">Blog &amp; Tips</a><a href="#ulasan">Ulasan</a><a href="#pesan-website">Pesan Website</a><a href="#reseller-website">Reseller Website</a><a href="#admin">🔑 Masuk Penjual</a></div>
+  <div><h4>Legal</h4><a href="#privasi">Kebijakan Privasi</a><a href="#syarat">Syarat &amp; Ketentuan</a><a href="#data">Pengumpulan Data</a><a href="#komplain">Pengembalian Dana</a><a href="#garansi">Garansi Kualitas</a></div>
+  <div><h4>Hubungi Kami</h4><a href="#kontak">Jl. Pedurungan Raya No. 13, Semarang</a><a href="#kontak">WA Admin 0896-6077-0777</a><a href="#kontak">WA Pesanan 0896-6077-0777</a><a href="mailto:bidzzai@gmail.com">Email bidzzai@gmail.com</a><a href="#menu">Pesan Sekarang</a><a href="#pesan-website">Mau pesan website?</a></div>
+ </div>
+ <div class="fg" style="margin-top:24px">
+  <div><h4>Jam Operasional</h4><p style="color:var(--mute);font-size:.9rem;margin:4px 0">Senin sampai Minggu, 09.00–21.00. Pesanan antar terakhir diterima pukul 20.30.</p></div>
+  <div><h4>Metode Pembayaran</h4><p style="color:var(--mute);font-size:.9rem;margin:4px 0">Tunai, transfer bank, dan dompet digital. Detail rekening dikirim admin setelah pesanan dikonfirmasi.</p></div>
+  <div><h4>Catatan Penting</h4><p style="color:var(--mute);font-size:.9rem;margin:4px 0">Beberapa menu mengandung susu dan kacang. Beri tahu admin jika kamu memiliki alergi. Harga dapat berubah mengikuti harga bahan baku.</p></div>
+  <div><h4>Tentang Kami Singkat</h4><p style="color:var(--mute);font-size:.9rem;margin:4px 0">Usaha mikro keluarga dari Semarang yang menyajikan teh seduh asli dalam cup jumbo, dengan izin usaha dan sertifikat halal sesuai ketentuan.</p></div>
+ </div>
+ <div class="cp">Website ini adalah contoh produk website buatan Tim Solusi Digital. Tertarik punya yang seperti ini? <a href="#pesan-website" style="display:inline;color:var(--purple);font-weight:700;padding:0">Pesan website</a>.<br>© 2026 Teh Jumbo Gemilang. Usaha mikro terdaftar. Mitra: Pemasok Teh Nusantara, Toko Cup Sejahtera, Kurir Lokal Semarang. Seluruh hak cipta dilindungi.</div>
+</footer>
+
+<div class="mod" id="opt"><div class="mbox"><button class="mx" id="ox" aria-label="Tutup">✕</button>
+ <h3 id="ot"></h3><p class="sub" id="op"></p>
+ <b>Tingkat manis</b><div class="chips" data-k="m"><button class="chip on" data-v="Normal">Normal</button><button class="chip" data-v="Kurang">Kurang</button><button class="chip" data-v="Tanpa">Tanpa gula</button></div>
+ <b id="kb">Kepekatan teh</b><div class="chips" id="kc" data-k="k"><button class="chip on" data-v="Normal">Normal</button><button class="chip" data-v="Ringan">Ringan</button><button class="chip" data-v="Pekat">Pekat</button></div>
+ <b id="eb">Jumlah es</b><div class="chips" id="ec" data-k="e"><button class="chip on" data-v="Normal">Normal</button><button class="chip" data-v="Sedikit">Sedikit</button><button class="chip" data-v="Tanpa">Tanpa es</button></div>
+ <b>Topping (opsional)</b><div class="chips" id="tops" style="flex-wrap:wrap"></div>
+ <div class="qty"><button id="qm" aria-label="Kurang">−</button><span id="qn">1</span><button id="qp" aria-label="Tambah">+</button></div>
+ <button class="btn" id="oadd">Masukkan keranjang</button></div></div>
+<div id="toast"></div>
+<div class="mod" id="trk"><div class="mbox"><button class="mx" id="tx" aria-label="Tutup">✕</button>
+ <h3>📦 Status Pesanan <span id="tc" class="stb"></span></h3>
+ <div class="ringw" id="rw"><svg viewBox="0 0 120 120"><circle class="rb" cx="60" cy="60" r="54"/><circle class="rs" cx="60" cy="60" r="46"/><circle class="rf" id="rf" cx="60" cy="60" r="54" stroke-dashoffset="339.3"/></svg><div class="rc"><div id="re">📨</div><b id="rm"></b></div></div>
+ <h3 id="tt"></h3><p id="td"></p>
+ <div class="stp" id="stp"></div>
+ <p id="tsum" class="sub" style="white-space:pre-line;font-size:.85rem;margin:0 0 6px"></p>
+ <p class="sub" id="tn" style="font-size:.8rem"></p>
+ <button class="add" id="tcx" style="display:none;background:#e53935">Batalkan pesanan</button></div></div>
+<button id="lacak">📦 Lacak pesanan</button>
+<!-- floating cart -->
+<button id="fab">🛒 Keranjang <b id="cnt">0</b></button>
+<section id="panel" aria-label="Keranjang">
+  <h3>🛒 Pesananmu</h3>
+  <ul id="list"></ul>
+  <p id="empty" class="sub">Belum ada pesanan. Pilih minuman di halaman Menu.</p>
+  <div class="mode">
+    <label><input type="radio" name="m" value="ambil" checked><span>🚶 Ambil</span></label>
+    <label><input type="radio" name="m" value="antar"><span>🛵 Antar</span></label>
+  </div>
+  <input type="text" id="nm" placeholder="Nama kamu">
+  <input type="text" id="ad" placeholder="Alamat lengkap + patokan" style="display:none">
+  <input type="time" id="tm" aria-label="Jam ambil">
+  <p id="eta"></p>
+  <div class="tl"><span>Subtotal</span><span id="sub">Rp0</span></div>
+  <div class="tl"><span>Ongkir</span><span id="ong">Rp0</span></div>
+  <div class="tl big"><span>Total</span><span id="total">Rp0</span></div>
+  <a id="wa" class="off" href="#" target="_blank" rel="noopener">Kirim via WhatsApp</a>
+</section>
+
+<script>
+var WA="6289660770777",ONGKIR=5000;
+var MENU=[
+ ["tea","🍵","Original Tea","Teh seduh pekat, es melimpah",6000],
+ ["tea","🍊","Kampul Tea","Teh dengan jeruk kampul segar",8000],
+ ["fruit","🥭","Lychee Tea","Teh manis aroma leci",9000],
+ ["fruit","🍑","Peach Tea","Teh dengan rasa persik",9000],
+ ["fruit","🫐","Blackcurrant Tea","Teh asam manis blackcurrant",9000],
+ ["milk","🥛","Original Milktea","Milk tea klasik",10000],
+ ["milk","🍫","Choco Milktea","Milk tea cokelat",11000],
+ ["milk","🍬","Delfi Milktea","Milk tea cokelat Delfi",12000],
+ ["milk","☕","Cappucino Milktea","Perpaduan kopi dan teh",11000],
+ ["milk","💜","Taro Milktea","Taro ungu lembut",12000],
+ ["milk","🥭","Mango Milktea","Mangga manis segar",12000],
+ ["milk","🥑","Avocado Milktea","Alpukat creamy",13000],
+ ["milk","🍓","Strawberry Milktea","Stroberi manis asam",12000],
+ ["milk","🍃","Matcha Milktea","Matcha khas Jepang",13000],
+ ["milk","🧡","Original Thaitea","Teh Thailand oranye",11000],
+ ["tea","🍋","Lemon Tea","Teh segar dengan perasan lemon",7000],
+ ["tea","🧊","Es Teh Tawar","Teh murni tanpa gula",4000],
+ ["fruit","🍈","Melon Tea","Teh manis aroma melon",9000],
+ ["fruit","🍓","Strawberry Tea","Teh segar rasa stroberi",9000],
+ ["milk","🥛","Teh Tarik","Teh susu kental manis ala tarik",10000],
+ ["milk","❤️","Red Velvet Milktea","Milk tea red velvet lembut",12000],
+ ["milk","🍯","Brown Sugar Milktea","Milk tea gula aren",13000],
+ ["snack","🍟","Kentang Goreng","Renyah, bumbu asin gurih",8000],
+ ["snack","🍌","Pisang Goreng","5 potong, hangat dan manis",7000],
+ ["snack","🥟","Cireng Bumbu Rujak","Cireng kenyal dengan sambal rujak",6000],
+ ["snack","🍞","Roti Bakar Cokelat","Roti bakar isi cokelat dan keju",10000],
+ ["paket","🥤","Paket Hemat 3 Tea","3 cup Original Tea",15000],
+ ["paket","👫","Paket Berdua","2 Milktea pilihan + 1 kentang goreng",28000],
+ ["paket","🎉","Paket Rame-Rame","5 cup Original Tea untuk acara",25000],
+ ["kopi","☕","Es Kopi Susu","Kopi susu gula aren",12000],
+ ["kopi","🧊","Americano Ice","Kopi hitam segar tanpa susu",10000],
+ ["kopi","🍫","Es Cokelat","Cokelat dingin creamy",11000],
+ ["kopi","🍪","Cokelat Oreo","Cokelat dengan remah Oreo",13000],
+ ["segar","🍊","Es Jeruk Peras","Jeruk peras asli",8000],
+ ["segar","🍋","Lemon Squash","Lemon, soda ringan, dan gula",8000],
+ ["segar","🥥","Es Kelapa Muda","Kelapa muda dan sirup",10000],
+ ["segar","🥒","Es Timun Serut","Timun serut dengan sirup",6000],
+ ["hangat","🍵","Teh Panas Manis","Teh seduh hangat",4000],
+ ["hangat","🥛","Teh Tarik Panas","Teh susu hangat",8000],
+ ["hangat","🫚","Wedang Jahe","Jahe hangat dan gula aren",6000],
+ ["hangat","🍫","Cokelat Panas","Cokelat hangat pekat",9000],
+ ["snack","🧆","Tahu Crispy","Tahu goreng tepung renyah",7000],
+ ["snack","🍗","Nugget Ayam","6 potong dengan saus",10000],
+ ["snack","🌭","Sosis Bakar","Sosis bakar saus pedas manis",8000],
+ ["snack","🥐","Risol Mayo","2 potong isi sayur dan mayo",8000],
+ ["paket","🧋","Paket Nongkrong","2 Fruit Tea + 1 camilan",27000],
+ ["paket","🏢","Paket Kantor 10 Cup","10 cup Original Tea",45000],
+ ["kopi","","Es Kopi Putih","Kopi putih creamy, manis pas",11000],
+ ["kopi","","Es Kopi Gula Aren","Kopi susu dengan gula aren asli",13000],
+ ["kopi","","Es Kopi Hazelnut","Kopi susu aroma hazelnut",14000],
+ ["kopi","","Es Kopi Caramel","Kopi susu dengan saus karamel",14000],
+ ["kopi","","Es Kopi Vanilla","Kopi susu aroma vanila",14000],
+ ["kopi","","Es Cappuccino","Cappuccino dingin berbusa susu",13000],
+ ["kopi","","Es Mocha","Kopi bercampur cokelat",14000],
+ ["kopi","","Es Kopi Alpukat","Kopi dengan alpukat kocok",15000],
+ ["kopi","","Kopi Hitam Dingin","Kopi tubruk disajikan dingin",8000],
+ ["hangat","","Kopi Putih Panas","Kopi putih hangat yang lembut",8000],
+ ["hangat","","Kopi Putih Susu","Kopi putih dengan tambahan susu",9000],
+ ["hangat","","Kopi Hitam Panas","Kopi hitam pekat",5000],
+ ["hangat","","Kopi Susu Panas","Kopi dengan susu hangat",9000],
+ ["hangat","","Kopi Tubruk","Kopi seduh tradisional",6000],
+ ["hangat","","Kopi Jahe","Kopi dengan jahe hangat",8000],
+ ["hangat","","Cappuccino Panas","Cappuccino dengan busa susu",12000],
+ ["hangat","","Latte Panas","Kopi dengan susu lembut",13000],
+ ["hangat","","Mocha Panas","Kopi cokelat hangat",13000],
+ ["hangat","","Teh Jahe Lemon","Teh hangat jahe dan lemon",7000],
+ ["segar","","Susu Segar Dingin","Susu murni dingin",7000],
+ ["segar","","Susu Cokelat Dingin","Susu rasa cokelat",9000],
+ ["segar","","Susu Strawberry","Susu rasa stroberi",9000],
+ ["segar","","Yakult Lemon","Yakult, lemon, dan es",10000],
+ ["segar","","Es Jeruk Nipis","Jeruk nipis segar",6000],
+ ["segar","","Es Cincau","Cincau hitam, gula, dan susu",7000],
+ ["segar","","Es Buah","Aneka buah dengan sirup dan susu",12000],
+ ["makan","","Nasi Goreng Spesial","Telur mata sapi dan kerupuk",17000],
+ ["makan","","Nasi Goreng Ayam","Nasi goreng dengan suwiran ayam",18000],
+ ["makan","","Mie Goreng Telur","Mie goreng dengan telur dan sawi",14000],
+ ["makan","","Mie Kuah Telur","Mie kuah hangat dengan telur",12000],
+ ["makan","","Mie Ayam","Mie ayam dengan pangsit",13000],
+ ["makan","","Kwetiau Goreng","Kwetiau goreng bumbu gurih",16000],
+ ["makan","","Nasi Ayam Geprek","Ayam crispy sambal geprek",18000],
+ ["makan","","Nasi Ayam Goreng","Ayam goreng, lalapan, sambal",17000],
+ ["makan","","Nasi Telur Dadar","Telur dadar dan sayur",12000],
+ ["makan","","Nasi Uduk Komplit","Nasi uduk, telur, tempe, bihun",15000],
+ ["makan","","Soto Ayam + Nasi","Soto ayam kuah kuning dengan nasi",15000],
+ ["makan","","Burger Ayam","Burger ayam crispy dengan sayur",15000],
+ ["makan","","Sandwich Telur","Roti isi telur, selada, dan mayo",12000],
+ ["snack","","Singkong Goreng","Singkong goreng dengan sambal",7000],
+ ["snack","","Tempe Mendoan","4 potong tempe tipis berbumbu",6000],
+ ["snack","","Sempol Ayam","Sempol ayam gurih",7000],
+ ["snack","","Bakwan Sayur","5 potong bakwan renyah",5000],
+ ["snack","","Batagor","Batagor dengan saus kacang",12000],
+ ["snack","","Siomay","Siomay dengan bumbu kacang",12000],
+ ["snack","","Donat Mini","6 donat dengan topping",8000],
+ ["snack","","Pukis","5 pukis lembut",8000],
+ ["snack","","Churros","Churros dengan saus cokelat",10000],
+ ["snack","","Roti Bakar Keju","Roti bakar keju melimpah",10000],
+ ["paket","","Paket Nasi Goreng + Teh","Nasi Goreng Spesial + Es Teh Tawar",20000],
+ ["paket","","Paket Geprek + Teh","Nasi Ayam Geprek + Original Tea",22000],
+ ["paket","","Paket Kopi + Roti","Es Kopi Susu + Roti Bakar Keju",20000],
+ ["sig","","Teh Gemilang Spesial","Teh melati, gula aren, susu, dan boba gula aren",14000],
+ ["sig","","Teh Telang Lemon","Biru cantik yang berubah ungu saat dicampur lemon",12000],
+ ["sig","","Teh Poci Gula Batu","Teh poci gaya Slawi dengan gula batu",9000],
+ ["sig","","Teh Rempah Semarang","Teh dengan jahe, kayu manis, dan cengkeh",11000],
+ ["sig","","Teh Melati Madu Lemon","Teh melati wangi dengan madu dan lemon",12000],
+ ["sig","","Teh Serai Jahe","Teh dengan serai dan jahe, hangat di tenggorokan",9000],
+ ["sig","","Teh Pandan Susu","Teh wangi pandan dengan susu",12000],
+ ["sig","","Teh Rosella Madu","Teh rosella merah segar dengan madu",11000],
+ ["sig","","Teh Kayu Manis Susu","Teh susu dengan aroma kayu manis",11000],
+ ["sig","","Teh Kelapa Gula Aren","Teh dengan kelapa muda dan gula aren",13000]
+];
+var PHOTOS={};
+
+/* ilustrasi menu (bukan emoji) */
+var SK='stroke="#2b1650" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"';
+var TCN={"Original Tea":"#c8791e","Kampul Tea":"#e6a020","Lychee Tea":"#f3b6c8","Peach Tea":"#f4a07a","Blackcurrant Tea":"#8e63c9","Original Milktea":"#d8b48a","Choco Milktea":"#6d4332","Delfi Milktea":"#5a382b","Cappucino Milktea":"#b08968","Taro Milktea":"#b497e3","Mango Milktea":"#ffc83d","Avocado Milktea":"#a5d36b","Strawberry Milktea":"#f48fb1","Matcha Milktea":"#8fbf55","Original Thaitea":"#ef7b1a"};
+var TCC={tea:"#c8791e",fruit:"#ef9a9a",milk:"#d8b48a",kopi:"#6d4c41",segar:"#ffb74d",hangat:"#8d4b2a"};
+var TCK=[["Telang","#5c6bc0"],["Poci","#b8741a"],["Rempah","#a0522d"],["Melati","#e8d98a"],["Serai","#aed581"],["Pandan","#81c784"],["Rosella","#c2185b"],["Kayu Manis","#a1662f"],["Gemilang","#d4943a"],["Kopi Susu","#b98e68"],["Tarik","#c9955c"],["Lemon","#fff176"],["Melon","#c5e1a5"],["Strawberry","#f48fb1"],["Red Velvet","#d32f2f"],["Brown Sugar","#a1662f"],["Putih","#e6d3b3"],["Americano","#3e2723"],["Cokelat","#5d4037"],["Oreo","#4e342e"],["Jeruk","#ffa726"],["Kelapa","#e0f2f1"],["Timun","#c8e6c9"],["Jahe","#d7a86e"],["Alpukat","#a5d36b"],["Mocha","#795548"],["Caramel","#c68642"],["Hazelnut","#a47148"],["Vanilla","#e8d5a8"],["Cincau","#37474f"],["Buah","#f48fb1"],["Yakult","#fff59d"],["Susu","#f1e6d6"],["Kopi","#6d4c41"]];
+function tcol(m){if(m[5])return m[5];var n=m[2];if(TCN[n])return TCN[n];for(var i=0;i<TCK.length;i++)if(n.indexOf(TCK[i][0])>-1)return TCK[i][1];return TCC[m[0]]||"#c8791e"}
+function cupSvg(m){var c=tcol(m),g="",k=m[0];
+ if(k==="tea")g='<path d="M46 24q0-14 14-14 0 14-14 14z" fill="#66bb6a" '+SK+'/>';
+ else if(k==="fruit"||k==="segar")g='<circle cx="53" cy="17" r="8.5" fill="'+c+'" '+SK+'/><path d="M53 9v16M45 17h16" stroke="#fff" stroke-width="1.6"/>';
+ else if(k==="milk")g='<circle cx="27" cy="51" r="2.3" fill="#2b1650"/><circle cx="33" cy="52" r="2.3" fill="#2b1650"/><circle cx="39" cy="51" r="2.3" fill="#2b1650"/>';
+ else if(k==="kopi")g='<ellipse cx="53" cy="18" rx="5" ry="7.5" fill="#6d4c41" '+SK+' transform="rotate(25 53 18)"/><path d="M50 23q6-8 6-10" stroke="#d7b48a" stroke-width="1.8" fill="none"/>';
+ else if(k==="sig")g='<path d="M53 7l3 6.5 7 .8-5.2 4.8 1.5 7L53 22.5 46.7 26l1.5-7L43 14.3l7-.8z" fill="#ffd23f" '+SK+'/>';
+ else if(k==="hangat")g='<path d="M52 40q-6-5 0-10t0-10" stroke="#90a4ae" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M58 44q-5-4 0-8" stroke="#90a4ae" stroke-width="2.6" fill="none" stroke-linecap="round"/>';
+ return '<svg viewBox="0 0 64 64"><use href="#mc" width="64" height="64" style="--tea:'+c+'"/>'+g+'</svg>'}
+function foodSvg(m){var n=m[2],K=SK,o="";
+ if(/Kentang/.test(n))o='<rect x="20" y="10" width="6" height="26" rx="2" fill="#ffd23f" '+K+'/><rect x="28" y="6" width="6" height="30" rx="2" fill="#ffca28" '+K+'/><rect x="36" y="11" width="6" height="25" rx="2" fill="#ffd23f" '+K+'/><path d="M16 30h32l-4 28H20z" fill="#e53935" '+K+'/><circle cx="32" cy="44" r="5" fill="#fff"/>';
+ else if(/Mie|Kwetiau|Soto/.test(n)){var soup=/Kuah|Soto/.test(n);o='<path d="M44 4L30 28M50 6L36 30" stroke="#8d6e63" stroke-width="2.6" stroke-linecap="round"/><path d="M8 32h48a24 22 0 0 1-48 0z" fill="#e53935" '+K+'/>'+(soup?'<ellipse cx="32" cy="32" rx="24" ry="5" fill="#ffca28" '+K+'/><circle cx="24" cy="31" r="2" fill="#fff"/><circle cx="38" cy="32" r="2.4" fill="#fff"/>':'<path d="M12 32q5-11 10 0t10 0 10 0 10 0" stroke="#ffd23f" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M14 28q5-9 10 0t10 0 10 0" stroke="#ffe082" stroke-width="3" fill="none" stroke-linecap="round"/>')+'<path d="M24 10q-4-4 0-8M32 12q-4-4 0-8" stroke="#90a4ae" stroke-width="2.4" fill="none" stroke-linecap="round"/>'}
+ else if(/Nasi/.test(n)){var rc=/Goreng/.test(n)?"#c68642":"#fff8e1",top=/Ayam|Geprek/.test(n)?'<ellipse cx="46" cy="36" rx="10" ry="7" fill="#c8701a" '+K+' transform="rotate(-30 46 36)"/><path d="M52 28l6-6" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/><circle cx="59" cy="21" r="3" fill="#fff" '+K+'/>':'<ellipse cx="45" cy="38" rx="10" ry="6.5" fill="#fff" '+K+'/><circle cx="45" cy="38" r="3.6" fill="#ffd23f"/>';
+  o='<ellipse cx="32" cy="48" rx="27" ry="9" fill="#fff" '+K+'/><path d="M14 44q16-30 32 0z" fill="'+rc+'" '+K+'/>'+top+'<circle cx="26" cy="36" r="1.6" fill="#8d5a2b"/><circle cx="32" cy="40" r="1.6" fill="#8d5a2b"/>'}
+ else if(/Burger/.test(n))o='<path d="M10 30a22 17 0 0 1 44 0z" fill="#f4a850" '+K+'/><ellipse cx="24" cy="21" rx="2" ry="1.2" fill="#fff"/><ellipse cx="34" cy="18" rx="2" ry="1.2" fill="#fff"/><ellipse cx="42" cy="23" rx="2" ry="1.2" fill="#fff"/><path d="M8 33q6 6 12 0t12 0 12 0 12 0" fill="#7cb342" '+K+'/><rect x="9" y="38" width="46" height="8" rx="4" fill="#6d4332" '+K+'/><path d="M10 49h44a8 8 0 0 1-8 8H18a8 8 0 0 1-8-8z" fill="#f4a850" '+K+'/>';
+ else if(/Roti|Sandwich|Pukis|Churros|Donat/.test(n))o=/Donat|Pukis|Churros/.test(n)?'<ellipse cx="32" cy="48" rx="26" ry="8" fill="#fff" '+K+'/><circle cx="32" cy="32" r="19" fill="#e8b36a" '+K+'/><circle cx="32" cy="32" r="6" fill="#fff8e1" '+K+'/><path d="M16 26q4-8 12-9 8-1 14 3 5 4 6 10-6-3-10 0t-9 0-9 2z" fill="#6d4332"/><circle cx="26" cy="22" r="1.4" fill="#fff"/><circle cx="40" cy="24" r="1.4" fill="#ffd23f"/>':'<path d="M14 26q-6-14 8-16h20q14 2 8 16v28H14z" fill="#f2c27b" '+K+'/><rect x="20" y="28" width="24" height="20" rx="4" fill="#d4934a"/><path d="M20 30h24v6q-4 6-8 0t-8 0-8 0z" fill="'+(/Keju/.test(n)?"#ffd23f":/Telur/.test(n)?"#fff":"#5d4037")+'"/>';
+ else if(/Sosis/.test(n))o='<path d="M8 58L56 8" stroke="#8d6e63" stroke-width="3" stroke-linecap="round"/><rect x="14" y="27" width="36" height="13" rx="6.5" fill="#d84315" '+K+' transform="rotate(-45 32 33)"/><path d="M20 46l6-6 4 4 6-6 4 4" stroke="#ffd23f" stroke-width="3" fill="none" stroke-linecap="round"/>';
+ else{var cl=/Pisang/.test(n)?"#ffe082":/Tempe|Mendoan/.test(n)?"#d6a243":"#e3a32e";
+  o='<ellipse cx="32" cy="50" rx="27" ry="8" fill="#fff" '+K+'/><rect x="9" y="24" width="20" height="24" rx="9" fill="'+cl+'" '+K+' transform="rotate(-12 19 36)"/><rect x="25" y="18" width="20" height="26" rx="9" fill="#f0b83e" '+K+'/><rect x="38" y="25" width="18" height="21" rx="8" fill="'+cl+'" '+K+' transform="rotate(14 47 36)"/><circle cx="52" cy="48" r="5" fill="#e53935" '+K+'/>'}
+ return '<svg viewBox="0 0 64 64">'+o+'</svg>'}
+function boxSvg(m){var c=tcol(["tea","","Original Tea"]);
+ if(/Kopi/.test(m[2]))c="#6d4c41";else if(/Fruit/.test(m[2]))c="#ef9a9a";else if(/Milktea/.test(m[2]))c="#d8b48a";
+ return '<svg viewBox="0 0 64 64"><path d="M22 30v-8a10 10 0 0 1 20 0v8" fill="none" '+SK+'/><path d="M10 30h44l-4 28H14z" fill="#ffd23f" '+SK+'/><use href="#mc" x="15" y="24" width="34" height="34" style="--tea:'+c+'"/></svg>'}
+function coinSvg(){return '<svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="22" fill="#ffd23f" '+SK+'/><circle cx="32" cy="32" r="15" fill="none" stroke="#c9a000" stroke-width="3"/><path d="M32 20l3.5 8 8.5.6-6.5 5.6 2 8.4L32 38l-7.5 4.6 2-8.4L20 28.6l8.5-.6z" fill="#fff" '+SK+'/></svg>'}
+function art(m){var c=m[0];if(c==="poin")return coinSvg();if(c==="paket")return boxSvg(m);if(c==="snack"||c==="makan")return foodSvg(m);return cupSvg(m)}
+var TOP=[["Boba",3000],["Jelly",3000],["Pudding",4000],["Oreo",4000],["Cheese Foam",5000]];
+function unit(pr){var u=MENU[pr[0]][4];if(pr[3])pr[3].split(".").forEach(function(x){u+=TOP[x][1]});return u}
+function optTxt(pr){if(pr[1]==="-")return "";var t="Manis: "+pr[1]+(pr[2]==="-"?"":", Es: "+pr[2]);if(pr[3])t+=", Topping: "+pr[3].split(".").map(function(x){return TOP[x][0]}).join(" + ");if(pr[4]&&pr[4]!=="-"&&pr[4]!=="Normal")t+=", Teh: "+pr[4];return t}
+var cart={};
+function rp(n){return "Rp"+n.toString().replace(/\B(?=(\d{3})+(?!\d))/g,".")}
+function card(m,i){return '<div class="item" data-i="'+i+'"><button class="hrt" data-i="'+i+'" aria-label="Favorit">🤍</button>'+(PHOTOS[i]?'<img class="cupimg" src="'+PHOTOS[i]+'" alt="'+m[2]+'">':'<div class="cup">'+art(m)+'</div>')+'<h3>'+m[2]+'</h3><small>'+m[3]+'</small><div class="row"><span class="price">'+rp(m[4])+'</span><button class="add" data-i="'+i+'">+ Tambah</button></div></div>'}
+document.querySelectorAll("[data-cat]").forEach(function(g){
+ g.innerHTML=MENU.map(function(m,i){return m[0]===g.dataset.cat?card(m,i):""}).join("");
+});
+var fav=document.getElementById("fav");
+fav.className="grid milk";
+fav.innerHTML=[0,6,13].map(function(i){return card(MENU[i],i)}).join("");
+/* routing */
+var PAGES=["reseller-website","galeri","blog","ulasan","pesan-website","racik","riwayat","dompet","promo","pesanan","admin","beranda","menu","cara-pesan","perizinan","tentang","komitmen","faq","kerja-sama","kontak","privasi","syarat","data","komplain","garansi"];
+function route(){
+ var h=(location.hash||"").slice(1);if(PAGES.indexOf(h)<0)h="beranda";
+ PAGES.forEach(function(p){document.getElementById("p-"+p).classList.toggle("on",p===h)});
+ document.querySelectorAll("#sb nav a").forEach(function(a){a.classList.toggle("on",a.dataset.p===h)});
+ document.body.classList.remove("nav");window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",route);route();
+document.getElementById("burger").onclick=function(){
+ if(window.innerWidth>820){var c=document.body.classList.toggle("sbc");try{localStorage.setItem("tjSb",c?"1":"0")}catch(e){}}
+ else document.body.classList.toggle("nav")};
+try{if(window.innerWidth>820&&localStorage.getItem("tjSb")==="1")document.body.classList.add("sbc")}catch(e){}
+document.getElementById("scrim").onclick=function(){document.body.classList.remove("nav")};
+document.getElementById("fab").onclick=function(){document.getElementById("panel").classList.toggle("open")};
+/* cart */
+var favs={},cur=null,opt={m:"Normal",e:"Normal",q:1},F={c:"all",q:""},Q={};
+function toast(t){var e=document.getElementById("toast");e.textContent=t;e.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(function(){e.classList.remove("show")},1800)}
+function updOp(){var pr=[cur,0,0,opt.t.slice().sort().join(".")];UEL("op").textContent=MENU[cur][3]+" · "+rp(unit(pr))+" per cup"}
+function openOpt(i){var m=MENU[i];
+ if(m[0]==="snack"||m[0]==="paket"||m[0]==="makan"){var k=i+"|-|-|";cart[k]=(cart[k]||0)+1;draw();toast("✅ "+m[2]+" masuk keranjang");return}
+ cur=i;var hot=m[0]==="hangat";opt={m:"Normal",e:hot?"-":"Normal",q:1,t:[],k:"Normal"};
+ UEL("eb").style.display=UEL("ec").style.display=hot?"none":"";
+ var tb=["tea","fruit","milk","sig"].indexOf(m[0])>-1;UEL("kb").style.display=UEL("kc").style.display=tb?"":"none";if(!tb)opt.k="-";
+ UEL("tops").innerHTML=TOP.map(function(x,j){return '<button class="tp" data-t="'+j+'">'+x[0]+' +'+(x[1]/1000)+'rb</button>'}).join("");
+ document.getElementById("ot").textContent=m[2];updOp();
+ document.getElementById("qn").textContent=1;
+ document.querySelectorAll("#opt .chip").forEach(function(c){c.classList.toggle("on",c.dataset.v==="Normal")});
+ document.getElementById("opt").classList.add("show")}
+function closeOpt(){document.getElementById("opt").classList.remove("show")}
+function filt(){var any=false;
+ document.querySelectorAll("#p-menu .grid").forEach(function(g){var ga=false;
+  g.querySelectorAll(".item").forEach(function(it){var i=it.dataset.i,m=MENU[i];
+   var ok=(F.c==="all"||F.c==="fav"||F.c===m[0])&&(F.c!=="fav"||favs[i])&&(!F.q||(m[2]+" "+m[3]).toLowerCase().indexOf(F.q)>-1);
+   it.style.display=ok?"":"none";if(ok)ga=true});
+  g.style.display=ga?"":"none";var a=g.previousElementSibling,b=a&&a.previousElementSibling;
+  if(a)a.style.display=ga?"":"none";if(b)b.style.display=ga?"":"none";if(ga)any=true});
+ document.getElementById("nores").style.display=any?"none":"block"}
+function rec(){if(!Q.a||!Q.b)return;
+ var pool={segar:[0,1],buah:[2,3,4,12],creamy:[5,9,10,11,14],cokelat:[6,7,8,13]}[Q.a];
+ var ok=pool.filter(function(i){return MENU[i][4]<=+Q.b});
+ if(!ok.length)ok=[pool.slice().sort(function(x,y){return MENU[x][4]-MENU[y][4]})[0]];
+ var i=ok[Math.floor(Math.random()*ok.length)],m=MENU[i];
+ document.getElementById("qres").innerHTML='<div class="card"><div class="big">'+art(m)+'</div><div style="flex:1"><h3>Cocok buat kamu: '+m[2]+'</h3><p>'+m[3]+' · <b>'+rp(m[4])+'</b></p></div><button class="add" data-i="'+i+'">+ Pesan</button></div>'}
+document.addEventListener("click",function(e){
+ var t=e.target,a=t.closest(".add");
+ if(a){openOpt(a.dataset.i);return}
+ var h=t.closest(".hrt");
+ if(h){var i=h.dataset.i;favs[i]=!favs[i];document.querySelectorAll('.hrt[data-i="'+i+'"]').forEach(function(b){b.classList.toggle("on",!!favs[i]);b.textContent=favs[i]?"❤️":"🤍"});toast(favs[i]?"Ditambah ke favorit ❤️":"Dihapus dari favorit");if(F.c==="fav")filt();return}
+ var x=t.closest(".x");
+ if(x){var k=x.dataset.i;cart[k]--;if(cart[k]<=0)delete cart[k];draw();return}
+ var xp=t.closest(".xp");
+ if(xp){cart[xp.dataset.i]++;draw();return}
+ var tp=t.closest(".tp");
+ if(tp){var ti=+tp.dataset.t,ix=opt.t.indexOf(ti);if(ix<0)opt.t.push(ti);else opt.t.splice(ix,1);tp.classList.toggle("on");updOp();return}
+ var c=t.closest("#opt .chip");
+ if(c){var g=c.parentNode.dataset.k;opt[g]=c.dataset.v;c.parentNode.querySelectorAll(".chip").forEach(function(b){b.classList.toggle("on",b===c)});return}
+ var fc=t.closest(".fchip");
+ if(fc){F.c=fc.dataset.c;document.querySelectorAll(".fchip").forEach(function(b){b.classList.toggle("on",b===fc)});filt();return}
+ var qc=t.closest(".qc");
+ if(qc){Q[qc.dataset.q]=qc.dataset.v;document.querySelectorAll('.qc[data-q="'+qc.dataset.q+'"]').forEach(function(b){b.classList.toggle("on",b===qc)});rec();return}
+ if(t.closest("#qm")){opt.q=Math.max(1,opt.q-1);document.getElementById("qn").textContent=opt.q;return}
+ if(t.closest("#qp")){opt.q=Math.min(20,opt.q+1);document.getElementById("qn").textContent=opt.q;return}
+ if(t.closest("#oadd")){var key=cur+"|"+opt.m+"|"+opt.e+"|"+opt.t.slice().sort().join(".")+"|"+(opt.k||"-");cart[key]=(cart[key]||0)+opt.q;closeOpt();draw();toast("✅ "+opt.q+"× "+MENU[cur][2]+" masuk keranjang");return}
+ if(t.closest("#ox")||t.id==="opt")closeOpt();
+});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closeOpt()});
+document.getElementById("sq").addEventListener("input",function(){F.q=this.value.trim().toLowerCase();filt()});
+["nm","ad","tm"].forEach(function(id){document.getElementById(id).addEventListener("input",draw)});
+document.querySelectorAll("[name=m]").forEach(function(r){r.addEventListener("change",draw)});
+function draw(){
+ var l=document.getElementById("list"),s=0,n=0,lines="";l.innerHTML="";
+ Object.keys(cart).forEach(function(i){
+  var pr=i.split("|"),m=MENU[pr[0]],q=cart[i],t=unit(pr)*q,ot=optTxt(pr);s+=t;n+=q;lines+="- "+q+"x "+m[2]+(ot?" ["+ot+"]":"")+" ("+rp(t)+")\n";
+  var li=document.createElement("li");
+  li.innerHTML='<span>'+q+'× '+m[2]+'<br><small style="color:var(--mute)">'+ot+'</small></span><span>'+rp(t)+' <button class="x" data-i="'+i+'" aria-label="Kurangi">−</button> <button class="xp" data-i="'+i+'" aria-label="Tambah">+</button></span>';
+  l.appendChild(li);
+ });
+ var antar=document.querySelector("[name=m]:checked").value==="antar";
+ var ong=(antar&&s>0)?ONGKIR:0,tot=s+ong;
+ document.getElementById("ad").style.display=antar?"block":"none";
+ document.getElementById("tm").style.display=antar?"none":"block";
+ document.getElementById("empty").style.display=n?"none":"block";
+ document.getElementById("cnt").textContent=n;
+ var k=Math.ceil(n/3);document.getElementById("eta").textContent=n?(antar?"⏱ Perkiraan sampai: "+(15+k*3)+"–"+(25+k*3)+" menit":"⏱ Perkiraan siap diambil: "+(5+k*2)+"–"+(10+k*2)+" menit"):"";
+ document.getElementById("sub").textContent=rp(s);
+ document.getElementById("ong").textContent=rp(ong);
+ document.getElementById("total").textContent=rp(tot);
+ var nm=document.getElementById("nm").value.trim(),ad=document.getElementById("ad").value.trim(),tm=document.getElementById("tm").value;
+ var ok=n>0&&nm&&(!antar||ad);
+ var txt="Halo Teh Jumbo Gemilang, saya "+(nm||"...")+" mau pesan:\n"+lines+"Subtotal: "+rp(s)+"\nOngkir: "+rp(ong)+"\nTotal: "+rp(tot)+"\n";
+ txt+=antar?"Diantar ke: "+ad:"Ambil di kedai"+(tm?" jam "+tm:"");
+ var w=document.getElementById("wa");
+ if(ok){w.classList.remove("off");w.href="https://wa.me/"+WA+"?text="+encodeURIComponent(txt)}
+ else{w.classList.add("off");w.href="#"}
+}
+draw();
+
+/* animasi */
+(function(){
+ var rm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+ var h=document.querySelector(".hero");
+ if(h){
+  var e=["#f48fb1","#fff176","#9ccc65","#90caf9","#ffca28"];
+  e.forEach(function(x,i){var f=document.createElement("span");f.className="fl";f.innerHTML='<svg viewBox="0 0 64 64" width="46" height="46"><use href="#mc" width="64" height="64" style="--tea:'+x+'"/></svg>';f.style.left=(8+i*18)+"%";f.style.bottom=(8+(i%2)*22)+"%";f.style.animationDelay=(i*.6)+"s";h.appendChild(f)});
+  for(var i=0;i<12;i++){var b=document.createElement("span");b.className="bub";var z=10+Math.random()*22;b.style.cssText="width:"+z+"px;height:"+z+"px;left:"+Math.random()*100+"%;animation-duration:"+(5+Math.random()*6)+"s;animation-delay:"+Math.random()*5+"s";h.appendChild(b)}
+  var st=document.createElement("div");st.className="strip2";
+  var t="🧋 CUP JUMBO 500 ML  •  🍵 TEH SEDUH ASLI  •  🛵 BISA ANTAR  •  💸 HARGA BERSAHABAT  •  ";
+  st.innerHTML="<div>"+t+t+t+t+"</div>";h.parentNode.insertBefore(st,h.nextSibling);
+ }
+ if(rm||!("IntersectionObserver" in window))return;
+ document.documentElement.classList.add("js");
+ var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.12});
+ document.querySelectorAll(".card,.item,h2,details,.note").forEach(function(el,i){el.classList.add("rv");el.style.transitionDelay=(i%4)*70+"ms";io.observe(el)});
+ document.addEventListener("click",function(e){if(e.target.closest(".add")){var c=document.getElementById("cnt");c.classList.remove("pop");void c.offsetWidth;c.classList.add("pop")}});
+})();
+
+/* ===== LACAK PESANAN (data nyata lewat db) ===== */
+var DB=null,curId=null,unsubO=null,lastO=null,UEL=function(i){return document.getElementById(i)};
+var INFO={
+ terkirim:{e:"📨",t:"Pesanan terkirim",d:"Menunggu diproses."},
+ dimasak:{e:"🧑‍🍳",t:"Sedang dibuat",d:"Minumanmu sedang diracik oleh tim kami."},
+ disiapkan:{e:"📦",t:"Sedang disiapkan",d:"Minuman dikemas, ditutup rapat, dan dicek sebelum keluar."},
+ siap:{e:"🥤",t:"Siap",d:""},
+ selesai:{e:"✅",t:"Selesai",d:"Selamat menikmati! 🧋"},
+ batal:{e:"✖️",t:"Pesanan dibatalkan",d:"Hubungi penjual untuk info lebih lanjut."}
+};
+var NST={dimasak:1,disiapkan:2,siap:3,selesai:4};
+function cups(o){return (o.items||[]).reduce(function(a,i){return a+i.q},0)}
+function eff(o){
+ if(o.status==="batal")return {st:"batal",p:0,rem:0};
+ var base=o.base||4,T=base+2*Math.ceil(cups(o)/3),X=o.mode==="antar"?15:10,e=(Date.now()-o.createdAt)/60000,st;
+ if(o.ovr)st=NST[o.status]?o.status:"dimasak";else st=e<T*.55?"dimasak":e<T?"disiapkan":e<T+X?"siap":"selesai";
+ var p=st==="selesai"?1:Math.min(.97,Math.max(.06,e/(T+X)));
+ if(o.ovr)p={dimasak:.3,disiapkan:.55,siap:.85,selesai:1}[st];
+ var rem=(st==="dimasak"||st==="disiapkan")?Math.max(0,Math.ceil(T-e)):st==="siap"?Math.max(0,Math.ceil(T+X-e)):0;
+ return {st:st,p:p,rem:rem,e:e,T:T,X:X};
+}
+var lastSt=null,lastCode=null;
+function hm(t){return new Date(t).toLocaleTimeString("id-ID",{hour:"2-digit",minute:"2-digit"})}
+function ago(t){var m=Math.max(0,Math.round((Date.now()-t)/60000));return m<1?"kurang dari 1 menit":m+" menit"}
+function renderTrk(o){
+ syncMine(o);lastO=o;var ef=eff(o),st=ef.st,f=INFO[st]||INFO.terkirim,antar=o.mode==="antar",d=f.d,e=f.e,t=f.t,rm="";
+ if(st==="dimasak"||st==="disiapkan")rm=ef.rem<1?"sebentar lagi":"≈ "+ef.rem+" mnt";
+ if(st==="siap"){e=antar?"🛵":"🥤";t=antar?"Sedang diantar":"Siap diambil";d=antar?"Kurir menuju alamatmu.":"Silakan ambil di kedai dan sebut kode pesananmu.";rm=antar?(ef.rem<1?"hampir tiba":"tiba ≈ "+ef.rem+" mnt"):"Ambil ya!"}
+ if(st==="selesai")rm="Selesai";
+ if(st==="dimasak")d+=" Dimulai pukul "+hm(o.createdAt)+".";
+ if(lastSt&&lastCode===o.code&&lastSt!==st)toast("Status: "+t);
+ lastSt=st;lastCode=o.code;
+ UEL("re").textContent=e;UEL("rm").textContent=rm;UEL("tt").textContent=t;UEL("td").textContent=d;UEL("tc").textContent=o.code||"";
+ var rf=UEL("rf");rf.style.strokeDashoffset=339.3*(1-ef.p);rf.setAttribute("class","rf"+(st==="selesai"?" ok":st==="batal"?" bad":""));
+ UEL("rw").className="ringw"+((st==="dimasak"||st==="disiapkan")?" cook":"");
+ var labs=["Dibuat","Disiapkan",antar?"Diantar":"Diambil","Selesai"],n=NST[st]||0;
+ var ds=["Minuman diracik: teh diseduh, gula dan es ditakar sesuai pilihanmu.","Rasa dicek, cup ditutup rapat dan diberi kode pesanan.",antar?"Kurir membawa pesananmu ke alamat.":"Pesananmu menunggu di meja ambil.","Pesanan sudah diterima. Terima kasih!"];
+ var sp=UEL("stp");sp.innerHTML="";
+ labs.forEach(function(l,i){var dv=document.createElement("div");if(n>i)dv.className="d";var ic=document.createElement("i");dv.appendChild(ic);dv.appendChild(document.createTextNode(l));dv.onclick=function(){UEL("tn").textContent=l+": "+ds[i]};sp.appendChild(dv)});
+ UEL("tsum").textContent="Isi pesanan:\n"+(o.items||[]).map(function(i){return i.q+"× "+i.n+(i.o?" ("+i.o+")":"")}).join("\n");
+ UEL("tn").textContent="Perkiraan otomatis dari waktu pesan dan jumlah cup. Penjual dapat mengoreksinya kapan saja. Ketuk tahap di atas untuk melihat artinya.";
+ UEL("tcx").style.display=(st==="dimasak")?"block":"none";
+ var ch=UEL("lacak");ch.textContent="";
+ var i1=document.createElement("span");i1.className="mi";i1.textContent=e;
+ var bx=document.createElement("span"),b1=document.createElement("b"),s1=document.createElement("small"),mp=document.createElement("span"),mi=document.createElement("i");
+ b1.textContent=t;s1.textContent=(rm?rm+" · ":"")+(o.code||"");mp.className="mp";mi.style.width=(ef.p*100)+"%";mp.appendChild(mi);
+ bx.appendChild(b1);bx.appendChild(s1);bx.appendChild(mp);ch.appendChild(i1);ch.appendChild(bx);
+ var gone=st==="selesai"&&ef.e>ef.T+ef.X+5;
+ ch.classList.toggle("on",!gone);
+ if(chSt&&chSt!==st){ch.classList.remove("pl");void ch.offsetWidth;ch.classList.add("pl")}chSt=st;
+}
+var chSt=null;
+function openTrk(){UEL("trk").classList.add("show")}
+UEL("lacak").onclick=openTrk;UEL("tx").onclick=function(){UEL("trk").classList.remove("show")};
+UEL("trk").addEventListener("click",function(e){if(e.target===this)this.classList.remove("show")});
+setInterval(function(){if(lastO){var z=eff(lastO).st;if(z!=="selesai"&&z!=="batal")renderTrk(lastO)}},15000);
+function watch(id){
+ if(unsubO){unsubO();unsubO=null}
+ if(!DB)return;curId=id;
+ try{sessionStorage.setItem("tjOrder",id)}catch(e){}
+ unsubO=DB.doc("orders/"+id).onSnapshot(function(sn){if(sn.exists)renderTrk(sn.data())},function(){});
+}
+function sendOrder(code){
+ var keys=Object.keys(cart);if(!keys.length)return;
+ var antar=document.querySelector("[name=m]:checked").value==="antar",sub=0;
+ var items=keys.map(function(k){var pr=k.split("|"),m=MENU[pr[0]],q=cart[k],u=unit(pr);sub+=u*q;return {n:m[2],q:q,o:optTxt(pr),s:u*q}});
+ var o={code:code,name:UEL("nm").value.trim(),mode:antar?"antar":"ambil",address:antar?UEL("ad").value.trim():"",time:antar?"":UEL("tm").value,items:items,total:sub+(antar?ONGKIR:0),status:"dimasak",ovr:false,base:4,createdAt:Date.now()};
+ saveMine(o,null);renderTrk(o);openTrk();
+ if(unsubO){unsubO();unsubO=null}
+ if(!DB){logEv("info","Pesanan "+code+" hanya tercatat di perangkat ini. Status langsung tidak tersedia.",code);return}
+ DB.doc("settings/shop").get().then(function(sn){return sn.exists&&sn.data().base?+sn.data().base:4}).catch(function(){return 4}).then(function(b){o.base=b;return DB.collection("orders").add(o)}).then(function(ref){setMineId(o.code,ref.id);watch(ref.id)}).catch(function(){logEv("gagal","Pesanan "+o.code+" gagal disimpan ke sistem. Pesan tetap terkirim lewat WhatsApp.",o.code)});
+}
+UEL("wa").addEventListener("click",function(e){
+ if(this.classList.contains("off")){e.preventDefault();return}
+ var code="TJ-"+Math.floor(1000+Math.random()*9000);
+ this.href+=encodeURIComponent("\nKode pesanan: "+code);
+ sendOrder(code);
+ setTimeout(function(){cart={};draw();UEL("panel").classList.remove("open")},700);
+});
+/* panel pemilik */
+var admOn=false;
+var PINH="6a6b038b18ec06f9db9b368973351372c5f28d9e91f3b6f3c9feca20e9df9eaf";
+function sha(t){return crypto.subtle.digest("SHA-256",new TextEncoder().encode(t)).then(function(b){return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,"0")}).join("")})}
+function adminInit(){
+ var ok=false;try{ok=sessionStorage.getItem("tjAdm")==="1"}catch(e){}
+ UEL("pinbox").style.display=ok?"none":"block";UEL("adm").style.display=ok?"block":"none";
+ UEL("adn").textContent=ok?"Ubah status pesanan di sini. Pelanggan langsung melihat perubahannya.":"Area khusus penjual. Masukkan PIN untuk membuka.";
+ if(ok)startAdm();
+}
+function startAdm(){
+ if(admOn)return;admOn=true;
+ if(!DB){UEL("olist").textContent="Daftar pesanan langsung tidak tersedia di perangkat ini. Lihat dan kelola pesanan lewat WhatsApp.";return}
+ DB.doc("settings/shop").get().then(function(sn){if(sn.exists&&sn.data().base)UEL("base").value=sn.data().base}).catch(function(){});
+ UEL("base").onchange=function(){var v=Math.max(1,Math.min(30,+this.value||4));this.value=v;DB.doc("settings/shop").set({base:v}).then(function(){toast("Estimasi disimpan")}).catch(function(){toast("Gagal menyimpan")})};
+ var first=true;
+ DB.collection("orders").orderBy("createdAt","desc").limit(30).onSnapshot(function(q){
+  if(!first)q.docChanges().forEach(function(c){if(c.type==="added")toast("🔔 Pesanan baru "+(c.doc.data().code||"")+"!")});first=false;
+  admQ=q;drawAdm();
+ },function(){UEL("olist").textContent="Gagal memuat pesanan. Kelola pesanan lewat WhatsApp."});
+}
+UEL("pinb").onclick=function(){sha(UEL("pin").value.trim()).then(function(h){
+ if(h===PINH){try{sessionStorage.setItem("tjAdm","1")}catch(e){}UEL("pin").value="";UEL("pinm").textContent="";adminInit()}
+ else UEL("pinm").textContent="PIN salah."})};
+UEL("pin").addEventListener("keydown",function(e){if(e.key==="Enter")UEL("pinb").click()});
+UEL("pout").onclick=function(){try{sessionStorage.removeItem("tjAdm")}catch(e){}admOn=false;adminInit()};
+var admQ=null;
+function drawAdm(){
+ if(!admQ)return;var box=UEL("olist");box.innerHTML="";
+ if(admQ.empty){box.textContent="Belum ada pesanan.";return}
+ admQ.docs.forEach(function(d){box.appendChild(ordCard(d.id,d.data()))});
+}
+setInterval(function(){if(location.hash==="#admin")drawAdm()},20000);
+function ordCard(id,o){
+ var c=document.createElement("div");c.className="card ord";
+ var h=document.createElement("div");h.className="oh";
+ var a=document.createElement("span");a.textContent=(o.code||"")+" · "+(o.name||"Tanpa nama");
+ var b=document.createElement("span");b.className="stb";b.textContent=(INFO[eff(o).st]||INFO.terkirim).t+(o.ovr?" (manual)":"");h.appendChild(a);h.appendChild(b);c.appendChild(h);
+ var p=document.createElement("p");
+ p.textContent=(o.items||[]).map(function(i){return i.q+"× "+i.n+(i.o?" ("+i.o+")":"")}).join("; ");c.appendChild(p);
+ var p2=document.createElement("p");p2.textContent=(o.mode==="antar"?"🛵 Antar ke: "+o.address:"🚶 Ambil"+(o.time?" jam "+o.time:""))+" · Total Rp"+String(o.total).replace(/\B(?=(\d{3})+(?!\d))/g,".")+" · masuk "+hm(o.createdAt);c.appendChild(p2);
+ var bs=document.createElement("div");bs.className="bs";
+ [["dimasak","🧑‍🍳 Dibuat"],["disiapkan","📦 Disiapkan"],["siap",o.mode==="antar"?"🛵 Diantar":"🥤 Siap diambil"],["selesai","✅ Selesai"],["batal","✖️ Batal"],["auto","↺ Otomatis"]].forEach(function(x){
+  var bt=document.createElement("button");bt.textContent=x[1];if(x[0]!=="batal"&&x[0]!=="auto")bt.className="go";
+  bt.onclick=function(){var u=x[0]==="auto"?{ovr:false,status:"dimasak"}:{ovr:true,status:x[0]};DB.doc("orders/"+id).update(u).catch(function(){toast("Gagal mengubah status")})};
+  bs.appendChild(bt)});
+ c.appendChild(bs);return c;
+}
+window.addEventListener("hashchange",function(){if(location.hash==="#admin")adminInit()});
+try{if(window.claude&&claude.use){claude.use("db").then(function(d){DB=d;
+ try{var sid=sessionStorage.getItem("tjOrder");if(sid){DB.doc("orders/"+sid).get().then(function(sn){if(sn.exists&&sn.data().status!=="selesai"&&sn.data().status!=="batal")watch(sid)}).catch(function(){})}}catch(e){}
+ if(location.hash==="#admin")adminInit();
+}).catch(function(){})}}catch(e){}
+
+/* ===== PESANAN SAYA ===== */
+var mineUn={};
+function getMine(){try{return JSON.parse(localStorage.getItem("tjMine")||"[]")}catch(e){return[]}}
+function saveMine(o,id){
+ var a=getMine();
+ a.unshift({id:id,code:o.code,at:o.createdAt,total:o.total,mode:o.mode,o:o,sum:o.items.map(function(i){return i.q+"× "+i.n}).join(", ")});
+ try{localStorage.setItem("tjMine",JSON.stringify(a.slice(0,20)))}catch(e){}
+ if(location.hash==="#pesanan")renderMine();
+}
+function setMineId(code,id){var a=getMine();a.forEach(function(m){if(m.code===code)m.id=id});try{localStorage.setItem("tjMine",JSON.stringify(a))}catch(e){}if(location.hash==="#pesanan")renderMine()}
+var mineP=[];
+function renderMine(){
+ var box=UEL("mine");box.innerHTML="";mineP=[];
+ Object.keys(mineUn).forEach(function(k){mineUn[k]();delete mineUn[k]});
+ var a=getMine();
+ if(!a.length){box.textContent="Belum ada pesanan di perangkat ini. Pesan dulu di halaman Menu, atau cek dengan kode di atas.";return}
+ a.forEach(function(m){
+  var c=document.createElement("div");c.className="card mc";
+  var h=document.createElement("div");h.className="oh";
+  var l=document.createElement("span");l.textContent=m.code+" · "+hm(m.at);
+  var b=document.createElement("span");b.className="stb";
+  h.appendChild(l);h.appendChild(b);c.appendChild(h);
+  var p=document.createElement("p");p.textContent=m.sum+" · Rp"+String(m.total).replace(/\B(?=(\d{3})+(?!\d))/g,".");c.appendChild(p);
+  var pb=document.createElement("div");pb.className="pbar";var bi=document.createElement("i");pb.appendChild(bi);c.appendChild(pb);
+  var bt=document.createElement("button");bt.className="add";bt.textContent="📦 Lacak";
+  var cur={o:m.o};
+  bt.onclick=function(){if(m.id){watch(m.id)}else if(cur.o){if(unsubO){unsubO();unsubO=null}}if(cur.o)renderTrk(cur.o);openTrk()};
+  c.appendChild(bt);box.appendChild(c);
+  function paint(){var o=cur.o;if(!o){b.textContent="Terkirim";bi.style.width="12%";return}
+   var ef=eff(o),t=(INFO[ef.st]||INFO.terkirim).t;if(ef.st==="siap")t=o.mode==="antar"?"Sedang diantar":"Siap diambil";
+   b.textContent=t;bi.style.width=(ef.p*100)+"%";bi.style.background=ef.st==="selesai"?"var(--mint)":ef.st==="batal"?"#e53935":"var(--purple)"}
+  paint();mineP.push(paint);
+  if(DB&&m.id){mineUn[m.id]=DB.doc("orders/"+m.id).onSnapshot(function(sn){if(sn.exists){cur.o=sn.data();paint()}},function(){})}
+ });
+}
+UEL("ckb").onclick=function(){
+ var c=UEL("ck").value.trim().toUpperCase(),m=UEL("ckm");
+ if(!/^TJ-\d{4}$/.test(c)){m.textContent="Format kode: TJ-1234";return}
+ if(!DB){m.textContent="Pengecekan kode butuh akses langsung di perangkat ini.";return}
+ m.textContent="Mencari…";
+ DB.collection("orders").where("code","==",c).limit(1).get().then(function(q){
+  if(q.empty){m.textContent="Kode tidak ditemukan.";return}
+  var d=q.docs[0];m.textContent="Pesanan ditemukan ✅";
+  if(!getMine().some(function(x){return x.id===d.id}))saveMine(d.data(),d.id);
+  watch(d.id);openTrk();renderMine();
+ }).catch(function(){m.textContent="Gagal mencari. Coba lagi."});
+};
+window.addEventListener("hashchange",function(){if(location.hash==="#pesanan")renderMine()});
+setInterval(function(){if(location.hash==="#pesanan")mineP.forEach(function(f){f()})},20000);
+(function(){var g=getMine()[0];if(g&&g.o){var z=eff(g.o).st;if(z!=="selesai"&&z!=="batal")renderTrk(g.o)}})();
+if(location.hash==="#pesanan")renderMine();
+if(window.claude&&claude.use){claude.use("db").then(function(){if(location.hash==="#pesanan")renderMine()}).catch(function(){})}
+
+/* layanan ala super app */
+function setFilter(c){F.c=c;document.querySelectorAll(".fchip").forEach(function(b){b.classList.toggle("on",b.dataset.c===c)});filt()}
+document.addEventListener("click",function(e){
+ var v=e.target.closest(".sv");if(!v)return;
+ var a=v.dataset.a;
+ if(a==="antar"||a==="ambil"){document.querySelector('[name=m][value="'+a+'"]').checked=true;draw();toast(a==="antar"?"Mode antar dipilih 🛵":"Mode ambil dipilih 🚶");location.hash="menu";setFilter("all")}
+ else if(a&&a.indexOf("q:")===0){location.hash="menu";UEL("sq").value=a.slice(2);F.q=a.slice(2);setFilter("all")}
+ else if(a){location.hash="menu";UEL("sq").value="";F.q="";setFilter(a)}
+ else if(v.dataset.h)location.hash=v.dataset.h;
+});
+
+/* dompet poin */
+(function(){var w=UEL("wst");for(var i=0;i<10;i++){var sp=document.createElement("span");sp.textContent="✓";w.appendChild(sp)}})();
+function getRed(){try{return +(localStorage.getItem("tjRed")||0)}catch(e){return 0}}
+function walletData(){var c=0;getMine().forEach(function(m){if(m.o&&eff(m.o).st==="selesai")c+=cups(m.o)});var av=Math.max(0,Math.floor(c/10)-getRed());return {c:c,av:av,st:c%10}}
+function renderWallet(){var d=walletData();
+ UEL("wpt").textContent=d.c;UEL("wav").textContent=d.av;
+ Array.prototype.forEach.call(UEL("wst").children,function(sp,i){sp.className=i<d.st?"f":""});
+ UEL("wnx").textContent="Kurang "+(10-d.st)+" poin lagi untuk hadiah berikutnya.";
+ UEL("wred").style.opacity=d.av?1:.5}
+UEL("wred").onclick=function(){var d=walletData();if(!d.av){toast("Belum ada hadiah yang bisa ditukar");return}
+ try{localStorage.setItem("tjRed",getRed()+1)}catch(e){}
+ logEv("poin","Menukar 10 poin dengan 1 minuman gratis (menunggu konfirmasi admin)","");
+ var g=getMine()[0];
+ window.open("https://wa.me/"+WA+"?text="+encodeURIComponent("Halo Teh Jumbo Gemilang, saya mau menukar 10 poin dengan 1 minuman gratis. Total poin saya: "+d.c+(g?". Kode pesanan terakhir: "+g.code:"")),"_blank");
+ renderWallet()};
+window.addEventListener("hashchange",function(){if(location.hash==="#dompet")renderWallet()});
+setInterval(function(){if(location.hash==="#dompet")renderWallet()},20000);
+renderWallet();
+
+/* riwayat + pembatalan */
+function getLog(){try{return JSON.parse(localStorage.getItem("tjLog")||"[]")}catch(e){return[]}}
+function logEv(ty,x,c){var a=getLog();a.unshift({t:Date.now(),ty:ty,x:x,c:c||""});try{localStorage.setItem("tjLog",JSON.stringify(a.slice(0,200)))}catch(e){}}
+function syncMine(o){var a=getMine(),ch=false;
+ a.forEach(function(m){if(m.code===o.code&&m.o){if(o.status==="batal"&&!o.cancelAt)o.cancelAt=m.o.cancelAt||Date.now();
+  if(JSON.stringify(o)!==JSON.stringify(m.o)){m.o=o;ch=true}}});
+ if(ch){try{localStorage.setItem("tjMine",JSON.stringify(a))}catch(e){}}}
+var tcxArm=false;
+UEL("tcx").onclick=function(){var b=this,o=lastO;if(!o)return;
+ if(!tcxArm){tcxArm=true;b.textContent="Yakin batalkan? Ketuk lagi";setTimeout(function(){tcxArm=false;b.textContent="Batalkan pesanan"},4000);return}
+ tcxArm=false;b.textContent="Batalkan pesanan";
+ o.status="batal";o.ovr=true;o.cancelAt=Date.now();
+ var ent=getMine().filter(function(x){return x.code===o.code})[0];
+ if(DB&&ent&&ent.id)DB.doc("orders/"+ent.id).update({status:"batal",ovr:true,cancelAt:o.cancelAt}).catch(function(){logEv("gagal","Pembatalan "+o.code+" gagal disimpan ke sistem. Kabari admin lewat WhatsApp.",o.code)});
+ renderTrk(o);toast("Pesanan dibatalkan");
+ window.open("https://wa.me/"+WA+"?text="+encodeURIComponent("Halo Teh Jumbo Gemilang, saya membatalkan pesanan dengan kode "+o.code+"."),"_blank");
+ if(location.hash==="#riwayat")renderRiw()};
+var RG="all";
+var TYL={pesan:"Pesanan",status:"Status",batal:"Dibatalkan",gagal:"Gagal",poin:"Poin",info:"Info"};
+function evAll(){
+ var ev=[],now=Date.now();
+ getMine().forEach(function(m){var o=m.o;if(!o)return;
+  var n=cups(o),T=(o.base||4)+2*Math.ceil(n/3),X=o.mode==="antar"?15:10,t0=o.createdAt,c=o.code,antar=o.mode==="antar";
+  var end=(o.status==="batal")?(o.cancelAt||t0):Infinity;
+  function add(t,ty,x){if(t<=now&&t<=end)ev.push({t:t,ty:ty,x:x,c:c})}
+  add(t0,"pesan","Pesanan "+c+" dikirim: "+n+" item, Rp"+String(o.total).replace(/\B(?=(\d{3})+(?!\d))/g,".")+" ("+(antar?"diantar":"ambil di kedai")+").");
+  if(!o.ovr){
+   add(t0+1,"status","Sedang dibuat ("+c+").");
+   add(t0+.55*T*60000,"status","Sedang disiapkan ("+c+").");
+   add(t0+T*60000,"status",(antar?"Sedang diantar":"Siap diambil")+" ("+c+").");
+   add(t0+(T+X)*60000,"status","Selesai ("+c+").");
+   add(t0+(T+X)*60000+1,"poin","+"+n+" poin dari pesanan "+c+".");
+  }else if(o.status==="batal"){ev.push({t:o.cancelAt||t0,ty:"batal",x:"Pesanan "+c+" dibatalkan.",c:c})}
+  else{add(t0+60000,"status","Status dikoreksi penjual: "+(INFO[o.status]||INFO.terkirim).t+" ("+c+").");if(o.status==="selesai")add(t0+120000,"poin","+"+n+" poin dari pesanan "+c+".")}
+ });
+ getLog().forEach(function(l){ev.push(l)});
+ return ev.sort(function(a,b){return b.t-a.t});
+}
+function renderRiw(){
+ var box=UEL("rlist");box.innerHTML="";
+ var ev=evAll().filter(function(e){return RG==="all"||(RG==="ord"&&(e.ty==="pesan"||e.ty==="status"||e.ty==="info"))||(RG==="bad"&&(e.ty==="batal"||e.ty==="gagal"))||(RG==="poin"&&e.ty==="poin")});
+ if(!ev.length){box.textContent="Belum ada catatan.";return}
+ ev.forEach(function(e){
+  var c=document.createElement("div");c.className="card mc";
+  var h=document.createElement("div");h.className="oh";
+  var b=document.createElement("span");b.className="stb";b.textContent=TYL[e.ty]||"Info";
+  b.style.background=(e.ty==="batal"||e.ty==="gagal")?"#ff8a80":e.ty==="poin"?"var(--mint)":"var(--yellow)";
+  var t=document.createElement("span");t.textContent=new Date(e.t).toLocaleString("id-ID",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
+  h.appendChild(b);h.appendChild(t);c.appendChild(h);
+  var p=document.createElement("p");p.textContent=e.x;c.appendChild(p);box.appendChild(c)});
+}
+document.addEventListener("click",function(e){var g=e.target.closest(".gchip");if(!g)return;RG=g.dataset.g;document.querySelectorAll(".gchip").forEach(function(b){b.classList.toggle("on",b===g)});renderRiw()});
+var rcArm=false;
+UEL("rclr").onclick=function(){var b=this;
+ if(!rcArm){rcArm=true;b.textContent="Yakin hapus semua? Ketuk lagi";setTimeout(function(){rcArm=false;b.textContent="Hapus semua riwayat"},4000);return}
+ rcArm=false;b.textContent="Hapus semua riwayat";
+ try{localStorage.removeItem("tjLog");localStorage.removeItem("tjMine")}catch(e){}
+ lastO=null;UEL("lacak").classList.remove("on");renderRiw();toast("Riwayat dihapus")};
+window.addEventListener("hashchange",function(){if(location.hash==="#riwayat")renderRiw()});
+setInterval(function(){if(location.hash==="#riwayat")renderRiw()},20000);
+if(location.hash==="#riwayat")renderRiw();
+/* sidebar: scroll ke menu aktif + geser untuk buka/tutup */
+function sbScroll(){var n=document.querySelector("#sb nav"),a=n&&n.querySelector("a.on");if(a){var t=a.offsetTop-n.clientHeight/2+a.offsetHeight/2;n.scrollTop=Math.max(0,t)}}
+window.addEventListener("hashchange",function(){setTimeout(sbScroll,30)});setTimeout(sbScroll,60);
+(function(){var x0=null,y0=0;
+ document.addEventListener("touchstart",function(e){var t=e.touches[0];x0=t.clientX;y0=t.clientY},{passive:true});
+ document.addEventListener("touchend",function(e){if(x0===null||window.innerWidth>820){x0=null;return}
+  var t=e.changedTouches[0],dx=t.clientX-x0,dy=Math.abs(t.clientY-y0),open=document.body.classList.contains("nav");
+  if(dy<60){if(!open&&x0<28&&dx>70)document.body.classList.add("nav");else if(open&&dx<-70)document.body.classList.remove("nav")}
+  x0=null},{passive:true});})();
+
+document.querySelectorAll("[data-art]").forEach(function(el){var p=el.dataset.art.split("|");el.innerHTML=art([p[0],"",p[1]])});
+
+/* racik es teh + batch */
+var RB={g:[
+ {k:"b",t:"1. Pilih teh",o:[["Melati",0],["Hitam",0],["Hijau",1000],["Telang",2000],["Thai",2000]]},
+ {k:"f",t:"2. Pilih rasa",o:[["Original",0],["Lemon",1000],["Susu",2000],["Jahe",1000],["Pandan",1500],["Leci",2000],["Stroberi",2000]]},
+ {k:"s",t:"3. Pilih pemanis",o:[["Gula pasir",0],["Gula aren",1500],["Madu",3000],["Gula batu",1000],["Tanpa gula",0]]},
+ {k:"p",t:"4. Kepekatan teh",o:[["Ringan",0],["Normal",0],["Pekat",0]]}],
+ BC:["#e8d98a","#b8741a","#9ccc65","#5c6bc0","#ef7b1a"],
+ FC:[null,"#fff176","#e9dccb","#d7a86e","#81c784","#f3b6c8","#f48fb1"],
+ st:{b:0,f:0,s:0,p:1,t:[],q:1}};
+function mixc(a,b){var x=function(h,i){return parseInt(h.substr(1+i*2,2),16)};return "#"+[0,1,2].map(function(i){var v=Math.round((x(a,i)+x(b,i))/2);return ("0"+v.toString(16)).slice(-2)}).join("")}
+function rcalc(){var S=RB.st,price=7000;RB.g.forEach(function(g){price+=g.o[S[g.k]][1]});S.t.forEach(function(i){price+=TOP[i][1]});
+ var col=RB.BC[S.b],note="";
+ if(S.f){col=(S.b===3&&S.f===1)?"#ba68c8":mixc(RB.BC[S.b],RB.FC[S.f]);if(S.b===3&&S.f===1)note="Teh telang biru berubah ungu karena lemon!"}
+ var nm="Racik: "+RB.g[0].o[S.b][0]+(S.f?" + "+RB.g[1].o[S.f][0]:"");
+ var det=RB.g[2].o[S.s][0]+", "+RB.g[3].o[S.p][0]+(S.t.length?", "+S.t.map(function(i){return TOP[i][0]}).join(" + "):"");
+ return {price:price,col:col,note:note,name:nm,det:det}}
+function rdraw(){var c=rcalc();
+ UEL("rprev").innerHTML='<svg viewBox="0 0 64 64"><use href="#mc" width="64" height="64" style="--tea:'+c.col+'"/>'+(RB.st.t.length?'<circle cx="27" cy="51" r="2.3" fill="#2b1650"/><circle cx="33" cy="52" r="2.3" fill="#2b1650"/><circle cx="39" cy="51" r="2.3" fill="#2b1650"/>':"")+'</svg>';
+ UEL("rname").textContent=c.name;UEL("rnote").textContent=c.det+(c.note?" · "+c.note:"");
+ UEL("rprice").textContent=rp(c.price);UEL("rqn").textContent=RB.st.q;
+ document.querySelectorAll("#rctl .bo").forEach(function(b){var k=b.dataset.k,v=+b.dataset.v;b.classList.toggle("on",k==="t"?RB.st.t.indexOf(v)>-1:RB.st[k]===v)})}
+(function(){var h="";RB.g.forEach(function(g){h+='<div class="rg"><b>'+g.t+'</b>'+g.o.map(function(o,i){return '<button class="bo" data-k="'+g.k+'" data-v="'+i+'">'+o[0]+(o[1]?" +"+(o[1]/1000)+"rb":"")+'</button>'}).join("")+'</div>'});
+ h+='<div class="rg"><b>5. Topping (boleh lebih dari satu)</b>'+TOP.map(function(o,i){return '<button class="bo" data-k="t" data-v="'+i+'">'+o[0]+' +'+(o[1]/1000)+'rb</button>'}).join("")+'</div>';
+ UEL("rctl").innerHTML=h;rdraw()})();
+document.addEventListener("click",function(e){var t=e.target;
+ var b=t.closest("#rctl .bo");
+ if(b){var k=b.dataset.k,v=+b.dataset.v;if(k==="t"){var ix=RB.st.t.indexOf(v);if(ix<0)RB.st.t.push(v);else RB.st.t.splice(ix,1)}else RB.st[k]=v;rdraw();return}
+ if(t.closest("#rqm")){RB.st.q=Math.max(1,RB.st.q-1);rdraw();return}
+ if(t.closest("#rqp")){RB.st.q=Math.min(20,RB.st.q+1);rdraw();return}
+ if(t.closest("#radd")){var c=rcalc(),name=c.name+" ("+c.det+")",ix2=-1;
+  MENU.forEach(function(m,i){if(m[2]===name&&m[4]===c.price)ix2=i});
+  if(ix2<0){MENU.push(["racik","",name,"Racikan sendiri",c.price,c.col]);ix2=MENU.length-1}
+  var key=ix2+"|-|-|";cart[key]=(cart[key]||0)+RB.st.q;draw();toast("✅ Racikanmu masuk keranjang");UEL("panel").classList.add("open")}
+});
+function batchTxt(){var d=new Date(),h=d.getHours()+d.getMinutes()/60,B=[6,9,12,15,18],cur=null,nx=null,f=function(b){return ("0"+b).slice(-2)+".00"};
+ B.forEach(function(b){if(b<=h)cur=b});nx=B.filter(function(b){return b>h})[0];
+ var el=UEL("batch");if(!el)return;
+ el.textContent=h<6?"Batch pertama diseduh pukul 06.00":h>=21?"Kedai tutup. Batch pertama besok pukul 06.00":"Batch terbaru diseduh pukul "+f(cur)+(nx?". Batch berikutnya pukul "+f(nx)+".":". Ini batch terakhir hari ini.")}
+batchTxt();setInterval(batchTxt,60000);
+
+/* ulasan */
+var VR=5;
+function getRev(){try{return JSON.parse(localStorage.getItem("tjRev")||"[]")}catch(e){return[]}}
+function renderRev(){var b=UEL("vlist");b.innerHTML="";var a=getRev();
+ if(!a.length){b.textContent="Belum ada ulasan yang kamu kirim dari perangkat ini.";return}
+ a.forEach(function(v){var c=document.createElement("div");c.className="card mc";
+  var h=document.createElement("div");h.className="oh";var n=document.createElement("span");n.textContent=v.n+" · "+"★".repeat(v.r);
+  var t=document.createElement("span");t.textContent=new Date(v.t).toLocaleDateString("id-ID",{day:"numeric",month:"short",year:"numeric"});
+  h.appendChild(n);h.appendChild(t);c.appendChild(h);var p=document.createElement("p");p.textContent=v.x;c.appendChild(p);b.appendChild(c)})}
+document.addEventListener("click",function(e){var r=e.target.closest("#rstars .bo");if(!r)return;VR=+r.dataset.r;document.querySelectorAll("#rstars .bo").forEach(function(b){b.classList.toggle("on",b===r)})});
+UEL("vsend").onclick=function(){var n=UEL("vnm").value.trim()||"Pelanggan",x=UEL("vtx").value.trim();
+ if(!x){toast("Tulis ulasanmu dulu");return}
+ var a=getRev();a.unshift({t:Date.now(),n:n,r:VR,x:x});try{localStorage.setItem("tjRev",JSON.stringify(a.slice(0,30)))}catch(e){}
+ logEv("info","Mengirim ulasan "+VR+" bintang.","");
+ window.open("https://wa.me/"+WA+"?text="+encodeURIComponent("Ulasan untuk Teh Jumbo Gemilang\nNama: "+n+"\nBintang: "+VR+"/5\n"+x),"_blank");
+ UEL("vtx").value="";renderRev();toast("Terima kasih atas ulasanmu!")};
+renderRev();
+
+/* kalkulator potensi */
+function calcPot(){var v=+UEL("cv").value||0,p=Math.min(100,Math.max(0,+UEL("cp").value||0)),n=+UEL("cn").value||0,o=Math.round(v*p/100);
+ UEL("cres").textContent="≈ "+o+" pesanan · "+rp(o*n)+" per bulan";
+ UEL("cnote").textContent="Hitungannya: "+v+" pengunjung × "+p+"% memesan × "+rp(n)+" per pesanan. Ubah angkanya sesuai kondisi usahamu."}
+["cv","cp","cn"].forEach(function(i){UEL(i).addEventListener("input",calcPot)});calcPot();
+
+/* 50 gaya UI */
+var STY=[
+["Neo-Brutalism","Garis tebal, bayangan keras, warna mencolok seperti website ini",0],
+["Brutalism Mentah","Polos, kaku, huruf besar, nyaris tanpa hiasan",0],
+["Minimalis","Banyak ruang kosong, sedikit elemen, sangat bersih",0],
+["Glassmorphism","Panel kaca buram yang tembus pandang",0],
+["Neumorphism","Tombol dan kartu timbul lembut seperti plastik",1],
+["Flat Design","Datar, warna solid, tanpa bayangan",0],
+["Material Design","Kartu dan bayangan rapi ala aplikasi Android",0],
+["Skeuomorphism","Meniru benda nyata seperti kulit, kayu, dan logam",1],
+["Retro 80-an","Warna neon dan garis grid khas era 80-an",0],
+["Vaporwave","Pink dan ungu pastel dengan nuansa nostalgia",0],
+["Y2K","Mengkilap, futuristik ala awal tahun 2000",0],
+["Cyberpunk","Neon di atas gelap, nuansa kota masa depan",1],
+["Dark Mode","Latar gelap yang nyaman di mata",0],
+["Monokrom","Hanya hitam, putih, dan abu-abu",0],
+["Pastel Lembut","Warna-warna muda yang menenangkan",0],
+["Gradien Berani","Perpaduan warna mengalir yang hidup",0],
+["Aurora","Gradasi lembut berpendar seperti cahaya langit",0],
+["Memphis","Bentuk geometris acak dan warna ceria",0],
+["Bauhaus","Bentuk dasar dan warna primer yang tegas",0],
+["Swiss/Internasional","Rapi, berbasis kisi, tipografi bersih",0],
+["Art Deco","Garis simetris dan emas yang mewah",1],
+["Art Nouveau","Lengkung organik dan motif tumbuhan",1],
+["Editorial Majalah","Tata letak seperti halaman majalah",0],
+["Tipografi Besar","Huruf raksasa jadi pusat desain",0],
+["Bento Grid","Kotak-kotak berukuran berbeda tersusun rapi",0],
+["Berbasis Kartu","Setiap informasi dalam kartu terpisah",0],
+["Isometrik","Ilustrasi miring tiga dimensi buatan khusus",1],
+["Ilustrasi Flat","Gambar vektor datar yang ramah",0],
+["Gambar Tangan","Garis dan sketsa seperti dilukis sendiri",1],
+["Potongan Kertas","Lapisan seperti kertas yang ditumpuk",1],
+["Claymorphism","Bentuk tiga dimensi gemuk seperti tanah liat",1],
+["3D Interaktif","Objek tiga dimensi yang bisa diputar",1],
+["Maskot Karakter","Karakter khas usaha jadi pusat tampilan",0],
+["Kawaii/Anime","Imut ala Jepang dengan mata besar",1],
+["Pixel Art/8-bit","Gambar kotak-kotak seperti gim lama",1],
+["Komik/Pop Art","Gaya komik dengan titik dan balon kata",1],
+["Grunge","Kasar, bertekstur, dan berantakan sengaja",1],
+["Vintage Klasik","Warna pudar dan nuansa tempo dulu",0],
+["Rustic Alami","Kayu, kertas kraft, dan tekstur bumi",0],
+["Organik","Bentuk mengalir dan tidak simetris",0],
+["Skandinavia","Terang, hangat, dan sederhana",0],
+["Japandi","Perpaduan Jepang dan Skandinavia yang tenang",0],
+["Mewah Elegan","Gelap dan emas dengan kesan premium",0],
+["Korporat","Profesional, biru, dan tertata",0],
+["Futuristik Sci-Fi","Garis tajam dan efek bercahaya",1],
+["Terminal/Hacker","Teks hijau di layar hitam ala konsol",0],
+["Koran/Surat Kabar","Kolom rapat dan huruf berkait klasik",0],
+["Nusantara Tradisional","Motif batik dan warna khas daerah",1],
+["Tropis","Hijau segar, daun, dan warna pantai",0],
+["Ramah Anak","Bulat, ceria, dan penuh warna",0]];
+var stSel=[];
+(function(){var g=UEL("stg");STY.forEach(function(x,i){var b=document.createElement("button");b.className="sty";b.dataset.i=i;
+ var n=document.createElement("span");n.className="no";n.textContent=(i+1);var t=document.createElement("b");t.textContent=x[0];var d=document.createElement("small");d.textContent=x[1];
+ b.appendChild(n);b.appendChild(t);b.appendChild(d);if(x[2]){var c=document.createElement("i");c.textContent="cenderung custom";b.appendChild(c)}g.appendChild(b)})})();
+function stRender(){
+ document.querySelectorAll(".sty").forEach(function(b){b.classList.toggle("on",stSel.indexOf(+b.dataset.i)>-1)});
+ var nm=stSel.map(function(i){return STY[i][0]}),w=UEL("stwa");
+ UEL("stt").textContent=nm.length?"Pilihanmu: "+nm.join(", "):"Belum ada gaya yang dipilih (maksimal 3).";
+ if(nm.length){w.style.opacity=1;w.style.pointerEvents="auto";w.href="https://wa.me/6287848234650?text="+encodeURIComponent("Halo Admin Desain, saya tertarik dengan gaya: "+nm.join(", ")+" untuk website usaha saya. Bisa konsultasi?")}
+ else{w.style.opacity=.5;w.style.pointerEvents="none";w.href="#"}}
+document.addEventListener("click",function(e){var b=e.target.closest(".sty");
+ if(b){var i=+b.dataset.i,x=stSel.indexOf(i);if(x>-1)stSel.splice(x,1);else if(stSel.length>=3){toast("Maksimal 3 gaya, lepas salah satu dulu")}else stSel.push(i);stRender();return}
+ if(e.target.closest("#strnd")){stSel=[];while(stSel.length<3){var r=Math.floor(Math.random()*STY.length);if(stSel.indexOf(r)<0)stSel.push(r)}stRender();return}
+ if(e.target.closest("#strst")){stSel=[];stRender()}});
+stRender();
+
+/* reseller */
+var RPL=[["Bulanan",30000,"per bulan",30000,"Cocok untuk mencoba dulu"],["3 Bulan",50000,"per 3 bulan",50000/3,"Setara sekitar Rp16.700 per bulan"],["Tahunan",100000,"per tahun",100000/12,"Setara sekitar Rp8.300 per bulan"],["Selamanya",250000,"sekali bayar",0,"Tanpa perpanjangan"]];
+var rpSel=1;
+function rpRender(){
+ var h=UEL("rplans");h.innerHTML="";
+ RPL.forEach(function(x,i){var b=document.createElement("button");b.className="pln"+(i===rpSel?" on":"");b.dataset.i=i;
+  var a=document.createElement("b");a.textContent=x[0];var p=document.createElement("span");p.className="pr";p.textContent=rp(x[1]);
+  var u=document.createElement("small");u.textContent=x[2];var n=document.createElement("small");n.textContent=x[4];
+  b.appendChild(a);b.appendChild(p);b.appendChild(u);b.appendChild(n);h.appendChild(b)});
+ var x=RPL[rpSel];
+ UEL("rpwa").href="https://wa.me/6289660770777?text="+encodeURIComponent("Halo Tim Solusi Digital, saya ingin mendaftar lisensi tools reseller website paket "+x[0]+" ("+rp(x[1])+", "+x[2]+").");
+ rpCalc()}
+function rpCalc(){
+ var pr=+UEL("rh").value||0,n=+UEL("rj").value||0,x=RPL[rpSel],gross=pr*n,t;
+ if(x[3]>0){var net=gross-Math.round(x[3]);t="Pendapatan kasar ≈ "+rp(gross)+" per bulan. Setelah biaya lisensi setara "+rp(Math.round(x[3]))+" per bulan, sisa ≈ "+rp(net)+" (belum dikurangi biaya lain)."}
+ else{var be=pr>0?Math.ceil(x[1]/pr):0;t="Pendapatan kasar ≈ "+rp(gross)+" per bulan. Lisensi selamanya "+rp(x[1])+" dibayar sekali"+(be?", dan balik modal setelah sekitar "+be+" website terjual.":".")}
+ UEL("rres").textContent="Paket "+x[0];UEL("rnote").textContent=t+" Ini simulasi dari angkamu sendiri, bukan jaminan penghasilan."}
+document.addEventListener("click",function(e){var b=e.target.closest(".pln");if(b){rpSel=+b.dataset.i;rpRender()}});
+["rh","rj"].forEach(function(i){UEL(i).addEventListener("input",rpCalc)});
+rpRender();
+</script>
+</body>
+</html>
